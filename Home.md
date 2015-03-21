@@ -1,3 +1,3 @@
 Welcome to the LumixEngine wiki!
 
-* Installation
+* [Installation](https://github.com/nem0/LumixEngine/wiki/Installation)
