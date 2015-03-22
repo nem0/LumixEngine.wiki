@@ -68,6 +68,30 @@ A framebuffer contains a list of commands that are executed in order. Following 
 
 # Shader
 
+```json
+{
+	"passes" : ["MAIN", "SHADOW"],
+	"attributes" : ["in_weights", "in_indices", "in_position", "in_normal", "in_tangents", "in_tex_coords"],
+	"shadowmap_required" : true
+}
+```
+
 # Material
+
+```json
+{
+"shader" : "shaders/tree.shd",
+"texture" : {"source" : "birch_01_leaves.dds",
+"keep_data" : false},
+"uniforms" : [{"name" : "time",
+"is_editable" : false,
+"time" : 1.00000000}],
+"alpha_to_coverage" : false,
+"backface_culling" : false,
+"alpha_cutout" : true,
+"shadow_receiver" : true,
+"z_test" : true
+}
+```
 
 # Models
