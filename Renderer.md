@@ -58,7 +58,13 @@ A framebuffer contains a list of commands that are executed in order. Following 
 | unbind_framebuffer | string - framebuffer name | unbind selected framebuffer |
 | draw_screen_quad | float[16] - positions and texture coordinates, string - material  | draw a 2d screenspace quad with selected material |
 | bind_framebuffer_texture | string - framebuffer name, int - renderbuffer index, uint - texture unit | bind a defined renderbuffer texture to a defined unit |
-
+| render_shadowmap | int - layers, string - camera slot | render a scene into a shadowmap |
+| bind_shadowmap |  | bind a shadowmap |
+| render_debug_lines |  | render debug lines |
+| render_debug_texts |  | render debug texts |
+| polygon_mode | bool - fill | select a polygon rasterization mode - fill or line |
+| set_pass| string - pass name | set a name of a pass, can be used in shader |
+| deferred_point_light_loop | string - material | do a deffered point light loop, use defined material |
 
 # Shader
 
