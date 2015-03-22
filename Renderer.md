@@ -1,3 +1,5 @@
+LumixEngine's renderer is OpenGL based.
+
 # Pipeline
 
 A pipeline defines a way how a scene is transformed to a visible result. This is defined in a text file in a JSON-like format and can be replaced at runtime. The system is very flexible and it allows users to easily extend renderer functionality, they can even change rendering technique from forward shading to deferred or any other.
@@ -39,6 +41,18 @@ Example of a pipeline configuration:
 	]
 }
 ```
+
+## Framebuffer
+A pipeline consists of framebuffers and commands. Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to specify how many color buffers a framebuffer contains and whether there is a depthbuffer.
+
+## Commands
+
+A framebuffer contains a list of commands that are executed in order. Following command types are available:
+
+| Command name  | Arguments        | Description |
+| ------------- | ---------------- | ----------- |
+| clear         | "all" or "depth" | clear buffers, calls glClear |
+| apply_camera  | camera slot      | use camera assigned to selected slot |
 
 # Shader
 
