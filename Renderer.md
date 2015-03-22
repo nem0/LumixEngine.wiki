@@ -29,7 +29,7 @@ Example of a pipeline configuration:
 
 	"set_pass", "POINT_LIGHT",
 	"render_models", 1, true,
-"set_pass", "MAIN",
+	"set_pass", "MAIN",
 
 	
 	"clear", "depth",
