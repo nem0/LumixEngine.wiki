@@ -3,6 +3,7 @@
 A pipeline defines a way how a scene is transformed to a visible result. This is defined in a text file in a JSON-like format and can be replaced at runtime. The system is very flexible and it allows users to easily extend renderer functionality, they can even change rendering technique from forward shading to deferred or any other.
 
 Example of a pipeline configuration:
+
 ``
 {
 "frame_buffers" : [
