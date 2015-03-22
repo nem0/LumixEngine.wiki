@@ -4,7 +4,7 @@ A pipeline defines a way how a scene is transformed to a visible result. This is
 
 Example of a pipeline configuration:
 
-``
+```json
 {
 "frame_buffers" : [
 	{
@@ -38,7 +38,7 @@ Example of a pipeline configuration:
 	"render_debug_texts"
 	]
 }
-``
+```
 
 # Shader
 
