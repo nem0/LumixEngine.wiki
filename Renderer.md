@@ -51,8 +51,14 @@ A framebuffer contains a list of commands that are executed in order. Following 
 
 | Command name  | Arguments        | Description |
 | ------------- | ---------------- | ----------- |
-| clear         | "all" or "depth" | clear buffers, calls glClear |
-| apply_camera  | camera slot      | use camera assigned to selected slot |
+| clear         | string - "all" or "depth" | clear buffers, calls glClear |
+| apply_camera  | string - camera slot      | use camera assigned to selected slot |
+| render_models | int - layers, bool - point light | render models from selected layer, all of them if the second argument is false, only affected by point lights if the second argument is tru|
+| bind_framebuffer | string - framebuffer name | bind selected framebuffer |
+| unbind_framebuffer | string - framebuffer name | unbind selected framebuffer |
+| draw_screen_quad | float[16] - positions and texture coordinates, string - material  | draw a 2d screenspace quad with selected material |
+| bind_framebuffer_texture | string - framebuffer name, int - renderbuffer index, uint - texture unit | bind a defined renderbuffer texture to a defined unit |
+
 
 # Shader
 
