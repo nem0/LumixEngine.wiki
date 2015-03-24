@@ -93,10 +93,13 @@ Available GLSL preprocessor directives:
 * VERTEX_SHADER
 * FRAGMENT_SHADER
 * SHADOW_RECEIVER
+* ALPHA_CUTOUT
 
 Each of the defined passes has its own preprocessor directive, e.g. SHADOW_PASS, MAIN_PASS, POINT_LIGHT_PASS, ...
 
 # Material
+
+Materials can be edited using LumixStudio or in any text editor, since they are a plain text file.
 
 ```json
 {
@@ -113,5 +116,46 @@ Each of the defined passes has its own preprocessor directive, e.g. SHADOW_PASS,
 "z_test" : true
 }
 ```
+
+There are some selfexplanatory properties such as shader, alpha_to_coverage, backface_culling, alpha_cutout, shadow_receiver and z_test. Other than that there is a list of textures and a list of uniforms. 
+
+
+## Texture
+
+```json
+"texture" : 
+{
+"source" : "birch_01_leaves.dds",
+"keep_data" : false,
+"uniform" :  "texture1"
+},
+```
+
+| Name  | Description | 
+| ------------- | ---------------- |
+| source        |  a path to image |
+| keep_data | a flag indicating whether the binary data should be kept in a memory |
+| uniform | name of uniform, it contains the index of the texture |
+
+## Uniforms
+
+```json
+"uniforms" : [
+{
+"name" : "time",
+"is_editable" : false,
+"time" : 1.00000000
+}
+]
+```
+
+| Name  | Description | 
+| ------------- | ---------------- |
+| source         | name of the uniform |
+| is_editable | is it visible in the editor |
+| time | name of the uniform |
+| int_value or float_value or matrix_value | value of the uniform |
+| time        | current time is used as a value of this uniform, this is updated each frame,  |
+
 
 # Models
