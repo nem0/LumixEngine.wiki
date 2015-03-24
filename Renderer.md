@@ -42,6 +42,8 @@ Example of a pipeline configuration:
 }
 ```
 
+There are two pipelines in the editor - pipelines/main.json for the edit view and pipelines/game_view.json for the ingame view.
+
 ## Framebuffer
 A pipeline consists of framebuffers and commands. Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to specify how many color buffers a framebuffer contains and whether there is a depthbuffer.
 
@@ -68,6 +70,9 @@ A framebuffer contains a list of commands that are executed in order. Following 
 
 # Shader
 
+Each shader begins with a json header followed by GLSL code. 
+
+Shader header:
 ```json
 {
 	"passes" : ["MAIN", "SHADOW"],
@@ -75,6 +80,20 @@ A framebuffer contains a list of commands that are executed in order. Following 
 	"shadowmap_required" : true
 }
 ```
+
+Shader header contains:
+1. a list of passes
+2. a list of vertex attribures
+3. a flag indicating whether a shadowmap is required
+
+The GLSL code in the shader is shared by both a vertex shader and a fragment shader. They are defined by preprocessor.
+
+Available GLSL preprocessor directives:
+* VERTEX_SHADER
+* FRAGMENT_SHADER
+* SHADOW_RECEIVER
+
+Each of the defined passes has its own preprocessor directive, e.g. SHADOW_PASS, MAIN_PASS, POINT_LIGHT_PASS, ...
 
 # Material
 
