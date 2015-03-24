@@ -82,6 +82,7 @@ Shader header:
 ```
 
 Shader header contains:
+
 1. a list of passes
 2. a list of vertex attribures
 3. a flag indicating whether a shadowmap is required
