@@ -9,3 +9,4 @@ Welcome to the LumixEngine wiki!
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * [Scripting](https://github.com/nem0/LumixEngine/wiki/Scripting)
+* [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
