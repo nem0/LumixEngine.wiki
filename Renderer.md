@@ -159,3 +159,5 @@ There are some selfexplanatory properties such as shader, alpha_to_coverage, bac
 
 
 # Models
+
+Models can be exported from Blender using export script in exporters/msh_export.py. Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD.
