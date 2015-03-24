@@ -8,3 +8,5 @@ Resources include:
 * pipeline
 * shader
 * animation 
+
+[![Editot hot-reload](http://img.youtube.com/vi/BVE7x3Su9qA/0.jpg)](http://www.youtube.com/watch?v=BVE7x3Su9qA)
