@@ -9,4 +9,5 @@ Resources include:
 * shader
 * animation 
 
+Click on the following image to see hot-reload in action on youtube
 [![Editot hot-reload](http://img.youtube.com/vi/BVE7x3Su9qA/0.jpg)](http://www.youtube.com/watch?v=BVE7x3Su9qA)
