@@ -14,4 +14,4 @@ void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
 	PROFILE_FUNCTION();
 ```
 
-To start profiling your game it necessary to check the first checkbox. Once this checkbox is checked the list view below is filled with data, and a graph is displayed on the bottom of the window.
+To start profiling your game it is necessary to check the first checkbox. Once this checkbox is checked the list view below is filled with data, and a graph is displayed on the bottom of the window. You can navigate in history by clicking on the graph. The green part of the graph is total time of a frame and once you click on a row in the list view, a blue graph appears and it represents time spent in the selected row each frame.
