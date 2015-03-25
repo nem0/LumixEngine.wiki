@@ -10,6 +10,5 @@ An entity template is an entity, which serves as a template for another entities
 
 **How to instantiate a template**
 
-1. Select a template in the Entity templates window 
-2. Press Ctrl-Q or Main Menu -> Entity -> Instantiate template ![Instantiate template](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/entity_templates.png)
-
+1. Select a template in the Entity templates window ![Instantiate template](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/entity_templates.png)
+2. Press Ctrl-Q or Main Menu -> Entity -> Instantiate template 
