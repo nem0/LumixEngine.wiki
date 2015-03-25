@@ -2,6 +2,8 @@ Welcome to the LumixEngine wiki!
 
 * [Installation](https://github.com/nem0/LumixEngine/wiki/Installation)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
+    * [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
+    * [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
 * [Renderer](https://github.com/nem0/LumixEngine/wiki/Renderer)
 * [Animation](https://github.com/nem0/LumixEngine/wiki/Animation)
 * [Filesystem](https://github.com/nem0/LumixEngine/wiki/Filesystem)
@@ -9,5 +11,3 @@ Welcome to the LumixEngine wiki!
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * [Scripting](https://github.com/nem0/LumixEngine/wiki/Scripting)
-* [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
-* [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
