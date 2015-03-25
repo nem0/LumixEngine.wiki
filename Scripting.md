@@ -3,3 +3,15 @@ The script system is based on runtime-compiled C++. A Visual Studio solution con
 ![Script compiler window](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/script_compiler.png)
 
 Since scripts can access engine functions, it is necessary to have a source code of engine and to set path to it in the Script compiler window. LumixStudio expect Visual Studio to be installed in one of the standard paths, which are defined in scripts/compile_all.bat. This batch file is executed to compile the solution.
+
+## Exported functions
+
+When DLL is loaded the system looks for following functions:
+
+* extern "C" DLL_EXPORT void serialize(Lumix::OutputBlob& blob)
+* extern "C" DLL_EXPORT void deserialize(Lumix::InputBlob& blob)
+* extern "C" DLL_EXPORT void update(float time_delta)
+* extern "C" DLL_EXPORT void init(Lumix::ScriptScene* scene)
+* extern "C" DLL_EXPORT void done()
+
+``` Serialize/Deserialize ``` functions are used to seamlessly reload scripts. ``` Init ``` function is called after the library is loaded. ``` update ``` is called each frame. And finally  ``` done ``` function is called once we want to unload the library.
