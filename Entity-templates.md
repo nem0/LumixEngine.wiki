@@ -2,8 +2,8 @@ An entity template is an entity, which serves as a template for another entities
 
 **How to create an entity template**
 
-1. select an entity
-2. Click on Main Menu -> Entity -> Create Template
+1. Select an entity
+2. Click on Main Menu -> Entity -> Create Template ![Create entity template](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/entity_template_create.png)
 3. A dialog asking for a name appears
 4. Enter some name
 5. Click OK
