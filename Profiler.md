@@ -1,1 +1,17 @@
-TODO
+The profiler reports how much time is spent in different parts of engine. This is very helpful when you want to optimize your game. Parts of the engine you want to track must be marked by following macros:
+
+* BEGIN_PROFILE_BLOCK / END_PROFILE_BLOCK
+* PROFILE_FUNCTION
+* PROFILE_BLOCK
+
+Profiler window
+
+![profiler window screenshot](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/profiler.png)
+
+```cpp
+void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
+{
+	PROFILE_FUNCTION();
+```
+
+To start profiling your game it necessary to check the first checkbox. Once this checkbox is checked the list view below is filled with data, and a graph is displayed on the bottom of the window.
