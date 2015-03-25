@@ -15,3 +15,5 @@ void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
 ```
 
 To start profiling your game it is necessary to check the first checkbox. Once this checkbox is checked the list view below is filled with data, and a graph is displayed on the bottom of the window. You can navigate in history by clicking on the graph. The green part of the graph is total time of a frame and once you click on a row in the list view, a blue graph appears and it represents time spent in the selected row each frame.
+
+Once the profiler is recording there is a very small overhead for each record. However if there is more than a hundred of hits per row, the overhead can become noticable. 
