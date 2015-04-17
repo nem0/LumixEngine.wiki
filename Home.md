@@ -2,6 +2,7 @@ Welcome to the LumixEngine wiki!
 
 * [Installation](https://github.com/nem0/LumixEngine/wiki/Installation)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
+    * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
     * [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
     * [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
 * [Renderer](https://github.com/nem0/LumixEngine/wiki/Renderer)
