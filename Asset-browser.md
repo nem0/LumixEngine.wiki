@@ -17,3 +17,8 @@ Files are displayed in the same hierarchy as they are on the disk. Only assets o
 * animations and models can be exported from FBX and blender files from context menu
 
 You can drag a file from the Asset Browser and drop it inside a property where suitable.
+
+With double click you can:
+* open a universe
+* insert a mesh
+* open a Blender file or a texture in default external editor
