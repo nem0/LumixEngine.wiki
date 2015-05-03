@@ -20,7 +20,7 @@ Right now only following formats can be imported:
 # Blender export script
 There are python scripts for blender in data in directory exporters. 
 
-# Step by step import
+# Step by step model import
 
 1. Click on Main Menu -> Tools -> Import asset
 2. Click on the "Browse" button next to source
@@ -32,6 +32,10 @@ There are python scripts for blender in data in directory exporters.
 8. Click on the "Import" button
 9. The progressbar should be 100% full and next to it there is "Import successful" displayed. The recently created mesh file is located in the destination directory.
 
+## Animations
+
+The same method can be used to import an animation.
+
 ## Materials
 There are 3 options when dealing with materials:
 
@@ -41,4 +45,4 @@ There are 3 options when dealing with materials:
 
 ## Convert to DDS
 
-Check this checkbox if the source textures are not in a format LumixEngine understands.
+Check this checkbox if the source textures are not in a format LumixEngine understands. DDS created this way are not compressed and they have no mipmaps therefore it is preferred if these textures are created manually.
