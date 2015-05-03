@@ -1,0 +1,1 @@
+You can import a model or an animation using Import asset dialog.
