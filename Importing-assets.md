@@ -4,7 +4,7 @@ LumixEngine uses its own format for models and animations, however artists expor
 
 ![Import asset dialog](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/import_asset_dialog.png)
 
-We can an asset using Import asset dialog. This dialog can be displayed two ways:
+We can import an asset using Import asset dialog. This dialog can be displayed two ways:
 
 1. Main Menu -> Tools -> Import asset
 2. Context menu in the asset browser -> Import asset
@@ -14,8 +14,8 @@ We can an asset using Import asset dialog. This dialog can be displayed two ways
 # Supported formats
 Right now only following formats can be imported:
 
-1. Wavefront OBJ
-2. Blender files if blender is installed
+1. [All formats supported by Assimp](http://assimp.sourceforge.net/main_features_formats.html), i.e. Blender 3D, Wavefront OBJ, Collada, 3ds Max 3DS and many more
+2. Images: dds, gif, jpeg, svg, tga, tiff, bmp, webp, ico
 
 # Blender export script
 There are python scripts for blender in data in directory exporters. 
@@ -25,23 +25,16 @@ There are python scripts for blender in data in directory exporters.
 1. Click on Main Menu -> Tools -> Import asset
 2. Click on the "Browse" button next to source
 3. Select a file (e.g. *.obj) and click "Open"
-4. From the combobox below select "Import materials"
-5. Check the convert to DDS checkbox
+4. Check "Import materials"
+5. Check "Convert to DDS"
 6. Click on the Browse button next to destination
 7. Select a directory and click "Select folder"
 8. Click on the "Import" button
-9. The progressbar should be 100% full and next to it there is "Import successful" displayed. The recently created mesh file is located in the destination directory.
+9. The progressbar should be 100% full and next to it there is "Done." displayed. The recently created mesh file is located in the destination directory.
 
-## Animations
+## Animations and physics
 
-The same method can be used to import an animation.
-
-## Materials
-There are 3 options when dealing with materials:
-
-1. Ignore materials - Materials are simply ignored, only a mesh is converted. This is convenient when we want to reexport a mesh and keep the old materials.
-2. Create materials - LumixEngine's material files are created from scratch to be edited later. This is handy when the source file does not reference any materials
-3. Import materials - LumixStudio try to import materials from the source file. Textures are copied to the destination directory.
+The same method can be used to import an animation or physics.
 
 ## Convert to DDS
 
