@@ -1,152 +1,202 @@
-LumixEngine's renderer is OpenGL based.
+LumixEngine uses [BGFX](https://github.com/bkaradzic/bgfx)
 
 # Pipeline
 
-A pipeline defines a way how a scene is transformed to a visible result. This is defined in a text file in a JSON-like format and can be replaced at runtime. The system is very flexible and it allows users to easily extend renderer functionality, they can even change rendering technique from forward shading to deferred or any other.
+A pipeline defines a way how a scene is transformed to a visible result. This is defined in a lua file and can be replaced at runtime. The system is very flexible and it allows users to easily extend renderer functionality, they can even change rendering technique from forward shading to deferred or any other.
 
 Example of a pipeline configuration:
 
-```json
-{
-"frame_buffers" : [
+```lua
+framebuffers = {
 	{
-		"name" : "shadowmap",
-		"width" : 2048,
-		"height" : 2048,
-		"color_buffers_count" : 0,
-		"is_depth_buffer" : true
+		name = "shadowmap",
+		width = 2048,
+		height = 2048,
+		renderbuffers = {
+			{format = "depth32"}
+		}
 	}
-],
-"commands" : [
-	"set_pass", "SHADOW",
-	"render_shadowmap", 1, "editor",
-	"bind_shadowmap",
-
-	"set_pass", "MAIN",
-	"apply_camera", "editor", 
-	"clear", "all",
-	"polygon_mode", true,
-	"render_models", 1, false,
-	"render_debug_lines",
-
-	"set_pass", "POINT_LIGHT",
-	"render_models", 1, true,
-	"set_pass", "MAIN",
-
-	
-	"clear", "depth",
-	"render_models", 2, false,
-	"custom", "render_gizmos",
-	"render_debug_texts"
-	]
 }
+ 
+function init(pipeline)
+	shadowmap_uniform = createUniform(pipeline, "u_texShadowmap")
+end
+ 
+function renderShadowmapDebug(pipeline)
+	setPass(pipeline, "SCREEN_SPACE")
+		bindFramebufferTexture(pipeline, "shadowmap", 0, shadowmap_uniform)
+		drawQuad(pipeline, 0.48, 0.48, 0.5, 0.5)
+end
+ 
+function render(pipeline)
+
+	setPass(pipeline, "SHADOW")         
+		setFramebuffer(pipeline, "shadowmap")
+		renderShadowmap(pipeline, 1, "editor") 
+		bindFramebufferTexture(pipeline, "shadowmap", 0, shadowmap_uniform)
+		
+	setPass(pipeline, "MAIN")
+		setFramebuffer(pipeline, "default")
+		clear(pipeline, "all")
+		applyCamera(pipeline, "editor")
+		renderModels(pipeline, 1, false)
+--		executeCustomCommand(pipeline, "render_physics");
+		renderDebugLines(pipeline)
+
+	setPass(pipeline, "POINT_LIGHT")
+		enableBlending(pipeline)
+		applyCamera(pipeline, "editor")
+		renderModels(pipeline, 1, true)
+		disableBlending(pipeline)
+	    
+	setPass(pipeline, "EDITOR")
+		clear(pipeline, "depth")
+		applyCamera(pipeline, "editor")
+		executeCustomCommand(pipeline, "render_gizmos")
+		--renderDebugTexts(pipeline)     
+	
+	--renderShadowmapDebug(pipeline)
+	
+	print(0, 0, string.format("FPS: %.2f", getFPS(pipeline))	)
+end
+
 ```
 
-There are two pipelines in the editor - pipelines/main.json for the edit view and pipelines/game_view.json for the ingame view.
+There are two pipelines in the editor - pipelines/main.lua for the edit view and pipelines/game_view.lua for the ingame view.
 
 ## Framebuffer
-A pipeline consists of framebuffers and commands. Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to specify how many color buffers a framebuffer contains and whether there is a depthbuffer.
+Renderer looks for _framebuffers_ global variable. Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to define renderbuffers for each framebuffer.
 
 ## Commands
 
-A framebuffer contains a list of commands that are executed in order. Following command types are available:
+Every time renderer wants to render something usinge a pipeline, it calls lua function render
 
-| Command name  | Arguments        | Description |
-| ------------- | ---------------- | ----------- |
-| clear         | string - "all" or "depth" | clear buffers, calls glClear |
-| apply_camera  | string - camera slot      | use camera assigned to selected slot |
-| render_models | int - layers, bool - point light | render models from selected layer, all of them if the second argument is false, only affected by point lights if the second argument is tru|
-| bind_framebuffer | string - framebuffer name | bind selected framebuffer |
-| unbind_framebuffer | string - framebuffer name | unbind selected framebuffer |
-| draw_screen_quad | float[16] - positions and texture coordinates, string - material  | draw a 2d screenspace quad with selected material |
-| bind_framebuffer_texture | string - framebuffer name, int - renderbuffer index, uint - texture unit | bind a defined renderbuffer texture to a defined unit |
-| render_shadowmap | int - layers, string - camera slot | render a scene into a shadowmap |
-| bind_shadowmap |  | bind a shadowmap |
-| render_debug_lines |  | render debug lines |
-| render_debug_texts |  | render debug texts |
-| polygon_mode | bool - fill | select a polygon rasterization mode - fill or line |
-| set_pass| string - pass name | set a name of a pass, can be used in shader |
-| deferred_point_light_loop | string - material | do a deffered point light loop, use defined material |
+```lua
+function render(pipeline)
+...
+end
+```
+
+Following API is available to pipeline's lua. 
+
+| Function        | Description |
+| ------------- | ----------- |
+| clear(object pipeline, string what)  | second argument can be "all" or "depth" |
+| applyCamera(object pipeline, string slot)  |  |
+| renderModels(object pipeline, number layer_mask, bool is_point_light) | render models from selected layer, all of them if the second argument is false, only affected by point lights if the second argument is true |
+| drawQuad(object pipeline, number x, number y, number width, number height) | draw a 2d screenspace quad with  material "models/editor/screen_space.mat" |
+| bindFramebufferTexture(object pipeline, string framebuffer_name, number renderbuffer_index, number, texture_unit) | bind defined renderbuffer texture to defined unit |
+| renderShadowmap(object pipeline, number layer_mask, string camera_slot) | render a scene into a shadowmap |
+| renderDebugLines(object pipeline) | render debug lines |
+| print(number x, number y, string text) | render debug text at specified position |
+| setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader |
+|executeCustomCommand(object pipeline, string command) | execute custom command, bind in code |
 
 # Shader
 
-Each shader begins with a json header followed by GLSL code. 
+Shader consist of three parts:
+1. main shader - *.shd
+2. fragment shader source - *_fs.sc
+3. vertex shader source - *_vs.sc
 
-Shader header:
-```json
+Main shader looks like this:
+```lua
+passes = {"MAIN", "SHADOW", "POINT_LIGHT"}
+vs_combinations = { 
+	{},
+	{},                                                
+	{}
+}
+
+fs_combinations =               
 {
-	"passes" : ["MAIN", "SHADOW"],
-	"attributes" : ["in_weights", "in_indices", "in_position", "in_normal", "in_tangents", "in_tex_coords"],
-	"shadowmap_required" : true
+	{ "NORMAL_MAPPING" },
+	{ },
+	{ "NORMAL_MAPPING", "SPECULAR_TEXTURE"  },
+}
+   
+texture_slots = {
+	{
+		name = "Diffuse",
+		uniform = "u_texColor"
+	},
+	{
+		name = "Normal",
+		uniform = "u_texNormal",
+		define = "NORMAL_MAPPING"
+	},
+	{
+		name = "Specular",
+		uniform = "u_texSpecular",
+		define = "SPECULAR_TEXTURE"
+	}
 }
 ```
 
-Shader header contains:
+Shader should contain four global lua variables:
 
-1. a list of passes
-2. a list of vertex attribures
-3. a flag indicating whether a shadowmap is required
+1. _passes_ - a list of passes 
+2. _vs_combinations_ - vertex shader combination definition
+3. _fs_combinations_ - fragment shader combination definition
+4. _texture_slots_ - slots for textures
 
-The GLSL code in the shader is shared by both a vertex shader and a fragment shader. They are defined by preprocessor.
-
-Available GLSL preprocessor directives:
-* VERTEX_SHADER
-* FRAGMENT_SHADER
-* SHADOW_RECEIVER
-* ALPHA_CUTOUT
-
-Each of the defined passes has its own preprocessor directive, e.g. SHADOW_PASS, MAIN_PASS, POINT_LIGHT_PASS, ...
+TODO
 
 # Material
 
 Materials can be edited using LumixStudio or in any text editor, since they are a plain text file.
 
 ```json
-{
-"shader" : "shaders/tree.shd",
-"texture" : {"source" : "birch_01_leaves.dds",
-"keep_data" : false},
-"uniforms" : [{"name" : "time",
-"is_editable" : false,
-"time" : 1.00000000}],
-"alpha_to_coverage" : false,
-"backface_culling" : false,
-"alpha_cutout" : true,
+{"shader" : "shaders/terrain.shd",
+"texture" : {"source" : "1.dds"},
+"texture" : {"source" : "2.dds"},
+"texture" : {"source" : "3.dds"},
+"texture" : {"source" : "4.dds"},
+"texture" : {"source" : "hm.raw"},
+"texture" : {"source" : "splatmap.tga"},
+"texture" : {"source" : "colormap.tga"},
+"texture" : {"source" : "normal1.dds"},
+"texture" : {"source" : "normal2.dds"},
+"texture" : {"source" : "normal3.dds"},
+"texture" : {"source" : "normal4.dds"},
+"texture" : {"source" : "colormap.tga"},
+"uniforms" : [{"name" : "detail_texture_distance",
+"float_value" : 500.00000000},
+{"name" : "texture_scale",
+"float_value" : .01000000}],
+"backface_culling" : true,
+"alpha_cutout" : false,
 "shadow_receiver" : true,
-"z_test" : true
-}
+"shininess" : 4.00000000,
+"specular" : [1.00000000,
+1.00000000,
+1.00000000],
+"z_test" : true}
 ```
 
-There are some selfexplanatory properties such as shader, alpha_to_coverage, backface_culling, alpha_cutout, shadow_receiver and z_test. Other than that there is a list of textures and a list of uniforms. 
-
+TODO
 
 ## Texture
 
 ```json
-"texture" : 
-{
-"source" : "birch_01_leaves.dds",
-"keep_data" : false,
-"uniform" :  "texture1"
-},
+"texture" : { "source" : "birch_01_leaves.dds" },
 ```
 
-| Name  | Description | 
-| ------------- | ---------------- |
-| source        |  a path to image |
-| keep_data | a flag indicating whether the binary data should be kept in a memory |
-| uniform | name of uniform, it contains the index of the texture |
+TODO
 
 ## Uniforms
 
 ```json
 "uniforms" : [
 {
-"name" : "time",
-"is_editable" : false,
-"time" : 1.00000000
+    "name" : "detail_texture_distance",
+    "float_value" : 500.00000000
+},
+{
+    "name" : "texture_scale",
+    "float_value" : .01000000
 }
-]
+],
 ```
 
 | Name  | Description | 
@@ -160,4 +210,4 @@ There are some selfexplanatory properties such as shader, alpha_to_coverage, bac
 
 # Models
 
-Models can be exported from Blender using export script in exporters/msh_export.py. Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD.
+Models can be exported from Blender using export script in exporters/msh_export.py. However more convenient is to import a model using LumixStudio (Tools->Import asset). Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD.
