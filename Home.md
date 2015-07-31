@@ -1,6 +1,7 @@
 Welcome to the LumixEngine wiki!
 
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
+* [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
     * [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
