@@ -1,8 +1,8 @@
 #How to create a new unit test
 
-1. Open the Visual Studio solution in projects/vs2013/LumixEngine.sln
+1. Open the Visual Studio solution in projects/LumixEngine.sln
 2. There is a unit_tests project
-3. Create a new cpp file in suitable location
+3. Create a new cpp file in suitable location and add it to projects/CMakeLists.txt
 4. Create a function with following prototype:
     ```
     void UT_someTest(const char* params);
