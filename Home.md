@@ -13,4 +13,4 @@ Welcome to the LumixEngine wiki!
 * [Hot reload](https://github.com/nem0/LumixEngine/wiki/Hot-reload)
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
-* [Scripting](https://github.com/nem0/LumixEngine/wiki/Scripting)
+* [Native scripting](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
