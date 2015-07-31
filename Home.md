@@ -1,5 +1,6 @@
 Welcome to the LumixEngine wiki!
 
+* [Compiling](https://github.com/nem0/LumixEngine/wiki/Compiling)
 * [Installation](https://github.com/nem0/LumixEngine/wiki/Installation)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
