@@ -4,4 +4,4 @@
 * Keep it simple, stupid.
 * Templates, C++11, ... use whatever you think is reasonable if it works on all supported platforms.
 * Asserts should not be triggered by data and data can not cause crashes. 
-* Use clang-format, [there is a config for it](https://github.com/nem0/LumixEngine/blob/master/.clang-format)
+* Using clang-format is preferred, [there is a config for it](https://github.com/nem0/LumixEngine/blob/master/.clang-format)
