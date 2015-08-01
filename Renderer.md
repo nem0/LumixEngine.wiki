@@ -95,6 +95,7 @@ Following API is available to pipeline's lua.
 # Shader
 
 Shader consist of three parts:
+
 1. main shader - *.shd
 2. fragment shader source - *_fs.sc
 3. vertex shader source - *_vs.sc
@@ -178,35 +179,38 @@ TODO
 
 ## Texture
 
+Textures in a material are in the same order as slots in a shader.
+
 ```json
 "texture" : { "source" : "birch_01_leaves.dds" },
 ```
 
-TODO
-
 ## Uniforms
 
-```json
+```lua
 "uniforms" : [
 {
-    "name" : "detail_texture_distance",
-    "float_value" : 500.00000000
+    "name" : "mtx",
+    "matrix_value" : [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ]
 },
 {
     "name" : "texture_scale",
     "float_value" : .01000000
+},
+{
+    "name" : "time",
+    "time" : 0
 }
-],
+
+},
 ```
 
-| Name  | Description | 
-| ------------- | ---------------- |
-| source         | name of the uniform |
-| is_editable | is it visible in the editor |
-| time | name of the uniform |
-| int_value or float_value or matrix_value | value of the uniform |
-| time        | current time is used as a value of this uniform, this is updated each frame,  |
+Each uniform must have a _name_ and one of the following:
 
+* _int_value_
+* _float_value_
+* _matrix_value_
+* _time_
 
 # Models
 
