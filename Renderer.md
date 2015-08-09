@@ -137,11 +137,36 @@ texture_slots = {
 Shader should contain four global lua variables:
 
 1. _passes_ - a list of passes 
-2. _vs_combinations_ - vertex shader combination definition
-3. _fs_combinations_ - fragment shader combination definition
+2. _vs_combinations_ - vertex shader combination definition, one array for each pass
+3. _fs_combinations_ - fragment shader combination definition, one array for each pass
 4. _texture_slots_ - slots for textures
 
-TODO
+## Compiling shaders
+
+Shader compiler is an standalone executable shaderc.exe located in [shaders directory](https://github.com/nem0/lumixengine_data/tree/master/shaders). A shader is compiled in binary form and put in shaders/compiled directory. Shaders are automatically compiled when any change is detected or they can be manually compiled using Main menu -> Tools -> Compile shaders. The compilation process consists of following steps:
+
+1. Find all *.shd files in shaders directory.
+2. Enumerate all posible combinations of shader.
+3. Compile all shader combinations. 
+
+## Shader combinations
+
+One *.shd file can result in several binary shaders. A group of binary shaders is generated for each pass. For example shader rigid.shd has three passes - MAIN, POINT_LIGHT and SHADOW. These passes generate three group of binary shaders - rigid_MAIN*.shb, rigid_POINT_LIGHT*.shb and rigid_SHADOW*.shb. Each pass is using the same source code (*_fs.sc and *_vs.sc), however different defines are defined (e.g. POINT_LIGHT pass has POINT_LIGHT defined).
+
+```
+// rigid_fs.sc
+...
+#ifdef POINT_LIGHT
+	gl_FragColor = vec4(1.0, 1.0, 1.0, 1.0);
+#endif 
+ ```
+
+What is more, each group can consist of several binaries. Each binary is build with different set of preprocesor defines. These defines are combination of all values in _fs_combinations_/_vs_combinations_. For example if  _fs_combinations_ contains { "NORMAL_MAPPING", "SPECULAR_TEXTURE" }, four binary files are generated:
+
+* with no defines
+* NORMAL_MAPPING defined
+* SPECULAR_TEXTURE defined
+* both NORMAL_MAPPING and SPECULAR_TEXTURE defined
 
 # Material
 
