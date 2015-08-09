@@ -175,19 +175,34 @@ Materials can be edited using LumixStudio or in any text editor, since they are 
 "z_test" : true}
 ```
 
-TODO
+Material can contain following items:
+
+| Name           | Type | Description |
+| ------------- | ----------- | ----------- |
+| _shader_ | string | path to *.shd file |
+| _texture_ | object | One material can have more than one texture. Textures from a material are mapped to texture slots from *.shd file in the order they are defined. This is automatically managed in the editor. |
+| _uniforms_ | array of objects | array of uniforms. Each uniform has _name_ and value (_int_value_, _float_value_, _matrix_value_ or _time_). |
+| _alpha_cutout_ | bool | shader combination, where ALPHA_CUTOUT macro is defined, is used when _alpha_cutout_ is true |
+| _specular_ | vector3 | send to shader | 
+| _shininess_ | float| send to shader |
+| _shadow_receiver_ | bool | shader combination, where SHADOW_RECEIVER macro is defined, is used when _shadow_receiver_  is true |
+| _z_test_ | bool | enable/disable detph test |
+| _backface_culling_ | bool | enable/disable backface culling |
+| _depth_func_ | enum { lequal, less } | Ignored right now |
+
 
 ## Texture
 
-Textures in a material are in the same order as slots in a shader.
+Textures in a material are in the same order as slots in a shader (*.shd file). There can be more than one texture in single material.
 
 ```json
 "texture" : { "source" : "birch_01_leaves.dds" },
+"texture" : { "source" : "birch_01_normal.dds" },
 ```
 
 ## Uniforms
 
-```lua
+```json
 "uniforms" : [
 {
     "name" : "mtx",
@@ -201,16 +216,15 @@ Textures in a material are in the same order as slots in a shader.
     "name" : "time",
     "time" : 0
 }
-
-},
+],
 ```
 
 Each uniform must have a _name_ and one of the following:
 
-* _int_value_
-* _float_value_
-* _matrix_value_
-* _time_
+* _int_value_ - one integer
+* _float_value_ one float
+* _matrix_value_ - array of 16 floats
+* _time_ - value does not matter
 
 # Models
 
