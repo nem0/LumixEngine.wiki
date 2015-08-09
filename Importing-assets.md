@@ -18,7 +18,7 @@ Right now only following formats can be imported:
 2. Images: dds, gif, jpeg, svg, tga, tiff, bmp, webp, ico
 
 # Blender export script
-There are python scripts for blender in data in directory exporters. 
+There are [python scripts for blender in data in directory exporters](https://github.com/nem0/lumixengine_data/tree/master/exporters). 
 
 # Step by step model import
 
