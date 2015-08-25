@@ -2,6 +2,8 @@ Lua script plugin provides an option to script using Lua. It provides a new type
 
 # Update function
 
+A global function ```function update(dt)``` is called each frame.
+
 # API
 
 ## Engine
@@ -29,4 +31,8 @@ Lua script plugin provides an option to script using Lua. It provides a new type
 
 ## Physics
 
+* ```void API_moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
+
 # Studio scripts
+
+The editor loads all scripts located in plugins/*.lua and executes them during startup.  
