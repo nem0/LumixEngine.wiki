@@ -15,4 +15,4 @@ Welcome to the LumixEngine wiki!
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * [Native scripting](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
-* [Lua scripting (TODO)](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
+* [Lua scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
