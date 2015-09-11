@@ -8,7 +8,7 @@ Welcome to the LumixEngine wiki!
     * [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
 * [Renderer (TODO LOD)](https://github.com/nem0/LumixEngine/wiki/Renderer)
-    * [Terrain (TODO)](https://github.com/nem0/LumixEngine/wiki/Terrain)
+    * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
 * [Animation (TODO)](https://github.com/nem0/LumixEngine/wiki/Animation)
 * [Filesystem (TODO)](https://github.com/nem0/LumixEngine/wiki/Filesystem)
 * [Hot reload](https://github.com/nem0/LumixEngine/wiki/Hot-reload)
