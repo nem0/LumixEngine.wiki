@@ -44,3 +44,46 @@ Note: The texture is RGBA TGBA. The red chennel contains the index of detail tex
 A [special effect](http://www.gamasutra.com/blogs/AndreyMishkinis/20130716/196339/Advanced_Terrain_Texture_Splatting.php) is used to improve the visual of terrain. This brings the better visuals however it is not possible to have more one detail texture per quad anymore. 
 
 # Editing
+
+## Create new terrain
+
+1. Create an entity
+2. Add a terrain componenty to the entity
+3. Set material of the terrain in the property grid - the material must use terrain shader
+4. Set the y_scale of the terrain
+
+## Painting
+
+Following items can be paint on a terrain:
+
+* Height
+* Layers
+* Color
+* Entity
+
+User can select what he wants to paint in the property grid, once a terrain is selected.
+
+### Height
+
+Height brush has 3 modes:
+
+* raise - default
+* lower - hold SHIFT
+* smooth - hold CTRL
+
+### Layers
+
+This brush paints the detail textures. The splat map is modified as a result of using this brush.
+
+### Color
+
+This brush paints the color in the color map.
+
+
+### Entity
+
+This brush is meant to place many instances of an entity on a terrain at once (e.g. to place trees). Only entity templates can be paint with this brush. 
+
+### Saving
+
+Painting changes data only in the computer's memory and files are not modified. Click on one of the three buttons "Heightmap", "Splatmap" or "Colormap" to save the corresponding texture.
