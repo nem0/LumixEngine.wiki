@@ -18,14 +18,15 @@ There are [python scripts for blender in data in directory exporters](https://gi
 # Step by step model import
 
 1. Click on Main Menu -> Tools -> Import asset
-2. Click on the "..." button next to source
-3. Select a file (e.g. *.obj) and click "Open"
-4. Check "Import materials"
-5. Check "Convert to DDS"
-6. Click on the "..." button next to "Output directory"
-7. Select a directory and click "Select folder"
-8. Click on the "Convert" button
-9. The recently created mesh file is located in the destination directory.
+2. Normals are generated if the objects has none. They are flat if the "Smooth normals" checkbox is not checked, smooth otherwise.
+3. Click on the "..." button next to source
+4. Select a file (e.g. *.obj) and click "Open"
+5. Check "Import materials"
+6. Check "Convert to DDS"
+7. Click on the "..." button next to "Output directory"
+8. Select a directory and click "Select folder"
+9. Click on the "Convert" button
+10. The recently created mesh file is located in the destination directory.
 
 ## Animations and physics
 
