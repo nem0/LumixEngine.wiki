@@ -6,7 +6,8 @@ The profiler reports how much time is spent in different parts of engine. This i
 
 Profiler window
 
-![profiler window screenshot](https://raw.githubusercontent.com/nem0/LumixEngine/gh-pages/images/profiler.png)
+![profiler window screenshot](https://cloud.githubusercontent.com/assets/153526/10145208/0dec006e-6622-11e5-98f4-cab0078b7360.png)
+
 
 ```cpp
 void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
@@ -14,7 +15,7 @@ void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
 	PROFILE_FUNCTION();
 ```
 
-To start profiling your game it is necessary to check the first checkbox. Once this checkbox is checked the list view below is filled with data, and a graph is displayed on the bottom of the window. You can navigate in history by clicking on the graph. The green part of the graph is total time of a frame and once you click on a row in the list view, a blue graph appears and it represents time spent in the selected row each frame. A callstack tree is displayed above the graph. The tree can be filtered by "Filter" input and it is possible to use regular expressions.
+To start profiling your game it is necessary to check the first checkbox. Once this checkbox is checked the tree view below is filled with data, and a graph is displayed on the bottom of the window. You can navigate in history by clicking on the graph. 
 
 Once the profiler is recording there is a very small overhead for each record. However if there is more than a hundred of hits per row, the overhead can become noticable. 
 
