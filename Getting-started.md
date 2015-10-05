@@ -19,3 +19,6 @@
 3. Open projects/LumixEngine.sln in Visual Studio 2013
 4. Build the solution
 
+## If anything goes wrong
+All detected errors are logged in error.log in the root of data.
+
