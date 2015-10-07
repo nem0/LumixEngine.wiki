@@ -4,6 +4,7 @@ Welcome to the LumixEngine wiki!
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
+    * [Command line arguments](https://github.com/nem0/LumixEngine/wiki/Command-line)
     * [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
     * [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
