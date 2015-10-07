@@ -253,4 +253,4 @@ Each uniform must have a _name_ and one of the following:
 
 # Models
 
-Models can be exported from Blender using export script in exporters/msh_export.py. However more convenient is to import a model using LumixStudio (Tools->Import asset). Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD.
+Models can be exported from Blender using export script in exporters/msh_export.py. However more convenient is to import a model using LumixStudio (Tools->Import asset). Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD. You can learn more about LODs in [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
