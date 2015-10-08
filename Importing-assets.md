@@ -12,6 +12,37 @@ Right now only following formats can be imported:
 1. [All formats supported by Assimp](http://assimp.sourceforge.net/main_features_formats.html), i.e. Blender 3D, Wavefront OBJ, Collada, 3ds Max 3DS and many more
 2. Images: jpeg, dds, tga, png, bmp, psd, gif, hdr, pic, pnm - however not every feature of every format is supported.
 
+# Level of detail
+
+Each model can consist of several meshes and each mesh can have different level of detail. A game object can have visible only meshes with same level of detail. Level of detail is determined from the name of the mesh. The format is as follows:
+
+**name**_**factor**_LOD**level** 
+
+* name - is any descriptive name and has no effect on LOD
+* factor - is a factor of LOD - Right now it is maximal distance a LOD is visible. If factor is not present, the distance is unlimited.
+* level - Single game object can have visible only meshes with same level. These must start from 0 and every level from 0 to the last level must be available.
+
+If no mesh with this format is detected, only one LOD with unlimited distance is assumed.
+
+##Examples
+
+model car with correct LODs:
+* car_10_LOD0 - the first LOD of car, visible up to 10 meters
+* wheels_10_LOD0 - the first LOD of wheels, visible up to 10 meters
+* car_30_LOD1 - the second LOD of car, visible up to 30 meters, notice there are no wheels in the second LOD
+* car__LOD2 - the last LOD of car, unlimited distance
+
+model tree with default LOD with unlimied distance:
+* tree_trunk
+* tree_leaves
+
+model house with incorrect LODs:
+* house_10_LOD1 - error: missing LOD0
+* doors_10_LOD1 
+* doors_10_LOD2 - error: LOD2 has the same factor as LOD1
+ 
+
+
 # Blender export script
 There are [python scripts for blender in data in directory exporters](https://github.com/nem0/lumixengine_data/tree/master/exporters). 
 
