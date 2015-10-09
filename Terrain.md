@@ -23,7 +23,9 @@ A heightmap must be a 16bit raw texture or RGBA TGA. Only one channel from TGA i
 
 ## Detail diffuse and normal maps
 
-These are textures applied on terrain close to the camera. This distance can be set in the material. Detail textures are tiles on terrain (i.e. on 256x256 terrain, a detail texture is repeated 256 times in one axis and 256 in the other one). Tiling can be set in the material. Detail textures must be in 3d DDS format, diffuse in one file and normal in another.
+These are textures applied on terrain close to the camera. This distance can be set in the material. Detail textures are tiles on terrain (i.e. on 256x256 terrain, a detail texture is repeated 256 times in one axis and 256 in the other one). Tiling can be set in the material. Detail textures must have a form of texture atlas. It means that all textures must be in 2x2, 3x3 or 4x4 grid (use the closest grid, e.g. for 4 detail textures use 2x2, for 5 detail texture use 3x3). Each detail texture must be tiled in the atlas in 4 copies, because otherwise mipmaps would blur diferent detail textures together. Used grid must be selected in a material, because LumixEngine has no way of knowing the size of grid.
+
+![atlas](https://cloud.githubusercontent.com/assets/153526/10405605/40982de2-6eda-11e5-9e0d-ff42c5c5d870.png)
 
 ## A color map
 
