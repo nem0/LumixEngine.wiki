@@ -65,4 +65,7 @@ The same method can be used to import an animation or physics.
 
 ## Convert to DDS
 
-Check this checkbox if the source textures are not in a format LumixEngine understands. DDS created this way are not compressed and they have no mipmaps therefore it is preferred if these textures are created manually.
+Check this checkbox if the source textures are not in a format Lumix Engine understands. DDS created this way are not compressed and they have no mipmaps therefore it is preferred if these textures are created manually.
+
+## Convert to raw
+Lumix Engine uses 16bit raw textures as heightmaps. This format is not commonly supported by image editors, therefore Lumix Engine has an option to convert a bitmap with some known format to raw image. Check this checkbox only if you intend to use the bitmap as heightmap. Red channel is taken from the source image and saved as one 16bit value in the output raw image. Since the source can have only 256 values and the output can have 256*256 values, source can be scaled by some user-defined value. 
