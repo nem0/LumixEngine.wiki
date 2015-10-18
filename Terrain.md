@@ -67,11 +67,12 @@ User can select what he wants to paint in the property grid, once a terrain is s
 
 ### Height
 
-Height brush has 3 modes:
+Height brush has 4 modes:
 
 * raise - default
-* lower - hold SHIFT
-* smooth - hold CTRL
+* lower - enabled by a keypress, which can be set in the settings
+* smooth - enabled by a keypress, which can be set in the settings
+* flat - enabled by a checkbox
 
 ### Layers
 
