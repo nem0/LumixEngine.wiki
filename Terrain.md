@@ -85,7 +85,7 @@ This brush paints the color in the color map.
 
 ### Entity
 
-This brush is meant to place many instances of an entity on a terrain at once (e.g. to place trees). Only entity templates can be paint with this brush. 
+This brush is meant to place many instances of an entity on a terrain at once (e.g. to place trees). Only [entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates) can be paint with this brush. It is also possible to remove entities with this tool. Remove mode is enabled by a keypress, which can be set in the settings.
 
 ### Saving
 
