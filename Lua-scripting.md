@@ -1,8 +1,8 @@
-Lua script plugin provides an option to script using Lua. It provides a new type of component, which points to a lua script file. This file is executed when a game starts. 
+Lua script plugin provides an option to script using Lua. It provides a new type of component, which points to a lua script file. This file is executed when a game starts. Each component has lua sandboxed - it means that all variables and function are not accessible from other components unless they are put in the global table _G.
 
 # Update function
 
-A global function ```function update(dt)``` is called each frame.
+Each script can contain ```function update(dt)``` and this function is called each frame.
 
 # API
 
