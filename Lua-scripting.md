@@ -35,5 +35,5 @@ Each script can contain ```function update(dt)``` and this function is called ea
 
 ## Audio
 
-* ```void API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
+* ```number API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
 * ```void API_setSoundVolume(Scene scene, number sound_id, number volume)```
