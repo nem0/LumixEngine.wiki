@@ -32,3 +32,8 @@ Each script can contain ```function update(dt)``` and this function is called ea
 ## Physics
 
 * ```void API_moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
+
+## Audio
+
+* ```void API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
+* ```void API_setSoundVolume(Scene scene, number sound_id, number volume)```
