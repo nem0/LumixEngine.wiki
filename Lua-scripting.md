@@ -42,6 +42,14 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 
 * ```void API_moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
 
+If two entities with physical a component collides, onContact function is called in script on both of them:
+
+```
+function onContact(entity)
+  API_logError("not implemented - onContact(" .. entity .. ")")
+end
+```
+
 ## Audio
 
 * ```number API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
