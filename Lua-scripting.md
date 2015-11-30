@@ -14,6 +14,14 @@ Each script can contain ```function update(dt)``` and this function is called ea
 * ```Universe g_universe```
 * ```Engine g_engine```
 
+All scenes are visible to script as global variables, each with prefix "g_scene_" and ends with the name of a plugin, e.g.: 
+
+* ```g_scene_renderer```
+* ```g_scene_animation```
+* ```g_scene_audio```
+* ```g_scene_physics```
+* ```g_scene_lua_script```
+
 ### Functions
 
 * ```Table API_getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
