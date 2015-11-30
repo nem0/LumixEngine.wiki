@@ -1,6 +1,5 @@
 The profiler reports how much time is spent in different parts of engine. This is very helpful when you want to optimize your game. Parts of the engine you want to track must be marked by following macros:
 
-* BEGIN_PROFILE_BLOCK / END_PROFILE_BLOCK
 * PROFILE_FUNCTION
 * PROFILE_BLOCK
 
