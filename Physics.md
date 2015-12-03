@@ -5,3 +5,8 @@ There are 4 physics component types:
 * Mesh
 * Heightfield
 * Character controller
+
+Contact
+--------
+
+When two rigid bodies collide, contact event is generated and sent to script.
