@@ -55,5 +55,5 @@ end
 
 ## Audio
 
-* ```number API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
-* ```void API_setSoundVolume(Scene scene, number sound_id, number volume)```
+* ```SoundHandle API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
+* ```void API_setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
