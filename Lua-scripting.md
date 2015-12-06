@@ -40,6 +40,10 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 ## Physics
 
 * ```void API_moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
+* ```number API_getActorSpeed(Scene scene, Component cmp)```
+* ```Component getActorComponent(Scene scene, Entity entity)```
+* ```void putToSleep(Scene scene, Entity entity)```
+* ```void applyForceToActor(Scene scene, Component component, number x, number y, number z)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
