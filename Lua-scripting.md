@@ -25,7 +25,6 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 ### Functions
 
 * ```Table API_getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
-* ```Scene API_getScene(UniverseContext ctx, string name)```
 * ```void API_setEntityPosition(Universe univ, Entity entity, number x, number y, number z)```
 * ```void API_setEntityRotation(Universe univ, Entity entity, number x, number y, number z, number angle)```
 * ```void API_setEntityLocalRotation(UniverseContext univ, Entity entity, number x, number y, number z, number angle)```
