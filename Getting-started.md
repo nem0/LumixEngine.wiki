@@ -13,7 +13,7 @@
 ## How to compile Lumix Engine on Windows
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
 2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
-3. Execute genie.bat located in directory projects
+3. Execute genie.bat located in directory projects in the source code
   * Many files should be generated in _projects/tmp_ directory, one of them is _LumixEngine.sln_
 4. Open projects/tmp/LumixEngine.sln in Visual Studio 2013
 5. Build the solution
