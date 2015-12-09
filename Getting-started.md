@@ -19,6 +19,8 @@
 5. Build the solution
 6. point working directory to data and run the "studio" project
 
+[Watch it on YouTube](https://www.youtube.com/watch?v=gawUcRZyYtM&feature=youtu.be)
+
 ## If anything goes wrong
 All detected errors are logged in error.log in the root of data.
 
