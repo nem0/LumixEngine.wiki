@@ -19,4 +19,4 @@ Welcome to the LumixEngine wiki!
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * [Native scripting](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
 * [Lua scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
-* [Audio (TODO)](https://github.com/nem0/LumixEngine/wiki/Audio)
+* [Audio](https://github.com/nem0/LumixEngine/wiki/Audio)
