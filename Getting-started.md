@@ -16,6 +16,7 @@
   * Many files should be generated in _projects/tmp_ directory, one of them is _LumixEngine.sln_
 3. Open projects/tmp/LumixEngine.sln in Visual Studio 2013
 4. Build the solution
+5. point working directory to data and run the "studio" project
 
 ## If anything goes wrong
 All detected errors are logged in error.log in the root of data.
