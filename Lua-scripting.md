@@ -35,6 +35,8 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
 * ```{x, y, z} Engine.multVecQuat(number x, number y, number z, number axis_x, number axis_y, number axis_z, number angle)```
+* ```Component Engine.getRenderable(Scene scene, Entity entity)```
+* ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 
 
 ## Physics
