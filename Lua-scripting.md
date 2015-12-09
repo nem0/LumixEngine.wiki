@@ -24,26 +24,26 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 
 ### Functions
 
-* ```Table API_getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
-* ```void API_setEntityPosition(Universe univ, Entity entity, number x, number y, number z)```
-* ```void API_setEntityRotation(Universe univ, Entity entity, number x, number y, number z, number angle)```
-* ```void API_setEntityLocalRotation(UniverseContext univ, Entity entity, number x, number y, number z, number angle)```
-* ```void API_setRenderablePath(Scene scene, Component cmp, string path)```
-* ```number API_getInputActionValue(Engine engine, number action)```
-* ```void API_addInputAction(Engine engine, number action, number type, number key)```
-* ```Component API_createComponent(Scene scene, string type, Entity entity)```
-* ```void API_logError(string text)```
-* ```void API_logInfo(string text)```
-* ```{x, y, z} API_multVecQuat(number x, number y, number z, number axis_x, number axis_y, number axis_z, number angle)```
+* ```Table Engine.getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
+* ```void Engine.setEntityPosition(Universe univ, Entity entity, number x, number y, number z)```
+* ```void Engine.setEntityRotation(Universe univ, Entity entity, number x, number y, number z, number angle)```
+* ```void Engine.setEntityLocalRotation(UniverseContext univ, Entity entity, number x, number y, number z, number angle)```
+* ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
+* ```number Engine.getInputActionValue(Engine engine, number action)```
+* ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
+* ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
+* ```void Engine.logError(string text)```
+* ```void Engine.logInfo(string text)```
+* ```{x, y, z} Engine.multVecQuat(number x, number y, number z, number axis_x, number axis_y, number axis_z, number angle)```
 
 
 ## Physics
 
-* ```void API_moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
-* ```number API_getActorSpeed(Scene scene, Component cmp)```
-* ```Component getActorComponent(Scene scene, Entity entity)```
-* ```void putToSleep(Scene scene, Entity entity)```
-* ```void applyForceToActor(Scene scene, Component component, number x, number y, number z)```
+* ```void Physics.moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
+* ```number Physics.getActorSpeed(Scene scene, Component cmp)```
+* ```Component Physics.getActorComponent(Scene scene, Entity entity)```
+* ```void Physics.putToSleep(Scene scene, Entity entity)```
+* ```void Physics.applyForceToActor(Scene scene, Component component, number x, number y, number z)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
@@ -55,5 +55,6 @@ end
 
 ## Audio
 
-* ```SoundHandle API_playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
-* ```void API_setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
+* ```SoundHandle Audio.playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
+* ```void Audio.setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
+* ```void setEcho(IScene* scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
