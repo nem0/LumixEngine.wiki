@@ -57,4 +57,4 @@ end
 
 * ```SoundHandle Audio.playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
 * ```void Audio.setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
-* ```void setEcho(IScene* scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
+* ```void Audio.setEcho(IScene* scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
