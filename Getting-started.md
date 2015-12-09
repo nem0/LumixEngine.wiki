@@ -8,15 +8,13 @@
 ## Prerequisites
 
 * [Visual Studio 2013](https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx)
-* [CMake](http://www.cmake.org/)
 * Git client (not required, but preferred)
 
 ## How to compile Lumix Engine on Windows
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
-2. Execute run_cmake.bat located in projects/run_cmake.bat
-  * Many files should be generated in _projects_ directory, one of them is _LumixEngine.sln_
-  * CMake GUI can be used
-3. Open projects/LumixEngine.sln in Visual Studio 2013
+2. Execute genie.bat located in directory projects
+  * Many files should be generated in _projects/tmp_ directory, one of them is _LumixEngine.sln_
+3. Open projects/tmp/LumixEngine.sln in Visual Studio 2013
 4. Build the solution
 
 ## If anything goes wrong
