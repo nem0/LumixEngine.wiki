@@ -22,30 +22,34 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 * ```g_scene_physics```
 * ```g_scene_lua_script```
 
+### Types
+
+Other than standard lua types there is one more - Vec3. It is just table with three numbers.
+
 ### Functions
 
 * ```Table Engine.getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
-* ```void Engine.setEntityPosition(Universe univ, Entity entity, number x, number y, number z)```
-* ```void Engine.setEntityRotation(Universe univ, Entity entity, number x, number y, number z, number angle)```
-* ```void Engine.setEntityLocalRotation(UniverseContext univ, Entity entity, number x, number y, number z, number angle)```
+* ```void Engine.setEntityPosition(Universe univ, Entity entity, Vec3 position)```
+* ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
+* ```void Engine.setEntityLocalRotation(UniverseContext univ, Entity entity, Vec3 axis, number angle)```
 * ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
 * ```number Engine.getInputActionValue(Engine engine, number action)```
 * ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
-* ```{x, y, z} Engine.multVecQuat(number x, number y, number z, number axis_x, number axis_y, number axis_z, number angle)```
+* ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 
 
 ## Physics
 
-* ```void Physics.moveController(Scene scene, Component cmp, number x, number y, number z, number time_delta)```
+* ```void Physics.moveController(Scene scene, Component cmp, Vec3 velocity, number time_delta)```
 * ```number Physics.getActorSpeed(Scene scene, Component cmp)```
 * ```Component Physics.getActorComponent(Scene scene, Entity entity)```
 * ```void Physics.putToSleep(Scene scene, Entity entity)```
-* ```void Physics.applyForceToActor(Scene scene, Component component, number x, number y, number z)```
+* ```void Physics.applyForceToActor(Scene scene, Component component, Vec3 force)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
