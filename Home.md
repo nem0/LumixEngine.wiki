@@ -1,4 +1,4 @@
-Welcome to the LumixEngine wiki!
+Welcome to the Lumix Engine wiki!
 
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
