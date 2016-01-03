@@ -23,5 +23,13 @@ Once the profiler is recording there is a very small overhead for each record. H
 Other than tracking time profiler can be used to track integer values, which are displayed the same way as time
 
 ```
-PROFILE_INT
+	void renderMeshes(const Array<RenderableMesh>& meshes)
+	{
+		PROFILE_FUNCTION();
+		if (meshes.empty()) return;
+
+		Renderable* renderables = m_scene->getRenderables();
+		PROFILE_INT("mesh count", meshes.size());
 ```
+
+If the PROFILE_INT is called several times per frame, the resulting value is the sum of all calls. 
