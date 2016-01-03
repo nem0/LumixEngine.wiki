@@ -9,7 +9,7 @@ There are 4 physics component types:
 Contact
 --------
 
-When two rigid bodies collide, contact event is generated and sent to script.
+When two rigid bodies collide, contact event is generated and sent to script - function onContact(entity, x, y, z) is called. 
 
 Collision filters
 --------
