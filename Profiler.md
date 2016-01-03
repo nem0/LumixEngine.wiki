@@ -18,3 +18,10 @@ To start profiling your game it is necessary to check the first checkbox. Once t
 
 Once the profiler is recording there is a very small overhead for each record. However if there is more than a hundred of hits per row, the overhead can become noticable. 
 
+# Profiling values
+
+Other than tracking time profiler can be used to track integer values, which are displayed the same way as time
+
+```
+PROFILE_INT
+```
