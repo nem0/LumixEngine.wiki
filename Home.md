@@ -2,6 +2,7 @@ Welcome to the Lumix Engine wiki!
 
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
+* [Plugin](https://github.com/nem0/LumixEngine/wiki/Plugin-Architecture)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
     * [Command line arguments](https://github.com/nem0/LumixEngine/wiki/Command-line)
