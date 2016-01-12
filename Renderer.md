@@ -90,7 +90,7 @@ Following API is available to pipeline's lua.
 | renderDebugLines(object pipeline) | render debug lines |
 | print(number x, number y, string text) | render debug text at specified position |
 | setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader |
-|executeCustomCommand(object pipeline, string command) | execute custom command, bind in code |
+|executeCustomCommand(object pipeline, string command) | execute custom command, bind in code, it can be written also as command(pipeline), e.g. executeCustomCommand(pipeline, "renderGizmos") equals to renderGizmos(pipeline) |
 
 # Shader
 
