@@ -48,7 +48,7 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 * ```void Physics.moveController(Scene scene, Component cmp, Vec3 velocity, number time_delta)```
 * ```number Physics.getActorSpeed(Scene scene, Component cmp)```
 * ```Component Physics.getActorComponent(Scene scene, Entity entity)```
-* ```void Physics.putToSleep(Scene scene, Entity entity)```
+* ```void Physics.putToSleep(Scene scene, Component component)```
 * ```void Physics.applyForceToActor(Scene scene, Component component, Vec3 force)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
