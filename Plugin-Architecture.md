@@ -9,4 +9,4 @@ Example:
 * Lua script should be in a plugin because some users might want to use different scripting language
 * Filesystem wrapper should be in the engine because probably every game uses it.
 
-Plugins make possible for users to use only functionality they desire or replace anything they want to. It is possible to install new plugin just by copying single dynamic library next to the executable and it is automatically loaded by the engine. On the other hand user can uninstall any plugin just by removing its dynamic library. At the moment there are several plugins: audio, lua, physics. Renderer is also a plugin however it is too tightly coupled with the engine at the moment.
+Plugins make possible for users to use only functionality they desire or replace anything they want to. It is possible to install new plugin just by copying single dynamic library next to the executable and it is automatically loaded by the engine. On the other hand user can uninstall any plugin just by removing its dynamic library. At the moment there are several plugins: audio, lua, physics, renderer. 
