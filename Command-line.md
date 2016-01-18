@@ -3,3 +3,9 @@
   ```
   studio.exe -plugin physics.dll -plugin animation.dll
   ```
+
+* -run_script path/script.lua - execute lua script in the editor, available [API documentation](https://github.com/nem0/LumixEngine/wiki/Editor-tests)
+
+  ```
+  studio.exe -run_script unit_tests/editor/main.lua
+  ```
