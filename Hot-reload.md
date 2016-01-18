@@ -4,7 +4,6 @@ Resources include:
 * material
 * texture
 * model
-* pipeline
 * shader
 * animation 
 
