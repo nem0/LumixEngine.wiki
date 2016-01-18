@@ -7,22 +7,9 @@
     ```
     void UT_someTest(const char* params);
     ```
-5. fill the function with your tests
+5. fill the function with your tests using macro LUMIX_EXPECT(bool)
 6. register the function with following macro:
     ```
     REGISTER_TEST("unit_tests/core/someTest", UT_someTest, "")
     ```
 
-You can use any of the following macros in your function:
-* LUMIX_EXPECT_EQ
-* LUMIX_EXPECT_NE
-* LUMIX_EXPECT_GT
-* LUMIX_EXPECT_LT
-* LUMIX_EXPECT_GE
-* LUMIX_EXPECT_LE
-* LUMIX_EXPECT_CLOSE_EQ
-* LUMIX_EXPECT_CLOSE_NE
-* LUMIX_EXPECT_TRUE
-* LUMIX_EXPECT_FALSE
-* LUMIX_EXPECT_NULL
-* LUMIX_EXPECT_NOT_NULL
