@@ -2,7 +2,7 @@ LumixEngine uses its own format for models and animations, however artists expor
 
 # Import asset dialog
 
-![et2](https://cloud.githubusercontent.com/assets/153526/10145664/b4451732-6624-11e5-8999-e10d3547e8a6.png)
+![import_asset](https://cloud.githubusercontent.com/assets/153526/12404770/d85c4f6a-be3e-11e5-828f-b9c3e8c55099.png)
 
 We can import an asset using Import asset dialog. This dialog can be displayed by Main Menu -> Tools -> Import asset.
 
@@ -68,4 +68,11 @@ The same method can be used to import an animation or physics.
 Check this checkbox if the source textures are not in a format Lumix Engine understands. DDS created this way are not compressed and they have no mipmaps therefore it is preferred if these textures are created manually.
 
 ## Convert to raw
-This option is only available when importing textures, not models. Lumix Engine uses 16bit raw textures as heightmaps. This format is not commonly supported by image editors, therefore Lumix Engine has an option to convert a bitmap with some known format to raw image. Check this checkbox only if you intend to use the bitmap as heightmap. Red channel is taken from the source image and saved as one 16bit value in the output raw image. Since the source can have only 256 values and the output can have 256*256 values, source can be scaled by some user-defined value. 
+This option is only available when importing textures, not models. Lumix Engine uses 16bit raw textures as heightmaps. This format is not commonly supported by image editors, therefore Lumix Engine has an option to convert a bitmap with some known format to raw image. Check this checkbox only if you intend to use the bitmap as heightmap. Red channel is taken from the source image and saved as one 16bit value in the output raw image. Since the source can have only 256 values and the output can have 256*256 values, source can be scaled by some user-defined value.
+
+## Advanced model options
+
+When importing a model it is possible to scale it or swap its Y/Z axes.
+
+
+ 
