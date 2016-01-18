@@ -21,7 +21,7 @@ Welcome to the Lumix Engine wiki!
 * [Lua scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
 * [Native scripting](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
-* [Render tests (TODO)](https://github.com/nem0/LumixEngine/wiki/Render-tests)
+* [Render tests](https://github.com/nem0/LumixEngine/wiki/Render-tests)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * Demos
     * [Checkers](https://github.com/nem0/LumixEngine/wiki/Demo-checkers)
