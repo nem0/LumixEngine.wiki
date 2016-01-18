@@ -15,7 +15,7 @@ Welcome to the Lumix Engine wiki!
     * [Particle system (WIP)](https://github.com/nem0/LumixEngine/wiki/Particle-system)
 * [Animation (TODO)](https://github.com/nem0/LumixEngine/wiki/Animation)
 * [Audio](https://github.com/nem0/LumixEngine/wiki/Audio)
-* [Editor tests (TODO)](https://github.com/nem0/LumixEngine/wiki/Editor-tests)
+* [Editor tests](https://github.com/nem0/LumixEngine/wiki/Editor-tests)
 * [Filesystem (TODO)](https://github.com/nem0/LumixEngine/wiki/Filesystem)
 * [Hot reload](https://github.com/nem0/LumixEngine/wiki/Hot-reload)
 * [Lua scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
