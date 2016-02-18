@@ -26,3 +26,4 @@ Welcome to the Lumix Engine wiki!
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
 * Demos
     * [Checkers](https://github.com/nem0/LumixEngine/wiki/Demo-checkers)
+* [Knowledge base](https://github.com/nem0/LumixEngine/wiki/Knowledge-base)
