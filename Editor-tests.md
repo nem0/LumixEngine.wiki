@@ -62,7 +62,7 @@ Editor.compileShaders(Editor.shader_compiler, true)
 Editor.exit(Editor.editor, 0)
 ```
 
-Run all editor tests
+Run all editor tests:
 
 ```lua
 Editor.logInfo(Editor.editor, "Commencing editor tests");
