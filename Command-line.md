@@ -9,3 +9,5 @@
   ```
   studio.exe -run_script unit_tests/editor/main.lua
   ```
+
+* -data_dir path/dir - use this directory as data directory, assets can still be located relative to executable
