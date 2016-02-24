@@ -64,3 +64,14 @@ end
 * ```SoundHandle Audio.playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
 * ```void Audio.setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
 * ```void Audio.setEcho(IScene* scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
+
+## Renderer
+
+* ```void Renderer.setFogDensity(Scene scene, GlobalLight component, number density)```
+* ```number Renderer.getFogDensity(Scene scene, GlobalLight component)```
+* ```void Renderer.setFogBottom(Scene scene, GlobalLight component, number bottom)```
+* ```number Renderer.getFogBottom(Scene scene, GlobalLight component)```
+* ```void Renderer.setFogHeight(Scene scene, GlobalLight component, number height)```
+* ```number Renderer.getFogHeight(Scene scene, GlobalLight component)```
+* ```void Renderer.setFogColor(Scene scene, GlobalLight component, Vec3 color)```
+* ```Vec3 Renderer.getFogColor(Scene scene, GlobalLight component)```
