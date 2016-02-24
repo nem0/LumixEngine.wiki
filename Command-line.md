@@ -11,3 +11,7 @@
   ```
 
 * -data_dir path/dir - use this directory as data directory, assets can still be located relative to executable
+
+  ```
+  studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
+  ```
