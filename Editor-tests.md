@@ -35,6 +35,11 @@ bool Editor.runTest(Editor editor, string undo_stack_path, string universe path)
 
 Load commands saved in _undo_stack_pack_, execute them and compare the resulting universe with _universe_path_. Returns true if the result is the same.
 
+```
+Editor.editor
+```
+Editor instance
+
 # Editor tests
 
 Thanks to save/load command functionality and editor scripts it is easy to test different editor functions. This is done automatically during every build on [AppVeyor](https://ci.appveyor.com/project/nem0/lumixengine) by executing following command line 
