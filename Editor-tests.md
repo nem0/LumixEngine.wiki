@@ -40,6 +40,18 @@ Editor.editor
 ```
 Editor instance
 
+```
+Editor.shader_compiler
+```
+
+Shader compiler instance
+
+```
+void Editor.compileShaders(bool wait)
+```
+
+Compile all old shaders. It waits for finish if _wait_ == true
+
 # Editor tests
 
 Thanks to save/load command functionality and editor scripts it is easy to test different editor functions. This is done automatically during every build on [AppVeyor](https://ci.appveyor.com/project/nem0/lumixengine) by executing following command line 
