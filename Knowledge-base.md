@@ -15,6 +15,10 @@
 * [DOF](http://encelo.netsons.org/2008/04/15/depth-of-field-reloaded/)
 * [Film grain](http://devlog-martinsh.blogspot.sk/2013/05/image-imperfections-and-film-grain-post.html)
 
+## Shadows
+
+[SSDM](https://software.intel.com/sites/default/files/m/d/4/1/d/8/sampleDistributionShadowMaps_SIGGRAPH2010_notes.pdf)
+
 ## Vegetation
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
