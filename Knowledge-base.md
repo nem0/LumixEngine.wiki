@@ -17,7 +17,7 @@
 
 ## Shadows
 
-[SSDM](https://software.intel.com/sites/default/files/m/d/4/1/d/8/sampleDistributionShadowMaps_SIGGRAPH2010_notes.pdf)
+* [SSDM](https://software.intel.com/sites/default/files/m/d/4/1/d/8/sampleDistributionShadowMaps_SIGGRAPH2010_notes.pdf)
 
 ## Vegetation
 
