@@ -10,7 +10,6 @@ Each script can contain ```function update(dt)``` and this function is called ea
 
 ### Global variables
 
-* ```UniverseContext g_universe_context```
 * ```Universe g_universe```
 * ```Engine g_engine```
 
@@ -75,3 +74,11 @@ end
 * ```number Renderer.getFogHeight(Scene scene, GlobalLight component)```
 * ```void Renderer.setFogColor(Scene scene, GlobalLight component, Vec3 color)```
 * ```Vec3 Renderer.getFogColor(Scene scene, GlobalLight component)```
+* ```string Renderer.getCameraSlot(Camera component)```
+* ```Camera Renderer.getCameraComponent(Entity entity)```
+* ```Renderable Renderer.getRenderableComponent(Entity entity)```
+* ```void Renderer.addDebugCross(Vec3 center, float size, number rgba_color, float life)```
+* ```Material Renderer.getTerrainMaterial(Terrain component)```
+* ```Texture Renderer.getMaterialTexture(Material material, number texture_index)``
+* ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, int material_index, string path)```
+* ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
