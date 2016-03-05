@@ -79,6 +79,6 @@ end
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
 * ```void Renderer.addDebugCross(Vec3 center, float size, number rgba_color, float life)```
 * ```Material Renderer.getTerrainMaterial(Terrain component)```
-* ```Texture Renderer.getMaterialTexture(Material material, number texture_index)``
+* ```Texture Renderer.getMaterialTexture(Material material, number texture_index)```
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, int material_index, string path)```
 * ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
