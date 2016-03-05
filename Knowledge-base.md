@@ -22,3 +22,9 @@
 ## Vegetation
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
+
+# Development
+
+## Debugging
+
+* [Source indexing for github](https://gist.github.com/baldurk/c6feb31b0305125c6d1a)
