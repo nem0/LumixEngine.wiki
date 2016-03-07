@@ -21,6 +21,21 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 * ```g_scene_physics```
 * ```g_scene_lua_script```
 
+### Properties
+
+Every Vec3 and color property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
+
+1. Remove all non-alphabetic characters,
+2. If a character is after non-alphabetic character in the source name, it is uppercase in the Lua name.
+
+For example:
+
+```Lua
+-- property Fog color
+GlobalLight.setFogColor(g_scene_renderer, cmp, {1, 0, 1})
+local color = GlobalLight.getFogColor(g_scene_renderer, cmp) -- color == {1, 0, 1}
+```
+
 ### Types
 
 Other than standard lua types there is one more - Vec3. It is just table with three numbers.
