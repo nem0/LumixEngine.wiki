@@ -23,7 +23,7 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 
 ### Properties
 
-Every Vec3 and color property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
+Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
 
 1. Remove all non-alphabetic characters,
 2. If a character is after non-alphabetic character in the source name, it is uppercase in the Lua name.
