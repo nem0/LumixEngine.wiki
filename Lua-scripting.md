@@ -44,8 +44,9 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 
 * ```Table Engine.getEnvironment(Scene scene, Entity entity)``` [#620](../../issues/620)
 * ```void Engine.setEntityPosition(Universe univ, Entity entity, Vec3 position)```
+* ```Vec3 Engine.getEntityPosition(Universe univ, Entity entity)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
-* ```void Engine.setEntityLocalRotation(UniverseContext univ, Entity entity, Vec3 axis, number angle)```
+* ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
 * ```number Engine.getInputActionValue(Engine engine, number action)```
 * ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
