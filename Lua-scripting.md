@@ -23,16 +23,16 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 
 ### Constants
 
-```Engine.INPUT_TYPE_DOWN```
-```Engine.INPUT_TYPE_PRESSED```
-```Engine.INPUT_TYPE_MOUSE_X```
-```Engine.INPUT_TYPE_MOUSE_Y```
-```Engine.INPUT_TYPE_LTHUMB_X```
-```Engine.INPUT_TYPE_LTHUMB_Y```
-```Engine.INPUT_TYPE_RTHUMB_X```
-```Engine.INPUT_TYPE_RTHUMB_Y```
-```Engine.INPUT_TYPE_RTRIGGER```
-```Engine.INPUT_TYPE_LTRIGGER```
+* ```Engine.INPUT_TYPE_DOWN```
+* ```Engine.INPUT_TYPE_PRESSED```
+* ```Engine.INPUT_TYPE_MOUSE_X```
+* ```Engine.INPUT_TYPE_MOUSE_Y```
+* ```Engine.INPUT_TYPE_LTHUMB_X```
+* ```Engine.INPUT_TYPE_LTHUMB_Y```
+* ```Engine.INPUT_TYPE_RTHUMB_X```
+* ```Engine.INPUT_TYPE_RTHUMB_Y```
+* ```Engine.INPUT_TYPE_RTRIGGER```
+* ```Engine.INPUT_TYPE_LTRIGGER```
 
 ### Properties
 
