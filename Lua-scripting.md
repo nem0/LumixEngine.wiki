@@ -21,6 +21,19 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 * ```g_scene_physics```
 * ```g_scene_lua_script```
 
+### Constants
+
+```Engine.INPUT_TYPE_DOWN```
+```Engine.INPUT_TYPE_PRESSED```
+```Engine.INPUT_TYPE_MOUSE_X```
+```Engine.INPUT_TYPE_MOUSE_Y```
+```Engine.INPUT_TYPE_LTHUMB_X```
+```Engine.INPUT_TYPE_LTHUMB_Y```
+```Engine.INPUT_TYPE_RTHUMB_X```
+```Engine.INPUT_TYPE_RTHUMB_Y```
+```Engine.INPUT_TYPE_RTRIGGER```
+```Engine.INPUT_TYPE_LTRIGGER```
+
 ### Properties
 
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
