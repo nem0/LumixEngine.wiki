@@ -28,3 +28,7 @@
 ## Debugging
 
 * [Source indexing for github](https://gist.github.com/baldurk/c6feb31b0305125c6d1a)
+
+# Misc
+
+* [The Game Outcomes project](http://www.gamasutra.com/blogs/PaulTozour/20150126/235024/The_Game_Outcomes_Project_Part_5_What_Great_Teams_Do.php)
