@@ -6,6 +6,10 @@
 * [Various effects in Witcher 3](http://www.geforce.com/whats-new/guides/the-witcher-3-wild-hunt-graphics-performance-and-tweaking-guide)
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
 
+## PBR
+
+* [PBR](https://jmonkeyengine.org/301308/physically-based-rendering-part-3/)
+
 ## Particles
 
 * [Scripting particles - BitSquid](http://www.gdcvault.com/play/1020176/Scripting-Particles-Getting-Native-Speed)
