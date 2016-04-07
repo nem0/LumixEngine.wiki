@@ -120,7 +120,7 @@ end
 Editor.importAsset(Editor.editor, 
 {
 	{ 
-		src = "C:\\Users\\User\\Downloads\\deer1.dae" ,
+		src = "C:\\some\\path\\obj_part1.dae" ,
 		materials = {
 			{ 
 				import = true,
@@ -142,6 +142,7 @@ Editor.importAsset(Editor.editor,
 				import = false
 			}
 		}
-	}
+	},
+	{ src = "C:\\some\\path\\obj_part2.dae" }
 })
 ```
