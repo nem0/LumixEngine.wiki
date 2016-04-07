@@ -1,7 +1,7 @@
-Each build on [AppVeyor](https://ci.appveyor.com/project/nem0/lumixengine) also executes a bunch of render tests. It is all controlled by following algorithm:
+Each build on [AppVeyor](https://ci.appveyor.com/project/nem0/lumixengine) also executes a bunch of render tests. It is all controlled by lua script unit_tests\render_tests\main.lua:
 
-1. Scan directory _render_test_ in [data](https://github.com/nem0/lumixengine_data/tree/master/render_tests) for all *.unv files.
-2. Load each found *.unv file and compare its screenshot with *.tga with the same name containing the predefined screenshort of the universe (e.g. screenshot of render_tests/fog.unv is compare with render_tests/fog.tga).
+1. There is a list of *.unv files in the lua script.
+2. Load each *.unv file and compare its screenshot with *.tga with the same name containing the predefined screenshort of the universe (e.g. screenshot of render_tests/fog.unv is compare with render_tests/fog.tga).
 3. Report each universe which is too different than its predefined screenshot .
 
 Screenshort are compared by following algorithm:
