@@ -105,6 +105,21 @@ end
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, int material_index, string path)```
 * ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
 
+## Navigation
+
+* ```bool Navigation.generateNavmesh()```
+* ```void navigate(Entity entity, Vec3 destintation, float speed)```
+* ```void debugDrawCompactHeightfield()```
+* ```void debugDrawNavmesh()```
+* ```void debugDrawHeightfield()```
+* ```void debugDrawPaths()```
+* ```void debugDrawContours()```
+* ```int getPolygonCount()```
+* ```void generateTile(int x, int y, bool keep_data)```
+* ```bool save(string path)```
+* ```bool load(string path)```
+* ```void setGeneratorParams(float cell_size, float cell_height, float agent_radius, float agent_height, float walkable_angle,	float max_climb)```
+
 ## Editor
 
 ### Importing asset
