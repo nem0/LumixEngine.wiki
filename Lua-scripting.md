@@ -42,20 +42,19 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 
 ### Functions
 
-* ```Table Engine.getEnvironment(Scene scene, Entity entity)``` [#620](../issues/620)
+* ```void Engine.logError(string text)```
+* ```void Engine.logInfo(string text)```
+* ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
 * ```void Engine.setEntityPosition(Universe univ, Entity entity, Vec3 position)```
 * ```Vec3 Engine.getEntityPosition(Universe univ, Entity entity)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
-* ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
-* ```number Engine.getInputActionValue(Engine engine, number action)```
-* ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
-* ```void Engine.logError(string text)```
-* ```void Engine.logInfo(string text)```
-* ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
-* ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
+* ```Component Engine.getRenderable(Scene scene, Entity entity)```
+* ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
+
+* ```Table Engine.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)```
 
 ## Input system
 
