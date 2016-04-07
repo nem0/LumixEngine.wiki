@@ -11,6 +11,7 @@ Each script can contain ```function update(dt)``` and this function is called ea
 ### Global variables
 
 * ```Universe g_universe```
+
 * ```Engine g_engine```
 
 All scenes are visible to script as global variables, each with prefix "g_scene_" and ends with the name of a plugin, e.g.: 
@@ -107,7 +108,7 @@ end
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
-```
+```lua
 function onContact(entity)
   API_logError("not implemented - onContact(" .. entity .. ")")
 end
