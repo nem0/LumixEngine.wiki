@@ -21,19 +21,6 @@ All scenes are visible to script as global variables, each with prefix "g_scene_
 * ```g_scene_physics```
 * ```g_scene_lua_script```
 
-### Constants
-
-* ```Engine.INPUT_TYPE_DOWN```
-* ```Engine.INPUT_TYPE_PRESSED```
-* ```Engine.INPUT_TYPE_MOUSE_X```
-* ```Engine.INPUT_TYPE_MOUSE_Y```
-* ```Engine.INPUT_TYPE_LTHUMB_X```
-* ```Engine.INPUT_TYPE_LTHUMB_Y```
-* ```Engine.INPUT_TYPE_RTHUMB_X```
-* ```Engine.INPUT_TYPE_RTHUMB_Y```
-* ```Engine.INPUT_TYPE_RTRIGGER```
-* ```Engine.INPUT_TYPE_LTRIGGER```
-
 ### Properties
 
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
@@ -70,6 +57,44 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 
+## Input system
+
+### Constants
+
+* ```Engine.INPUT_TYPE_DOWN```
+* ```Engine.INPUT_TYPE_PRESSED```
+* ```Engine.INPUT_TYPE_MOUSE_X```
+* ```Engine.INPUT_TYPE_MOUSE_Y```
+* ```Engine.INPUT_TYPE_LTHUMB_X```
+* ```Engine.INPUT_TYPE_LTHUMB_Y```
+* ```Engine.INPUT_TYPE_RTHUMB_X```
+* ```Engine.INPUT_TYPE_RTHUMB_Y```
+* ```Engine.INPUT_TYPE_RTRIGGER```
+* ```Engine.INPUT_TYPE_LTRIGGER```
+
+### Functions
+
+* ```number Engine.getInputActionValue(Engine engine, number action)```
+* ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
+
+#### Usage
+
+```lua
+local LEFT_ACTION = 0
+function init()
+	cmp = Engine.createComponent(g_scene_physics, "physical_controller", this)
+	Engine.addInputAction(g_engine, LEFT_ACTION, Engine.INPUT_TYPE_PRESSED, string.byte("A"), -1)
+end
+
+function update(dt)
+	local speed = 1
+	if Engine.getInputActionValue(g_engine, LEFT_ACTION) > 0 then
+		local v = Engine.multVecQuat({-speed, 0, 0}, {0, 1, 0}, yaw)
+		Physics.moveController(g_scene_physics, cmp, v, dt)
+	end
+end
+
+```
 
 ## Physics
 
