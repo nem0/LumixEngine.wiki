@@ -96,14 +96,6 @@ end
 
 ## Renderer
 
-* ```void Renderer.setFogDensity(Scene scene, GlobalLight component, number density)```
-* ```number Renderer.getFogDensity(Scene scene, GlobalLight component)```
-* ```void Renderer.setFogBottom(Scene scene, GlobalLight component, number bottom)```
-* ```number Renderer.getFogBottom(Scene scene, GlobalLight component)```
-* ```void Renderer.setFogHeight(Scene scene, GlobalLight component, number height)```
-* ```number Renderer.getFogHeight(Scene scene, GlobalLight component)```
-* ```void Renderer.setFogColor(Scene scene, GlobalLight component, Vec3 color)```
-* ```Vec3 Renderer.getFogColor(Scene scene, GlobalLight component)```
 * ```string Renderer.getCameraSlot(Camera component)```
 * ```Camera Renderer.getCameraComponent(Entity entity)```
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
