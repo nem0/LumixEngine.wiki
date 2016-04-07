@@ -11,7 +11,6 @@ Each script can contain ```function update(dt)``` and this function is called ea
 ### Global variables
 
 * ```Universe g_universe```
-
 * ```Engine g_engine```
 
 All scenes are visible to script as global variables, each with prefix "g_scene_" and ends with the name of a plugin, e.g.: 
