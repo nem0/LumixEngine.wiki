@@ -99,7 +99,7 @@ end
 * ```string Renderer.getCameraSlot(Camera component)```
 * ```Camera Renderer.getCameraComponent(Entity entity)```
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
-* ```void Renderer.addDebugCross(Vec3 center, float size, number rgba_color, float life)```
+* ```void Renderer.addDebugCross(Vec3 center, number size, number rgba_color, number life)```
 * ```Material Renderer.getTerrainMaterial(Terrain component)```
 * ```Texture Renderer.getMaterialTexture(Material material, number texture_index)```
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, number material_index, string path)```
@@ -108,7 +108,7 @@ end
 ## Navigation
 
 * ```bool Navigation.generateNavmesh()```
-* ```void navigate(Entity entity, Vec3 destination, float speed)```
+* ```void navigate(Entity entity, Vec3 destination, number speed)```
 * ```void debugDrawCompactHeightfield()```
 * ```void debugDrawNavmesh()```
 * ```void debugDrawHeightfield()```
@@ -118,7 +118,7 @@ end
 * ```void generateTile(number x, number y, bool keep_data)```
 * ```bool save(string path)```
 * ```bool load(string path)```
-* ```void setGeneratorParams(float cell_size, float cell_height, float agent_radius, float agent_height, float walkable_angle,	float max_climb)```
+* ```void setGeneratorParams(number cell_size, number cell_height, number agent_radius, number agent_height, number walkable_angle,	number max_climb)```
 
 ## Editor
 
