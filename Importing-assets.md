@@ -74,5 +74,8 @@ This option is only available when importing textures, not models. Lumix Engine 
 
 When importing a model it is possible to scale it or swap its Y/Z axes.
 
+## Scripting
+
+Assets can be imported with scripts. See [Lua Scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting) for more information.
 
  
