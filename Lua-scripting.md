@@ -111,3 +111,37 @@ end
 * ```Texture Renderer.getMaterialTexture(Material material, number texture_index)```
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, int material_index, string path)```
 * ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
+
+## Editor
+
+### Importing asset
+
+```lua
+Editor.importAsset(Editor.editor, 
+{
+	{ 
+		src = "C:\\Users\\User\\Downloads\\deer1.dae" ,
+		materials = {
+			{ 
+				import = true,
+				textures = {
+					{
+						import = true,
+						to_dds = true,
+						src = "c:\\some\\path\\a.png",
+					},
+					{
+						import = true,
+						to_dds = false,
+						src = "c:\\some\\path\\a.tga",
+					}
+				},
+			},
+			
+			{ 
+				import = false
+			}
+		}
+	}
+})
+```
