@@ -3,7 +3,6 @@ Asset Browser show all assets in the [working directory](http://en.wikipedia.org
 * models (*.msh)
 * shaders (*.shd)
 * textures (file types supported by the engine)
-* universes (*.unv)
 * lua scripts (*.lua)
 
 ![asset browser](https://cloud.githubusercontent.com/assets/153526/10145290/7a052802-6622-11e5-8449-9959508a1738.png)
