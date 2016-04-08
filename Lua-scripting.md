@@ -146,6 +146,47 @@ end
 
 ## Editor
 
+### ImGui
+
+Following `dear imgui` functions are available in lua:
+
+* `bool, number ImGui.DragFloat(string label, number value)`
+
+    The first returned value indicates whether `value` has been changed. The second returned value is the new `value`
+
+* `bool ImGui.Button(string label)`
+
+    Returns true if the button has been clicked.
+
+* `bool, bool ImGui.Checkbox(string label, bool checked)`
+
+       The first returned value indicates whether `checked` values has been changed. The second returned value is the new `checked`.
+
+#### Usage
+
+```lua
+x = 0
+checked = true
+function onGUI()
+    if ImGui.Button("Test") then
+        Engine.logError("Test clicked.")
+    end
+    local changed = false
+    changed, x = ImGui.DragFloat("Drag float", x)
+    if changed then
+        Engine.logError("X changed, new value = " .. tostring(x))
+    end
+    changed, checked = ImGui.Checkbox("Checkbox", checked)
+    if changed then
+        if checked then
+            Engine.logError("Checkbox is checked")
+        else
+            Engine.logError("Checkbox is unchecked")
+        end
+    end
+end
+```
+
 ### Importing asset
 
 ```lua
