@@ -222,5 +222,7 @@ Editor.importAsset(Editor.editor,
 		}
 	},
 	{ src = "C:\\some\\path\\obj_part2.dae" }
-})
+},
+false -- do not create billboard
+)
 ```
