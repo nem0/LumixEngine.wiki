@@ -196,34 +196,35 @@ end
 
 ```lua
 Editor.importAsset(Editor.editor, 
-"c:\\path\\to\\output\\dir",
 {
-	{ 
-		src = "C:\\some\\path\\obj_part1.dae" ,
-		materials = {
-			{ 
-				import = true,
-				textures = {
-					{
-						import = true,
-						to_dds = true,
-						src = "c:\\some\\path\\a.png",
+	output_dir = "D:\\Projects\\lumixengine_data\\models\\test\\yyy",
+	srcs = {
+		{ 
+			src = "C:\\Users\\Miki\\Downloads\\Nature Pack\\Nature Pack\\Objects\\Birch_01.fbx" ,
+			materials = {
+				{ 
+					import = true,
+					textures = {
+						{
+							import = false,
+							to_dds = true
+						}
 					},
-					{
-						import = true,
-						to_dds = false,
-						src = "c:\\some\\path\\a.tga",
-					}
 				},
-			},
-			
-			{ 
-				import = false
+				{ 
+					import = true,
+					textures = {
+						{
+							import = true,
+							to_dds = true,
+							src = "c:\\path\\to\\texture.tga"
+						}
+					},
+				},
 			}
 		}
 	},
-	{ src = "C:\\some\\path\\obj_part2.dae" }
-},
-false -- do not create billboard
-)
+	create_billboard = false,
+	scale = 0.01
+})
 ```
