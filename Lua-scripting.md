@@ -196,6 +196,7 @@ end
 
 ```lua
 Editor.importAsset(Editor.editor, 
+"c:\\path\\to\\output\\dir",
 {
 	{ 
 		src = "C:\\some\\path\\obj_part1.dae" ,
