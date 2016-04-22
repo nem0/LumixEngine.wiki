@@ -204,6 +204,8 @@ Editor.importAsset(Editor.editor,
 			materials = {
 				{ 
 					import = true,
+					shader = "leaves",
+					alpha_cutout = true,
 					textures = {
 						{
 							import = false,
