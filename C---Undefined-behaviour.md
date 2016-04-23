@@ -1,0 +1,2 @@
+* [Union in lockfree fixed queue](https://github.com/nem0/LumixEngine/blob/master/src/engine/core/mt/lock_free_fixed_queue.h#L176)
+* [Possible memcpy of nonPODs in Array](https://github.com/nem0/LumixEngine/blob/master/src/engine/core/array.h#L235)
