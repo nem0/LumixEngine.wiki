@@ -5,7 +5,7 @@
 * [Various effects in Rise of the Tomb Rider](http://www.geforce.com/whats-new/guides/rise-of-the-tomb-raider-graphics-and-performance-guide)
 * [Various effects in Witcher 3](http://www.geforce.com/whats-new/guides/the-witcher-3-wild-hunt-graphics-performance-and-tweaking-guide)
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
-*[How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
+* [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
 
 ## PBR
 
