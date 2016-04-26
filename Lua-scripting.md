@@ -195,7 +195,7 @@ end
 ### Importing asset
 
 ```lua
-Editor.importAsset(Editor.editor, 
+Editor.importAsset(Editor.import_asset_dialog, 
 {
 	output_dir = "D:\\Projects\\lumixengine_data\\models\\test\\yyy",
 	srcs = {
