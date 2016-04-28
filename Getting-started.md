@@ -1,4 +1,7 @@
 # Users 
+
+At the moment only Windows is supported, Linux port is work in progress.
+
 ## Downloading and running
 1. Download and install x86/x64 version of [Visual C++ Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
 2. Download [LumixEngine's data](https://github.com/nem0/lumixengine_data/archive/master.zip) or [checkout it](https://github.com/nem0/lumixengine_data.git)
