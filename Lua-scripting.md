@@ -215,10 +215,10 @@ Editor.importAsset(Editor.import_asset_dialog,
 					},
 				},
 				{ 
+					matching = function(idx, name) return name:lower():find("branch") == nil end,
 					import = true,
 					textures = {
 						{
-							matching = function(idx, name) return name:lower():find("branch") == nil end,
 							import = true,
 							to_dds = true,
 							src = "c:\\path\\to\\texture.tga"
