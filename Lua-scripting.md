@@ -203,6 +203,7 @@ Editor.importAsset(Editor.import_asset_dialog,
 			src = "C:\\Users\\Miki\\Downloads\\Nature Pack\\Nature Pack\\Objects\\Birch_01.fbx" ,
 			materials = {
 				{ 
+					matching = function(idx, name) return name:lower():find("branch") ~= nil end,
 					import = true,
 					shader = "leaves",
 					alpha_cutout = true,
@@ -217,6 +218,7 @@ Editor.importAsset(Editor.import_asset_dialog,
 					import = true,
 					textures = {
 						{
+							matching = function(idx, name) return name:lower():find("branch") == nil end,
 							import = true,
 							to_dds = true,
 							src = "c:\\path\\to\\texture.tga"
