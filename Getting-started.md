@@ -4,7 +4,7 @@ At the moment only Windows is supported, Linux port is work in progress.
 
 ## Downloading and running
 1. Download and install x86/x64 version of [Visual C++ Redistributable Packages for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
-2. Download [LumixEngine's data](https://github.com/nem0/lumixengine_data/archive/master.zip) or [checkout it](https://github.com/nem0/lumixengine_data.git)
+2. Download [LumixEngine's data](https://github.com/nem0/lumixengine_data/archive/master.zip) or [checkout it](https://github.com/nem0/lumixengine_data.git) with a git client
 3. Run shortcut LumixStudio.lnk located in the root of data downloaded in step 2
 
 # Programmers
