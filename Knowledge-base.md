@@ -28,6 +28,10 @@
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
 
+# Performance
+
+* [STL's mutex is slow](https://stoyannk.wordpress.com/2016/04/30/msvc-mutex-is-slower-than-you-might-expect/)
+
 # Development
 
 ## Debugging
