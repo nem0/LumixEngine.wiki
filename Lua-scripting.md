@@ -243,6 +243,7 @@ for filename in io.popen([[dir "C:\Users\Miki\Downloads\3D Nature pack\Models\" 
 		Editor.importAsset(Editor.import_asset_dialog, 
 		{
 			output_dir = "C:\\projects\\lumixengine_data\\models\\test",
+			lods = { 10, 100, -1, -1}, -- -1 == infinite distance
 			srcs = {
 				{ 
 					src = [[C:\Users\Miki\Downloads\3D Nature pack\Models\]] .. filename,
