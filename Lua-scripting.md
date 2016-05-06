@@ -232,3 +232,30 @@ Editor.importAsset(Editor.import_asset_dialog,
 	scale = 0.01
 })
 ```
+
+Import all .obj from a directory:
+
+```
+for filename in io.popen([[dir "C:\Users\Miki\Downloads\3D Nature pack\Models\" /b]]):lines() do 
+
+	if string.sub(filename,-string.len(".obj"))==".obj" then
+
+		Editor.importAsset(Editor.import_asset_dialog, 
+		{
+			output_dir = "C:\\projects\\lumixengine_data\\models\\test",
+			srcs = {
+				{ 
+					src = [[C:\Users\Miki\Downloads\3D Nature pack\Models\]] .. filename,
+					materials = {
+						{ 
+							matching = function(idx, name) return true end,
+							import = true,
+						},
+					}
+				}
+			}
+		})
+		Engine.logError(filename .. " imported")
+	end
+end
+```
