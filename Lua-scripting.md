@@ -233,7 +233,7 @@ Editor.importAsset(Editor.import_asset_dialog,
 })
 ```
 
-Import all .obj from a directory:
+Import all .obj from a directory (Windows only):
 
 ```
 for filename in io.popen([[dir "C:\Users\Miki\Downloads\3D Nature pack\Models\" /b]]):lines() do 
