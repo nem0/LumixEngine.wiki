@@ -7,6 +7,10 @@
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
 * [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
 
+## Lighting
+
+* [Polygonal-Light Shading](https://eheitzresearch.wordpress.com/415-2)
+
 ## PBR
 
 * [PBR](https://jmonkeyengine.org/301308/physically-based-rendering-part-3/)
