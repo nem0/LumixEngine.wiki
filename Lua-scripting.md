@@ -42,6 +42,7 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 
 ### Functions
 
+* ```Entity Engine.createEntity(Universe universe)```
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
 * ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
