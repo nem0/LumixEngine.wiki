@@ -59,7 +59,7 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 
 Usage:
 
-```
+```lua
 Engine.createEntityEx(g_engine, g_universe, {
     renderable = { Source = "models/utils/cube/cube.msh" },
     position = {6, 5, 5}
