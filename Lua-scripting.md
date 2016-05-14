@@ -52,8 +52,6 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
-* ```void Engine.setRenderablePath(Scene scene, Component cmp, string path)```
-
 * ```Table Engine.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)```
 
 ## Input system
