@@ -55,6 +55,17 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```Table Engine.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)
 
+* ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
+
+Usage:
+
+```
+Engine.createEntityEx(g_engine, g_universe, {
+    renderable = { Source = "models/utils/cube/cube.msh" },
+    position = {6, 5, 5}
+})
+```
+
 ## Input system
 
 ### Constants
