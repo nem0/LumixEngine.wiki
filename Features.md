@@ -8,7 +8,7 @@
 * Deferred or forward renderer
 * Multithreaded
 * Frustum culling
-* Data-defined pipeline (Lua and JSON-like language)
+* Data-defined pipeline
 * Editable, hot-reloadable shaders
 * GLSL-like shader syntax
 * Import over [40 model formats](http://www.assimp.org/main_features_formats.html)
