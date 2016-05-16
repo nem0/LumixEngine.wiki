@@ -46,10 +46,20 @@
 
 # Audio
 
+* OGG file format
+* Echo effect
+* 3D sound
+
 # Lua scripts
 
 # Navigation
 
+* Recast & Detour
+
 # Physics
 
+* PhysX
+
 # Animation
+
+* Skeletal animation
