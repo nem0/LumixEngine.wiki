@@ -19,7 +19,7 @@
 * Automatic instancing
 * Height-based fog
 * Vertex-colored meshes
-* Normal-mapping
+* Normal mapping
 * Skybox
 * Atmospheric scattering shader
 * Fur
