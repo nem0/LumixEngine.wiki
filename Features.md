@@ -1,5 +1,20 @@
 # General
 
+* Open source
+* High performance
+* Simple 
+* 3D
+* Component-based
+* Almost everything can be hot-reloaded
+* Almost everything is data-defined
+* Multiplatform (Windows, Linux is WIP)
+* Plugins
+* Configurable with Lua and simple JSON-like language
+* Immediate mode debug GUI
+* Built-in profiler
+* Up to 4 controllers supported
+* Data packaging
+
 # Editor
 
 # Renderer
