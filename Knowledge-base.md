@@ -26,6 +26,7 @@
 
 ## Shadows
 
+* [Reducing artifacts with dithering](http://www.gamasutra.com/blogs/JoshKlint/20160518/272888/Banding_and_Dithering.php)
 * [SSDM](https://software.intel.com/sites/default/files/m/d/4/1/d/8/sampleDistributionShadowMaps_SIGGRAPH2010_notes.pdf)
 
 ## Vegetation
