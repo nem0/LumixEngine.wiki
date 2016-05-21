@@ -17,3 +17,7 @@
   ```
 
 * -no_crash_report - application do not handle crashes
+
+  ```
+    studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
+  ```
