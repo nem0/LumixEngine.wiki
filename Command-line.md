@@ -1,7 +1,7 @@
 * -plugin plugin.dll - load dll as plugin
 
   ```
-  studio.exe -plugin physics.dll -plugin animation.dll
+  studio.exe -plugin physics -plugin animation
   ```
 
 * -run_script path/script.lua - execute lua script in the editor, available [API documentation](https://github.com/nem0/LumixEngine/wiki/Editor-tests)
@@ -15,3 +15,5 @@
   ```
   studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
   ```
+
+* -no_crash_report - application do not handle crashes
