@@ -270,3 +270,11 @@ for filename in io.popen([[dir "C:\Users\Miki\Downloads\3D Nature pack\Models\" 
 	end
 end
 ```
+
+### Startup script
+
+```lua
+App.loadUniverse(App.instance, "universes/player.unv")
+while Engine.hasFilesystemWork(g_engine) do Engine.processFilesystemWork(g_engine) end
+Engine.startGame(g_engine, App.universe)
+```
