@@ -6,7 +6,6 @@
 * [Various effects in Rise of the Tomb Rider](http://www.geforce.com/whats-new/guides/rise-of-the-tomb-raider-graphics-and-performance-guide)
 * [Various effects in Witcher 3](http://www.geforce.com/whats-new/guides/the-witcher-3-wild-hunt-graphics-performance-and-tweaking-guide)
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
-* [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
 
 ## Lighting
 
@@ -50,4 +49,5 @@
 
 # Misc
 
+* [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
 * [The Game Outcomes project](http://www.gamasutra.com/blogs/PaulTozour/20150126/235024/The_Game_Outcomes_Project_Part_5_What_Great_Teams_Do.php)
