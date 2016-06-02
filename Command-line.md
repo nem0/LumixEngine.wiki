@@ -21,3 +21,10 @@
   ```
   studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
   ```
+
+
+* -open - open a universe
+
+  ```
+  studio.exe -open "universes/player.unv"
+  ```
