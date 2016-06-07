@@ -7,57 +7,25 @@ A pipeline defines a way how a scene is transformed to a visible result. This is
 Example of a pipeline configuration:
 
 ```lua
-framebuffers = {
-	{
-		name = "shadowmap",
-		width = 2048,
-		height = 2048,
-		renderbuffers = {
-			{format = "depth32"}
-		}
+addFramebuffer(this, "default", {
+	width = 512,
+	height = 512,
+	renderbuffers = {
+		{ format = "rgba8" },
+		{ format = "depth24" }
 	}
-}
- 
-function init(pipeline)
-	shadowmap_uniform = createUniform(pipeline, "u_texShadowmap")
-end
- 
-function renderShadowmapDebug(pipeline)
-	setPass(pipeline, "SCREEN_SPACE")
-		bindFramebufferTexture(pipeline, "shadowmap", 0, shadowmap_uniform)
-		drawQuad(pipeline, 0.48, 0.48, 0.5, 0.5)
-end
- 
-function render(pipeline)
+})
 
-	setPass(pipeline, "SHADOW")         
-		setFramebuffer(pipeline, "shadowmap")
-		renderShadowmap(pipeline, 1, "editor") 
-		bindFramebufferTexture(pipeline, "shadowmap", 0, shadowmap_uniform)
-		
-	setPass(pipeline, "MAIN")
-		setFramebuffer(pipeline, "default")
-		clear(pipeline, "all")
-		applyCamera(pipeline, "editor")
-		renderModels(pipeline, 1, false)
---		executeCustomCommand(pipeline, "render_physics");
-		renderDebugLines(pipeline)
-
-	setPass(pipeline, "POINT_LIGHT")
-		enableBlending(pipeline)
-		applyCamera(pipeline, "editor")
-		renderModels(pipeline, 1, true)
-		disableBlending(pipeline)
-	    
-	setPass(pipeline, "EDITOR")
-		clear(pipeline, "depth")
-		applyCamera(pipeline, "editor")
-		executeCustomCommand(pipeline, "render_gizmos")
-		--renderDebugTexts(pipeline)     
-	
-	--renderShadowmapDebug(pipeline)
-	
-	print(0, 0, string.format("FPS: %.2f", getFPS(pipeline))	)
+function render()
+	main_view = newView(this, "MAIN")
+		setPass(this, "MAIN")
+		enableDepthWrite(this)
+		enableRGBWrite(this)
+		clear(this, CLEAR_COLOR | CLEAR_DEPTH, 0xff00ff00)
+		setFramebuffer(this, "default")
+		applyCamera(this, "main")
+		setActiveGlobalLightUniforms(this)
+		renderModels(this, {main_view})
 end
 
 ```
