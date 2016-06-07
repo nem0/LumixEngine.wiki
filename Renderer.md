@@ -95,6 +95,16 @@ pass "DEFERRED"
 	vs { "SKINNED" }
 ```
 
+```function texture_slot(string label, string uniform)``` 
+
+    * label - how the slot is displayed in the editor
+    * uniform - which uniform refers to the texture
+
+```function texture_define(string define)```
+
+    * relates to the last ```texture_slot``` call
+    * if there is a texture in the slot the ```define``` is defined
+
 ## Compiling shaders
 
 Shader compiler is an standalone executable shaderc.exe located in [shaders directory](https://github.com/nem0/lumixengine_data/tree/master/shaders). A shader is compiled in binary form and put in shaders/compiled directory. Shaders are automatically compiled when any change is detected. The compilation process consists of following steps:
