@@ -75,7 +75,7 @@ Following API is available to pipeline's lua.
 | createVec4ArrayUniform(object pipeline, string name) | creates a uniform, which can hold an array of vec4 |
 | hasScene(object pipeline) | returns true if a scene is assigned to the pipeline, false otherwise |
 | cameraExists(object pipeline, string slot) | returns true if there is a camera in ```slot```, false otherwise | 
-| clear(object pipeline, string what)  | second argument can be "all" or "depth" |
+| clear(object pipeline, number what, number color)  | second argument can be CLEAR_DEPTH, CLEAR_COLOR, CLEAR_STENCIL or CLEAR_ALL or combination of them |
 | renderPointLightLitGeometry(object pipeline) | render geometry lit by each visible point light |
 | renderShadowmap(object pipeline, number cascade) | render a scene into a shadowmap |
 | copyRenderbuffer(object pipeline, string source_framebuffer, number source_renderbuffer_index, string destination_framebuffer, number destination_renderbuffer_index) | blit renderbuffer from one framebuffer to another |
