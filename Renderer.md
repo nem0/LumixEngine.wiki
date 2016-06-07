@@ -101,49 +101,35 @@ Shader consist of three parts:
 3. vertex shader source - *_vs.sc
 
 Main shader looks like this:
+
 ```lua
-passes = {"MAIN", "SHADOW", "POINT_LIGHT"}
-vs_combinations = { 
-	{},
-	{},                                                
-	{}
-}
+texture_slot("Diffuse", "u_texColor")
+	texture_define "DIFFUSE_TEXTURE"
+texture_slot("Normal","u_texNormal")
+	texture_define "NORMAL_MAPPING"
+texture_slot("Specular", "u_texSpecular")
+	texture_define "SPECULAR_TEXTURE"
 
-fs_combinations =               
-{
-	{ "NORMAL_MAPPING" },
-	{ },
-	{ "NORMAL_MAPPING", "SPECULAR_TEXTURE"  },
-}
-   
-texture_slots = {
-	{
-		name = "Diffuse",
-		uniform = "u_texColor"
-	},
-	{
-		name = "Normal",
-		uniform = "u_texNormal",
-		define = "NORMAL_MAPPING"
-	},
-	{
-		name = "Specular",
-		uniform = "u_texSpecular",
-		define = "SPECULAR_TEXTURE"
-	}
-}
+pass "MAIN"
+	fs { "NORMAL_MAPPING", "ALPHA_CUTOUT", "DIFFUSE_TEXTURE"}
+	vs { "SKINNED" }
+	
+pass "SHADOW"
+	fs { "ALPHA_CUTOUT" }
+	vs { "SKINNED" }
+	
+pass "POINT_LIGHT"
+	fs { "NORMAL_MAPPING", "SPECULAR_TEXTURE", "HAS_SHADOWMAP", "ALPHA_CUTOUT", "DIFFUSE_TEXTURE" }
+	vs { "SKINNED" }
+	
+pass "DEFERRED"
+	fs { "NORMAL_MAPPING", "ALPHA_CUTOUT", "DIFFUSE_TEXTURE" }
+	vs { "SKINNED" }
 ```
-
-Shader should contain four global lua variables:
-
-1. _passes_ - a list of passes 
-2. _vs_combinations_ - vertex shader combination definition, one array for each pass
-3. _fs_combinations_ - fragment shader combination definition, one array for each pass
-4. _texture_slots_ - slots for textures
 
 ## Compiling shaders
 
-Shader compiler is an standalone executable shaderc.exe located in [shaders directory](https://github.com/nem0/lumixengine_data/tree/master/shaders). A shader is compiled in binary form and put in shaders/compiled directory. Shaders are automatically compiled when any change is detected or they can be manually compiled using Main menu -> Tools -> Compile shaders. The compilation process consists of following steps:
+Shader compiler is an standalone executable shaderc.exe located in [shaders directory](https://github.com/nem0/lumixengine_data/tree/master/shaders). A shader is compiled in binary form and put in shaders/compiled directory. Shaders are automatically compiled when any change is detected. The compilation process consists of following steps:
 
 1. Find all *.shd files in shaders directory.
 2. Enumerate all posible combinations of shader.
@@ -161,7 +147,7 @@ One *.shd file can result in several binary shaders. A group of binary shaders i
 #endif 
  ```
 
-What is more, each group can consist of several binaries. Each binary is build with different set of preprocesor defines. These defines are combination of all values in _fs_combinations_/_vs_combinations_. For example if  _fs_combinations_ contains { "NORMAL_MAPPING", "SPECULAR_TEXTURE" }, four binary files are generated:
+What is more, each group can consist of several binaries. Each binary is build with different set of preprocesor defines. These defines are combination of all values in ```fs```/```vs```. For example if  ```fs``` contains { "NORMAL_MAPPING", "SPECULAR_TEXTURE" }, four binary files are generated:
 
 * with no defines
 * NORMAL_MAPPING defined
