@@ -51,11 +51,11 @@ Following API is available to pipeline's lua.
 | ------------- | ----------- |
 | clear(object pipeline, string what)  | second argument can be "all" or "depth" |
 | applyCamera(object pipeline, string slot)  |  |
-| renderModels(object pipeline, number layer_mask, bool is_point_light) | render models from selected layer, all of them if the second argument is false, only affected by point lights if the second argument is true |
-| drawQuad(object pipeline, number x, number y, number width, number height) | draw a 2d screenspace quad with  material "models/editor/screen_space.mat" |
-| bindFramebufferTexture(object pipeline, string framebuffer_name, number renderbuffer_index, number, texture_unit) | bind defined renderbuffer texture to defined unit |
-| renderShadowmap(object pipeline, number layer_mask, string camera_slot) | render a scene into a shadowmap |
-| renderDebugLines(object pipeline) | render debug lines |
+| renderModels(object pipeline, array view) | render models in selected views |
+| drawQuad(object pipeline, number x, number y, number width, number height, material) | draw a 2d screenspace quad with  ```material``` |
+| bindFramebufferTexture(object pipeline, string framebuffer_name, number renderbuffer_index, uniform texture) | bind defined renderbuffer texture in uniform ```texture``` |
+| renderShadowmap(object pipeline, number cascade) | render a scene into a shadowmap |
+| renderDebugShapes(object pipeline) | render debug shapes |
 | print(number x, number y, string text) | render debug text at specified position |
 | setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader |
 |executeCustomCommand(object pipeline, string command) | execute custom command, bind in code, it can be written also as command(pipeline), e.g. executeCustomCommand(pipeline, "renderGizmos") equals to renderGizmos(pipeline) |
@@ -204,4 +204,4 @@ Each uniform must have a _name_ and one of the following:
 
 # Models
 
-Models can be exported from Blender using export script in exporters/msh_export.py. However more convenient is to import a model using LumixStudio (Tools->Import asset). Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD. You can learn more about LODs in [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets).
+Models can be exported from Blender using export script in exporters/msh_export.py. However more convenient is to import a model using LumixStudio (View->Import asset). Each model consists of one or more meshes and it can have a skeleton. Each mesh can have its own material and each mesh is assigned to a specific LOD. You can learn more about LODs in [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets).
