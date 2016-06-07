@@ -33,7 +33,7 @@ end
 There are two pipelines in the editor - pipelines/main.lua for the edit view and pipelines/game_view.lua for the ingame view.
 
 ## Framebuffer
-Renderer looks for _framebuffers_ global variable. Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to define renderbuffers for each framebuffer.
+```function addFramebuffer``` - Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to define renderbuffers for each framebuffer.
 
 ## Commands
 
