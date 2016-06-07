@@ -49,16 +49,48 @@ Following API is available to pipeline's lua.
 
 | Function        | Description |
 | ------------- | ----------- |
-| clear(object pipeline, string what)  | second argument can be "all" or "depth" |
-| applyCamera(object pipeline, string slot)  |  |
-| renderModels(object pipeline, array view) | render models in selected views |
 | drawQuad(object pipeline, number x, number y, number width, number height, material) | draw a 2d screenspace quad with  ```material``` |
+| setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader, it's related to a view |
+| newView(object pipeline, string debug_name) | creates a new bgfx view, returns an ID of the new view |
 | bindFramebufferTexture(object pipeline, string framebuffer_name, number renderbuffer_index, uniform texture) | bind defined renderbuffer texture in uniform ```texture``` |
-| renderShadowmap(object pipeline, number cascade) | render a scene into a shadowmap |
-| renderDebugShapes(object pipeline) | render debug shapes |
-| print(number x, number y, string text) | render debug text at specified position |
-| setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader |
+| applyCamera(object pipeline, string slot)  |  |
+| enableBlending(object pipeline) | |
+| disableBlending(object pipeline) | |
+| enableAlphaWrite(object pipeline) | |
+| disableAlphaWrite(object pipeline) | |
+| enableRGBWrite(object pipeline) | |
+| disableRGBWrite(object pipeline) | |
+| enableDepthWrite(object pipeline) | |
+| disableDepthWrite(object pipeline) | |
+| enableDepthWrite(object pipeline) | |
+| enableDepthWrite(object pipeline) | |
+| enableDepthWrite(object pipeline) | |
+| renderDebugShapes(object pipeline) | |
+| setFramebuffer(object pipeline, string framebuffer_name) | the current view renders in the framebuffer |
+| renderParticles(object pipeline) | |
+| loadMaterial(object pipeline, string path) | returns the loaded material |
 |executeCustomCommand(object pipeline, string command) | execute custom command, bind in code, it can be written also as command(pipeline), e.g. executeCustomCommand(pipeline, "renderGizmos") equals to renderGizmos(pipeline) |
+| getFPS(object pipeline) | returns the fps as number |
+| createUniform(object pipeline, string name) | creates a uniform, which can reference a texture |
+| createVec4ArrayUniform(object pipeline, string name) | creates a uniform, which can hold an array of vec4 |
+| hasScene(object pipeline) | returns true if a scene is assigned to the pipeline, false otherwise |
+| cameraExists(object pipeline, string slot) | returns true if there is a camera in ```slot```, false otherwise | 
+| clear(object pipeline, string what)  | second argument can be "all" or "depth" |
+| renderPointLightLitGeometry(object pipeline) | render geometry lit by each visible point light |
+| renderShadowmap(object pipeline, number cascade) | render a scene into a shadowmap |
+| copyRenderbuffer(object pipeline, string source_framebuffer, number source_renderbuffer_index, string destination_framebuffer, number destination_renderbuffer_index) | blit renderbuffer from one framebuffer to another |
+| setActiveGlobalLightUniforms(object pipeline) | set value of uniforms related to the global light, e.g. ```u_lightDirFov``` |
+| setStencil(object pipeline, number flags) | see bgfx stencil functions |
+| setStencilRMask(object pipeline, number mask) | |
+| setStencilRef(object pipeline, number ref) | |
+| renderLightVolumes(object pipeline, object material) | render light volumes for each visible local light with defined ```material``` |
+| postprocessCallback(object pipeline, string camera_slot) | call postprocess callback on camera in slot ```camera_slot``` | 
+| removeFramebuffer(object pipeline, string framebuffer) | |
+| setMaterialDefine(object pipeline, object material, string define, bool enable) | |
+| print(number x, number y, string text) | render debug text at specified position |
+| renderLocalLightsShadowmaps(object pipeline, string camera_slot, array of strings framebuffers) | |
+| setUniform(object uniform, vec4 value) | | 
+| renderModels(object pipeline, array of objecs views) | render visible models in defined ```views``` |
 
 # Shader
 
