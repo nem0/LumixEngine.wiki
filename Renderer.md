@@ -32,9 +32,6 @@ end
 
 There are two pipelines in the editor - pipelines/main.lua for the edit view and pipelines/game_view.lua for the ingame view.
 
-## Framebuffer
-```function addFramebuffer``` - Each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to define renderbuffers for each framebuffer.
-
 ## Commands
 
 Every time renderer wants to render something usinge a pipeline, it calls lua function render
@@ -49,6 +46,7 @@ Following API is available to pipeline's lua.
 
 | Function        | Description |
 | ------------- | ----------- |
+| addFramebuffer(object pipeline, string name, object definition) | each framebuffer is defined by a name and it can be accessed by this name from commands.  Width and height must be define for each framebuffer and it is necessary to define renderbuffers for each framebuffer. | 
 | drawQuad(object pipeline, number x, number y, number width, number height, material) | draw a 2d screenspace quad with  ```material``` |
 | setPass(object pipeline, string pass_name) | set a name of a pass, can be accessed from shader, it's related to a view |
 | newView(object pipeline, string debug_name) | creates a new bgfx view, returns an ID of the new view |
