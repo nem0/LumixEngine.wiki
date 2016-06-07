@@ -95,15 +95,19 @@ pass "DEFERRED"
 	vs { "SKINNED" }
 ```
 
-```function texture_slot(string label, string uniform)``` 
+```lua
+function texture_slot(string label, string uniform)
+``` 
 
-    * label - how the slot is displayed in the editor
-    * uniform - which uniform refers to the texture
+* label - how the slot is displayed in the editor
+* uniform - which uniform refers to the texture
 
-```function texture_define(string define)```
+```lua
+function texture_define(string define)
+```
 
-    * relates to the last ```texture_slot``` call
-    * if there is a texture in the slot the ```define``` is defined
+* relates to the last ```texture_slot``` call
+* if there is a texture in the slot the ```define``` is defined
 
 ## Compiling shaders
 
