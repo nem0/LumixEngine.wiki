@@ -143,6 +143,7 @@ Materials can be edited using LumixStudio or in any text editor, since they are 
 "texture" : {"source" : "atlas.dds",
 "atlas_size" : 2, "srgb" : true},
 "texture" : {"source" : "atlas_normal.dds"},
+"defines" : ["ALPHA_CUTOUT"],	
 "uniforms" : [{"name" : "detail_texture_distance",
 "float_value" : 30.00000000},
 {"name" : "texture_scale",
@@ -157,17 +158,14 @@ Material can contain following items:
 
 | Name           | Type | Description |
 | ------------- | ----------- | ----------- |
+| _defines_ | array of strings | list of active defines |
 | _shader_ | string | path to *.shd file |
 | _texture_ | object | One material can have more than one texture. Textures from a material are mapped to texture slots from *.shd file in the order they are defined. This is automatically managed in the editor. |
 | _uniforms_ | array of objects | array of uniforms. Each uniform has _name_ and value (_int_value_, _float_value_, _matrix_value_ or _time_). |
-| _alpha_cutout_ | bool | shader combination, where ALPHA_CUTOUT macro is defined, is used when _alpha_cutout_ is true |
-| _specular_ | vector3 | send to shader as u_materialSpecularShininess.xyz | 
 | _shininess_ | float| send to shader as u_materialSpecularShininess.w |
-| _shadow_receiver_ | bool | shader combination, where SHADOW_RECEIVER macro is defined, is used when _shadow_receiver_  is true |
-| _z_test_ | bool | enable/disable detph test |
 | _backface_culling_ | bool | enable/disable backface culling |
 | _depth_func_ | enum { lequal, less } | Ignored right now |
-
+| color | color | color of the material | 
 
 ## Texture
 
