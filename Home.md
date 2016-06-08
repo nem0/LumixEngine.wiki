@@ -13,6 +13,7 @@ Welcome to the Lumix Engine wiki!
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
     * [Shader editor (TODO)](https://github.com/nem0/LumixEngine/wiki/Shader-editor)
     * [Packing (TODO)](https://github.com/nem0/LumixEngine/wiki/Packing)
+    * [Toolbar](https://github.com/nem0/LumixEngine/wiki/Toolbar)
 * [Renderer](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Particle system (TODO)](https://github.com/nem0/LumixEngine/wiki/Particle-system)
