@@ -28,6 +28,8 @@
 
 * [Reducing artifacts with dithering](http://www.gamasutra.com/blogs/JoshKlint/20160518/272888/Banding_and_Dithering.php)
 * [SSDM](https://software.intel.com/sites/default/files/m/d/4/1/d/8/sampleDistributionShadowMaps_SIGGRAPH2010_notes.pdf)
+* [Sub-Pixel Shadow Mapping](http://jmarvie.free.fr/Publis/2014_I3D/i3d_2014_SubPixelShadowMapping.pdf)
+* [Irregular Adaptive Shadow Maps](http://publications.lib.chalmers.se/records/fulltext/198979/198979.pdf)
 
 ## Vegetation
 
