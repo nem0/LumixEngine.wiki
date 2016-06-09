@@ -18,6 +18,7 @@ Following action are currently available:
 
 | Label| Name |
 |------|------|
+| New |  newUniverse                      |
 | Save | save                             |
 | Save As | saveAs                        |
 | Exit | exit                             |
