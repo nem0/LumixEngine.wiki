@@ -27,12 +27,15 @@ Following action are currently available:
 | Copy | copy                             |
 | Paste | paste                           |
 | Orbit camera | orbitCamera              |
-| Translate/Rotate | toggleGizmoMode      |
+| Translate | setTranslateGizmoMode |
+| Rotate | setRotateGizmoMode |
 | Top | viewTop                           |
 | Front | viewFront                       |
 | Side | viewSide                         |
-| Center/Pivot | togglePivotMode          |
-| Local/Global | toggleCoordSystem        |
+| Center | setPivotCenter |
+| Origin | setPivotOrigin |
+| Local | setLocalCoordSystem|
+| Global | setGlobalCoordSystem|
 | Create | createEntity                   |
 | Destroy | destroyEntity                 |
 | Show | showEntities                     |
