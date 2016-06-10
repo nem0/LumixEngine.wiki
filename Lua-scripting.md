@@ -38,7 +38,10 @@ local color = GlobalLight.getFogColor(g_scene_renderer, cmp) -- color == {1, 0, 
 
 ### Types
 
-Other than standard lua types there is one more - Vec3. It is just table with three numbers.
+Other than standard lua types there following types:
+
+* Vec3 - a table with 3 numbers
+* Quat - a table with 4 numbers
 
 ### Functions
 
@@ -46,9 +49,11 @@ Other than standard lua types there is one more - Vec3. It is just table with th
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
 * ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
+* ```Vec3 Engine.multVecQuat(Vec3 vec, Quat quat)```
 * ```void Engine.setEntityPosition(Universe univ, Entity entity, Vec3 position)```
 * ```Vec3 Engine.getEntityPosition(Universe univ, Entity entity)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
+* ```Quat Engine.getEntityRotation(Universe univ, Entity entity)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
@@ -112,7 +117,7 @@ end
 * ```Component Physics.getActorComponent(Scene scene, Entity entity)```
 * ```void Physics.putToSleep(Scene scene, Component component)```
 * ```void Physics.applyForceToActor(Scene scene, Component component, Vec3 force)```
-* ```Entity Physics.raycast(Scene scene, Vec3 origin, Vec3 dir)```
+* ```is_hit, hit_entity, hit_position Physics.raycast(Scene scene, Vec3 origin, Vec3 dir)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
