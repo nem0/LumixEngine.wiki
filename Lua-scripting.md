@@ -159,6 +159,12 @@ end
 * ```bool load(string path)```
 * ```void setGeneratorParams(number cell_size, number cell_height, number agent_radius, number agent_height, number walkable_angle,	number max_climb)```
 
+```lua
+function onPathFinished() ...
+```
+
+Lua function onPathFinished is called on an entity which finished its path.
+
 ## Editor
 
 ### ImGui
