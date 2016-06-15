@@ -20,6 +20,7 @@
 # Renderer
 
 * D3D11
+* OpenGL
 * Deferred or forward renderer
 * Multithreaded
 * Frustum culling
