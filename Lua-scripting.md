@@ -58,7 +58,7 @@ Other than standard lua types there following types:
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
-* ```Table Engine.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)
+* ```Table LuaScript.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)
 
 * ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
 
