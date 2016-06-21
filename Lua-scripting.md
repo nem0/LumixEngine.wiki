@@ -184,16 +184,20 @@ Lua function onPathFinished is called on an entity which finished its path.
 Following `dear imgui` functions are available in lua:
 
 * `bool, number ImGui.DragFloat(string label, number value)`
-
-    The first returned value indicates whether `value` has been changed. The second returned value is the new `value`
-
 * `bool ImGui.Button(string label)`
-
-    Returns true if the button has been clicked.
-
 * `bool, bool ImGui.Checkbox(string label, bool checked)`
+* `void ImGui.Text(string text)`
+* `void ImGui.SameLine()`
+* `bool ImGui.BeginPopup(string str_id)`
+* `void ImGui.EndPopup()`
+* `bool ImGui.OpenPopup(string str_id)`
+* `bool ImGui.BeginDock(string str_id)`
+* `void ImGui.EndDock()`
+* `bool ImGui.Begin(string str_id)`
+* `void ImGui.End()`
+* `void ImGui.Image(ImTextureID texture_id, number width, number height)`
 
-       The first returned value indicates whether `checked` values has been changed. The second returned value is the new `checked`.
+In case of imgui function changing one of its pointer parameters, Lua returns two values, one bool (true if the value is changed, false otherwise) and the new value. For example the return value from ```ImGui::Checbox(const char* label, bool* value)``` C function is the first return value from Lua function and the new *value is the second return value from Lua function.
 
 #### Usage
 
