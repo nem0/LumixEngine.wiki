@@ -2,7 +2,9 @@ LumixEngine uses PhysX as physics engine, however it is encapsulated as a plugin
 
 There are 4 physics component types:
 * Box
+* Capsule
 * Mesh
+* Sphere
 * Heightfield
 * Character controller
 
