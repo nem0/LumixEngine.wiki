@@ -19,6 +19,7 @@
 ## Particles
 
 * [Scripting particles - BitSquid](http://www.gdcvault.com/play/1020176/Scripting-Particles-Getting-Native-Speed)
+* [The new particle](http://www.simppa.fi/blog/the-new-particle/)
 
 ## Postprocess
 
