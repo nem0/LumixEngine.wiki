@@ -10,6 +10,7 @@ Welcome to the Lumix Engine wiki!
     * [Command line arguments](https://github.com/nem0/LumixEngine/wiki/Command-line)
     * [Profiler](https://github.com/nem0/LumixEngine/wiki/Profiler)
     * [Entity templates](https://github.com/nem0/LumixEngine/wiki/Entity-templates)
+    * [Prefabs (TODO)](https://github.com/nem0/LumixEngine/wiki/Prefabs)
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
     * [Shader editor (TODO)](https://github.com/nem0/LumixEngine/wiki/Shader-editor)
     * [Packing (TODO)](https://github.com/nem0/LumixEngine/wiki/Packing)
