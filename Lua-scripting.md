@@ -58,6 +58,8 @@ Other than standard lua types there following types:
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
+* ```ComponentType Engine.getComponentType(string type_name)```
+* ```Component Engine.getComponent(Universe universe, Entity entity, ComponentType)```
 
 * ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
 
