@@ -60,6 +60,9 @@ Other than standard lua types there following types:
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```ComponentType Engine.getComponentType(string type_name)```
 * ```Component Engine.getComponent(Universe universe, Entity entity, ComponentType)```
+* ```PrefabResource Engine.preloadPrefab(Engine engine, string path)```
+* ```void Engine.unloadPrefab(Engine engine, PrefabResource prefab)```
+* ```Table Engine.instantiatePrefab(Engine engine, Universe universe, Vec3 position, PrefabResource prefab)```
 
 * ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
 
