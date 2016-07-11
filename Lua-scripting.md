@@ -83,7 +83,8 @@ Engine.createEntityEx(g_engine, g_universe, {
 * ```void LuaScript.setScriptSource(Scene scene, Component script, number index, string path)```
 * ```Table LuaScript.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)
 * ```Script LuaScript.preloadScript(Scene scene, string path)```
-* ```void LuaScript.setTimer(Scene scene, number time_seconds, function callback)``` 
+* ```Timer LuaScript.setTimer(Scene scene, number time_seconds, function callback)```
+* ```void LuaScript.cancelTimer(Scene scene, Timer timer)```
 * ```void LuaScript.unloadScript(Scene scene, Script script)```
 
     ```unloadScript``` has to be called once for each call of ```preloadScript```
