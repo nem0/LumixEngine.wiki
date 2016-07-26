@@ -40,6 +40,7 @@
 * Atmospheric scattering shader
 * Fur
 * Billboard generator
+* Deferred decals
 
 ## Shadows
 
