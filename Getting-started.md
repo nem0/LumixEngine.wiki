@@ -20,7 +20,7 @@ Windows and Linux (without audio) are supported.
   * Many files should be generated in ```projects/tmp/vs2015``` directory, one of them is ```LumixEngine.sln```
 4. Open ```projects/tmp/vs2015/LumixEngine.sln``` in Visual Studio 2015 
 5. Build the solution
-6. point working directory to data and run the "studio" project
+6. point working directory to data and run the ```studio``` project
 
 [Watch it on YouTube](https://www.youtube.com/watch?v=gawUcRZyYtM&feature=youtu.be)
 
