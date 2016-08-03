@@ -161,6 +161,8 @@ end
 * ```Texture Renderer.getMaterialTexture(Material material, number texture_index)```
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, number material_index, string path)```
 * ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
+* ```GlobalLight Renderer.getActiveGlobalLight()```
+* ```Entity getGlobalLightEntity(GlobalLight light)```
 
 ## Navigation
 
