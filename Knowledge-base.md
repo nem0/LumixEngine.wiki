@@ -13,6 +13,7 @@
 ## Lighting
 
 * [Polygonal-Light Shading](https://eheitzresearch.wordpress.com/415-2)
+* [IBL and Parallax Corrected Cubemaps](https://seblagarde.wordpress.com/2012/09/29/image-based-lighting-approaches-and-parallax-corrected-cubemap/#more-444)
 
 ## PBR
 
