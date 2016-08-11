@@ -7,6 +7,7 @@
 * [Various effects in Witcher 3](http://www.geforce.com/whats-new/guides/the-witcher-3-wild-hunt-graphics-performance-and-tweaking-guide)
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
 * [Deferred Rendering in Dying Light](http://www.slideshare.net/maciejjamrozik/deferred-rendering-in-dying-light)
+* [Rendering Inside](https://github.com/playdeadgames/publications/blob/master/INSIDE/rendering_inside_gdc2016.pdf)
 
 ## Lighting
 
