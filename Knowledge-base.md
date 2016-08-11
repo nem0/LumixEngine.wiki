@@ -8,6 +8,7 @@
 * [Game art tricks](http://simonschreibt.de/game-art-tricks/)
 * [Deferred Rendering in Dying Light](http://www.slideshare.net/maciejjamrozik/deferred-rendering-in-dying-light)
 * [Rendering Inside](https://github.com/playdeadgames/publications/blob/master/INSIDE/rendering_inside_gdc2016.pdf)
+* [Dithering](https://github.com/playdeadgames/publications/blob/master/INSIDE/banding_in_games.pdf)
 
 ## Lighting
 
