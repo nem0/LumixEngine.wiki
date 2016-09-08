@@ -168,6 +168,7 @@ end
 
 * ```bool Navigation.generateNavmesh()```
 * ```void navigate(Entity entity, Vec3 destination, number speed)```
+* ```void cancelNavigation(Entity entity)```
 * ```void debugDrawCompactHeightfield()```
 * ```void debugDrawNavmesh()```
 * ```void debugDrawHeightfield()```
