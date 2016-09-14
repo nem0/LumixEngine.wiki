@@ -10,7 +10,8 @@ Windows and Linux (without audio) are supported.
 # Programmers
 ## Prerequisites
 
-* [Visual Studio 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+* [Visual Studio 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
+* GCC 5 on Linux
 * Git client (not required, but preferred)
 
 ## How to compile Lumix Engine on Windows
@@ -23,6 +24,16 @@ Windows and Linux (without audio) are supported.
 6. point working directory to data and run the ```studio``` project
 
 [Watch it on YouTube](https://www.youtube.com/watch?v=gawUcRZyYtM&feature=youtu.be)
+
+## How to compile Lumix Engine on Linux
+1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
+2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
+3. Execute ```genie_linux_gcc.sh``` located in directory ```projects``` in the source code
+  * Many files should be generated in ```projects/tmp/gcc5``` directory
+4. go to ```projects/tmp/gcc5```
+5. run ```make``` in Visual Studio 2015 
+6. executable ```studio``` is created in tmp/gcc5/bin
+6. run ```studio``` in ```bin``` folder in data downloaded in step 2
 
 ## If anything goes wrong
 All detected errors are logged in error.log in the root of data.
