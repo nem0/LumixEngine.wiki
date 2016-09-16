@@ -41,6 +41,10 @@
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
 
+## Animation
+
+* [Low level animation system](http://bitsquid.blogspot.sk/2011/10/low-level-animation-part-2.html)
+
 # Scripting
 
 * [Lua](https://eliasdaler.wordpress.com/2016/01/07/using-lua-with-c-in-practice-part4/)
