@@ -45,6 +45,8 @@ Other than standard lua types there following types:
 
 ### Functions
 
+* ```Resource Engine.loadResource(Engine engine, string path, string resource_type)```
+* ```void Engine.unloadResource(Engine engine, Resource resource)```
 * ```Entity Engine.createEntity(Universe universe)```
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
@@ -60,8 +62,6 @@ Other than standard lua types there following types:
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
 * ```ComponentType Engine.getComponentType(string type_name)```
 * ```Component Engine.getComponent(Universe universe, Entity entity, ComponentType)```
-* ```PrefabResource Engine.preloadPrefab(Engine engine, string path)```
-* ```void Engine.unloadPrefab(Engine engine, PrefabResource prefab)```
 * ```Table Engine.instantiatePrefab(Engine engine, Universe universe, Vec3 position, PrefabResource prefab)```
 
 * ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
