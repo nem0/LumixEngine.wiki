@@ -82,12 +82,8 @@ Engine.createEntityEx(g_engine, g_universe, {
 * ```number LuaScript.addScript(Scene scene, Component script)```
 * ```void LuaScript.setScriptSource(Scene scene, Component script, number index, string path)```
 * ```Table LuaScript.getEnvironment(Scene scene, Entity entity, number script_index)``` [#620](../issues/620)
-* ```Script LuaScript.preloadScript(Scene scene, string path)```
 * ```Timer LuaScript.setTimer(Scene scene, number time_seconds, function callback)```
 * ```void LuaScript.cancelTimer(Scene scene, Timer timer)```
-* ```void LuaScript.unloadScript(Scene scene, Script script)```
-
-    ```unloadScript``` has to be called once for each call of ```preloadScript```
 
 ## Input system
 
@@ -149,7 +145,7 @@ end
 
 * ```SoundHandle Audio.playSound(Scene scene, Entity entity, string clip_name, bool is_3d)```
 * ```void Audio.setSoundVolume(Scene scene, SoundHandle sound_id, number volume)```
-* ```void Audio.setEcho(IScene* scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
+* ```void Audio.setEcho(Scene scene, SoundHandle sound, number wet_dry_mix, number feedback, number left_delay, number right_delay)```
 
 ## Renderer
 
