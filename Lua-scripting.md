@@ -158,7 +158,8 @@ end
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, number material_index, string path)```
 * ```void Renderer.setRenderablePath(Scene scene, Renderable component, string path)```
 * ```GlobalLight Renderer.getActiveGlobalLight()```
-* ```Entity getGlobalLightEntity(GlobalLight light)```
+* ```Entity Renderer.getGlobalLightEntity(GlobalLight light)```
+* ```void Renderer.emitParticle(Scene scene, ParticleEmitter emitter)```
 
 ## Navigation
 
