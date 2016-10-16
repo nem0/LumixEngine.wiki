@@ -237,71 +237,109 @@ end
 
 ### Importing asset
 
-```lua
-Editor.importAsset(Editor.import_asset_dialog, 
-{
-	output_dir = "D:\\Projects\\lumixengine_data\\models\\test\\yyy",
-	srcs = {
-		{ 
-			src = "C:\\Users\\Miki\\Downloads\\Nature Pack\\Nature Pack\\Objects\\Birch_01.fbx" ,
-			materials = {
-				{ 
-					matching = function(idx, name) return name:lower():find("branch") ~= nil end,
-					import = true,
-					shader = "leaves",
-					alpha_cutout = true,
-					textures = {
-						{
-							import = false,
-							to_dds = true
-						}
-					},
-				},
-				{ 
-					matching = function(idx, name) return name:lower():find("branch") == nil end,
-					import = true,
-					textures = {
-						{
-							import = true,
-							to_dds = true,
-							src = "c:\\path\\to\\texture.tga"
-						}
-					},
-				},
-			}
-		}
-	},
-	create_billboard = false,
-	scale = 0.01
-})
-```
+```luafunction fileExists(name)
+   local f=io.open(name,"r")
+   if f~=nil then io.close(f) return true else return false end
+end
 
-Import all .obj from a directory (Windows only):
 
-```lua
-for filename in io.popen([[dir "C:\Users\Miki\Downloads\3D Nature pack\Models\" /b]]):lines() do 
+function getOutDir(src)
+	if src:lower():find("tree") ~= nil then return "vegetation\\"       end
+	if src:lower():find("birch") ~= nil then return "vegetation\\"      end
+	if src:lower():find("pine") ~= nil then return "vegetation\\"       end
+	if src:lower():find("bush") ~= nil then return "vegetation\\"       end
+	if src:lower():find("rock") ~= nil then return "rocks\\"            end
+	if src:lower():find("grass") ~= nil then return "vegetation\\"      end
+	if src:lower():find("fern") ~= nil then return "vegetation\\"       end
+	if src:lower():find("corn") ~= nil then return "vegetation\\"       end
+	if src:lower():find("pumpkins") ~= nil then return "vegetation\\"   end
+	if src:lower():find("wood_el") ~= nil then return "props\\"         end
+	return "misc"
+end
 
-	if string.sub(filename,-string.len(".obj"))==".obj" then
+function hasBillboard(src)
+	if src:lower():find("rock") ~= nil then return false end
+	if src:lower():find("pumpkins") ~= nil then return false end
+	if src:lower():find("grass") ~= nil then return false end
+	if src:lower():find("corn") ~= nil then return false end
+	if src:lower():find("bush") ~= nil then return false end
+	if src:lower():find("fern") ~= nil then return false end
+	return true
+end
 
-		Editor.importAsset(Editor.import_asset_dialog, 
-		{
-			output_dir = "C:\\projects\\lumixengine_data\\models\\test",
-			lods = { 10, 100, -1, -1}, -- -1 == infinite distance
-			srcs = {
-				{ 
-					src = [[C:\Users\Miki\Downloads\3D Nature pack\Models\]] .. filename,
-					materials = {
-						{ 
-							matching = function(idx, name) return true end,
-							import = true,
-						},
-					}
-				}
-			}
-		})
-		Engine.logError(filename .. " imported")
+function import(dir, filename, out_dir)
+
+	ImportAsset.clearSources(ImportAsset.instance)
+	ImportAsset.addSource(ImportAsset.instance, dir .. filename)
+
+	for i = 0, ImportAsset.getMeshesCount(ImportAsset.instance) - 1 do
+		ImportAsset.setMeshParams(ImportAsset.instance, i, {lod = 0, import = true, import_physics = true})
+	end
+	for i = 0, ImportAsset.getMaterialsCount(ImportAsset.instance) - 1 do
+		local args = {import = true, alpha_cutout = false}
+		local name = ImportAsset.getMaterialName(ImportAsset.instance, i)
+		if name:lower():find("branch") then args.alpha_cutout = true end
+		ImportAsset.setMaterialParams(ImportAsset.instance, i, args)
+		
+		for j = 0, ImportAsset.getTexturesCount(ImportAsset.instance, i) - 1 do
+			ImportAsset.setTextureParams(ImportAsset.instance, i, j, {import = false, to_dds = true})
+		end
+	end
+	
+	local basename = string.sub(filename, 1, -string.len(".FBX") - 1)
+	local lod_count = 0
+	for lod_idx = 1, 2 do
+		local lod_path = dir .. basename .. "_LOD" .. tostring(lod_idx) .. ".fbx"
+		if fileExists(lod_path) then
+			lod_count = lod_count + 1
+			local old_count = ImportAsset.getMeshesCount(ImportAsset.instance)
+			local old_mat_count = ImportAsset.getMaterialsCount(ImportAsset.instance)
+		
+			ImportAsset.addSource(ImportAsset.instance, lod_path)
+
+			for i = old_count, ImportAsset.getMeshesCount(ImportAsset.instance) - 1 do
+				ImportAsset.setMeshParams(ImportAsset.instance, i, {lod = lod_idx, import = true, import_physics = false})
+			end
+
+			for i = old_mat_count, ImportAsset.getMaterialsCount(ImportAsset.instance) - 1 do
+				local args = {import = true, alpha_cutout = false}
+				local name = ImportAsset.getMaterialName(ImportAsset.instance, i)
+				if name:lower():find("branch") then args.alpha_cutout = true end
+				ImportAsset.setMaterialParams(ImportAsset.instance, i, args)
+				
+				for j = 0, ImportAsset.getTexturesCount(ImportAsset.instance, i) - 1 do
+					ImportAsset.setTextureParams(ImportAsset.instance, i, j, {import = false, to_dds = true})
+				end
+			end
+		end
+	end
+	
+	local has_billboard = hasBillboard(filename)
+	local _lods = {30, -1}
+	if lod_count > 0 then 
+		_lods = {30, 60, -1}
+	end
+	local out_dir = getOutDir(filename)
+	ImportAsset.setParams(ImportAsset.instance, {
+		output_dir = [[C:\projects\Hunter\models\]] .. out_dir .. "\\",
+		texture_output_dir = [[C:\projects\Hunter\textures\]] .. out_dir .. "\\",
+		lods = _lods,
+		create_billboard = has_billboard,
+		scale = 0.01
+	})
+	ImportAsset.import(ImportAsset.instance)
+end
+
+function importDir(src_dir)
+	for filename in io.popen([[dir "]] .. src_dir .. [[" /b]]):lines() do 
+		if string.sub(filename,-string.len(".FBX")):upper() ==".FBX" and string.find(filename, "_LOD") == nil then
+			import(src_dir, filename)
+			return
+		end
 	end
 end
+
+importDir([[..\Hunter_work\3rdparty\Nature Pack\Objects\]])
 ```
 
 ### Startup script
