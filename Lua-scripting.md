@@ -238,8 +238,7 @@ end
 ### Importing asset
 
 ```lua
-function fileExists(name)
-   local f=io.ope	function fileExists(name)
+	function fileExists(name)
 	   local f=io.open(name,"r")
 	   if f~=nil then io.close(f) return true else return false end
 	end
