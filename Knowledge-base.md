@@ -15,6 +15,10 @@
 ## Water
 
 * [Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
+* [Flow maps](http://graphicsrunner.blogspot.sk/2010/08/water-using-flow-maps.html)
+* [Rendering Water as a Post-process Effect](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642)
+* [Water in Uncharted](https://cgzoo.files.wordpress.com/2012/04/water-technology-of-uncharted-gdc-2012.pdf)
+* [Water Rendering](http://vodacek.zvb.cz/archiv/230.html)
 
 ## Lighting
 
