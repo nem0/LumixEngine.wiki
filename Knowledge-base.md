@@ -12,6 +12,10 @@
 * [Clouds](https://software.intel.com/en-us/articles/dynamic-volumetric-cloud-rendering-for-games-on-multi-core-platforms)
 * [Fluids, clouds](http://http.developer.nvidia.com/GPUGems/gpugems_ch38.html)
 
+## Water
+
+*[Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
+
 ## Lighting
 
 * [Polygonal-Light Shading](https://eheitzresearch.wordpress.com/415-2)
