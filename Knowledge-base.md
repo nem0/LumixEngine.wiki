@@ -14,7 +14,7 @@
 
 ## Water
 
-*[Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
+* [Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
 
 ## Lighting
 
