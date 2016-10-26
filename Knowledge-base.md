@@ -20,6 +20,7 @@
 * [Water in Uncharted](https://cgzoo.files.wordpress.com/2012/04/water-technology-of-uncharted-gdc-2012.pdf)
 * [Water Rendering](http://vodacek.zvb.cz/archiv/230.html)
 * [Water in L4D2](http://advances.realtimerendering.com/s2010/Vlachos-Waterflow(SIGGRAPH%202010%20Advanced%20RealTime%20Rendering%20Course).pdf)
+* [Ripple Shader](http://entitycrisis.blogspot.sk/2011/02/ripple-shader.html)
 
 ## Lighting
 
