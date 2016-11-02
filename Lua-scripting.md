@@ -55,6 +55,7 @@ Other than standard lua types there following types:
 * ```void Engine.setEntityPosition(Universe univ, Entity entity, Vec3 position)```
 * ```Vec3 Engine.getEntityPosition(Universe univ, Entity entity)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
+* ```void Engine.setEntityRotation(Universe univ, Entity entity, Quat rot)```
 * ```Quat Engine.getEntityRotation(Universe univ, Entity entity)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```Component Engine.createComponent(Scene scene, string type, Entity entity)```
