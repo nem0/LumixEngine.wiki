@@ -61,6 +61,10 @@
 
 * [Lua](https://eliasdaler.wordpress.com/2016/01/07/using-lua-with-c-in-practice-part4/)
 
+# AI
+
+* [Behavior trees for AI: How they work](http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php)
+
 # Performance
 
 * [STL's mutex is slow](https://stoyannk.wordpress.com/2016/04/30/msvc-mutex-is-slower-than-you-might-expect/)
