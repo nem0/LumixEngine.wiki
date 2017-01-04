@@ -12,7 +12,7 @@
         		"src/**.h",
         		"genie.lua"
         	}
-        	includedirs { "../../Hunter/src", }
+        	includedirs { "../../MyPlugin/src", }
         	defines { "BUILDING_GAME" }
         	links { "engine" }
         	useLua()
