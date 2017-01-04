@@ -28,6 +28,7 @@ Welcome to the Lumix Engine wiki!
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Render tests](https://github.com/nem0/LumixEngine/wiki/Render-tests)
 * [Unit tests](https://github.com/nem0/LumixEngine/wiki/Unit-tests)
+* [Implementing 3rd party plugins](https://github.com/nem0/LumixEngine/wiki/Implementing-3rd-party-plugins)
 * Demos
     * [Checkers](https://github.com/nem0/LumixEngine/wiki/Demo-checkers)
 * [Knowledge base](https://github.com/nem0/LumixEngine/wiki/Knowledge-base)
