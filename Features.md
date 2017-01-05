@@ -4,7 +4,6 @@
 * High performance
 * Simple 
 * 3D
-* PBR
 * Component-based
 * Almost everything can be hot-reloaded
 * Almost everything is data-defined
@@ -23,7 +22,9 @@
 
 * D3D11
 * OpenGL
-* Deferred or forward renderer
+* Deferred 
+* PBR
+* HDR
 * Multithreaded
 * Frustum culling
 * Data-defined pipeline
@@ -39,6 +40,7 @@
 * Vertex-colored meshes
 * Normal mapping
 * Skybox
+* Water shader
 * Atmospheric scattering shader
 * Fur
 * Billboard generator
@@ -60,6 +62,8 @@
 * Tone mapping
 * Film grain
 * HDR
+* Godrays
+* Bloom
 
 ## Particle system
 
