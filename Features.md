@@ -4,9 +4,11 @@
 * High performance
 * Simple 
 * 3D
+* PBR
 * Component-based
 * Almost everything can be hot-reloaded
 * Almost everything is data-defined
+* Concurrent world editing
 * Multiplatform (Windows, Linux is WIP)
 * Plugins
 * Configurable with Lua and simple JSON-like language
