@@ -31,7 +31,7 @@ Windows and Linux (without audio) are supported.
 3. Execute ```genie_linux_gcc.sh``` located in directory ```projects``` in the source code
   * Many files should be generated in ```projects/tmp/gcc5``` directory
 4. go to ```projects/tmp/gcc5```
-5. run ```make``` in Visual Studio 2015 
+5. run ```make```
 6. executable ```studio``` is created in tmp/gcc5/bin
 6. run ```studio``` in ```bin``` folder in data downloaded in step 2
 
