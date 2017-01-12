@@ -76,6 +76,25 @@ Engine.createEntityEx(g_engine, g_universe, {
 })
 ```
 
+```lua
+local y = 0
+local x = 0
+local resources = Editor.getResources(Editor.editor, "model")
+for _, res in ipairs(resources) do
+    if res:find("dir\\") or res:find("dir/") then
+        Engine.createEntityEx(g_engine, g_universe, {
+            position = {x, 0, y},
+            renderable = { Source = res }
+        })
+        x = x + 2
+        if x > 20 then
+            x = 0
+            y = y + 2
+        end
+    end
+end
+```
+
 ## Lua Script
 
 ### Functions
