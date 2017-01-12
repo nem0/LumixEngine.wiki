@@ -48,6 +48,7 @@
 * [Sub-Pixel Shadow Mapping](http://jmarvie.free.fr/Publis/2014_I3D/i3d_2014_SubPixelShadowMapping.pdf)
 * [Irregular Adaptive Shadow Maps](http://publications.lib.chalmers.se/records/fulltext/198979/198979.pdf)
 * [Shadow Map Silhoiette revectorization](http://www.gamedev.net/page/resources/_/technical/graphics-programming-and-theory/shadow-map-silhouette-revectorization-smsr-r3437)
+* [Precomputed AO](http://www.cse.chalmers.se/~uffe/Fast%20Precomputed%20Ambient%20Occlusion%20for%20Proximity%20Shadows-jgt.pdf)
 
 ## Vegetation
 
