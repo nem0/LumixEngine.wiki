@@ -16,11 +16,13 @@
   studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
   ```
 
-* -no_crash_report - application do not handle crashes
+* -no_crash_report - application does not handle crashes
 
   ```
   studio.exe -data_dir "C:\Users\User\Dropbox\lumix_data"
   ```
+
+* -no_sleep_inactive - studio does not run 5 fps when its window does not have focus
 
 
 * -open - open a universe
