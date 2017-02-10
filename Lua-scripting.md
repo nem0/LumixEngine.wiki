@@ -318,20 +318,20 @@ end
 
 	function import(dir, filename, out_dir)
 
-		ImportAsset.clearSources(ImportAsset.instance)
-		ImportAsset.addSource(ImportAsset.instance, dir .. filename)
+		ImportAsset.clearSources()
+		ImportAsset.addSource(dir .. filename)
 
-		for i = 0, ImportAsset.getMeshesCount(ImportAsset.instance) - 1 do
-			ImportAsset.setMeshParams(ImportAsset.instance, i, {lod = 0, import = true, import_physics = true})
+		for i = 0, ImportAsset.getMeshesCount() - 1 do
+			ImportAsset.setMeshParams(i, {lod = 0, import = true, import_physics = true})
 		end
-		for i = 0, ImportAsset.getMaterialsCount(ImportAsset.instance) - 1 do
+		for i = 0, ImportAsset.getMaterialsCount() - 1 do
 			local args = {import = true, alpha_cutout = false}
-			local name = ImportAsset.getMaterialName(ImportAsset.instance, i)
+			local name = ImportAsset.getMaterialName(i)
 			if name:lower():find("branch") then args.alpha_cutout = true end
-			ImportAsset.setMaterialParams(ImportAsset.instance, i, args)
+			ImportAsset.setMaterialParams(i, args)
 			
-			for j = 0, ImportAsset.getTexturesCount(ImportAsset.instance, i) - 1 do
-				ImportAsset.setTextureParams(ImportAsset.instance, i, j, {import = false, to_dds = true})
+			for j = 0, ImportAsset.getTexturesCount(i) - 1 do
+				ImportAsset.setTextureParams(i, j, {import = false, to_dds = true})
 			end
 		end
 		
@@ -341,23 +341,23 @@ end
 			local lod_path = dir .. basename .. "_LOD" .. tostring(lod_idx) .. ".fbx"
 			if fileExists(lod_path) then
 				lod_count = lod_count + 1
-				local old_count = ImportAsset.getMeshesCount(ImportAsset.instance)
-				local old_mat_count = ImportAsset.getMaterialsCount(ImportAsset.instance)
+				local old_count = ImportAsset.getMeshesCount()
+				local old_mat_count = ImportAsset.getMaterialsCount()
 			
-				ImportAsset.addSource(ImportAsset.instance, lod_path)
+				ImportAsset.addSource(lod_path)
 
-				for i = old_count, ImportAsset.getMeshesCount(ImportAsset.instance) - 1 do
-					ImportAsset.setMeshParams(ImportAsset.instance, i, {lod = lod_idx, import = true, import_physics = false})
+				for i = old_count, ImportAsset.getMeshesCount() - 1 do
+					ImportAsset.setMeshParams(i, {lod = lod_idx, import = true, import_physics = false})
 				end
 
-				for i = old_mat_count, ImportAsset.getMaterialsCount(ImportAsset.instance) - 1 do
+				for i = old_mat_count, ImportAsset.getMaterialsCount() - 1 do
 					local args = {import = true, alpha_cutout = false}
-					local name = ImportAsset.getMaterialName(ImportAsset.instance, i)
+					local name = ImportAsset.getMaterialName(i)
 					if name:lower():find("branch") then args.alpha_cutout = true end
-					ImportAsset.setMaterialParams(ImportAsset.instance, i, args)
+					ImportAsset.setMaterialParams(i, args)
 					
-					for j = 0, ImportAsset.getTexturesCount(ImportAsset.instance, i) - 1 do
-						ImportAsset.setTextureParams(ImportAsset.instance, i, j, {import = false, to_dds = true})
+					for j = 0, ImportAsset.getTexturesCount(i) - 1 do
+						ImportAsset.setTextureParams(i, j, {import = false, to_dds = true})
 					end
 				end
 			end
@@ -369,14 +369,14 @@ end
 			_lods = {30, 60, -1}
 		end
 		local out_dir = getOutDir(filename)
-		ImportAsset.setParams(ImportAsset.instance, {
+		ImportAsset.setParams({
 			output_dir = [[C:\projects\Hunter\models\]] .. out_dir .. "\\",
 			texture_output_dir = [[C:\projects\Hunter\textures\]] .. out_dir .. "\\",
 			lods = _lods,
 			create_billboard = has_billboard,
 			scale = 0.01
 		})
-		ImportAsset.import(ImportAsset.instance)
+		ImportAsset.import()
 	end
 
 	function importDir(src_dir)
