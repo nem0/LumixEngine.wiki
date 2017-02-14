@@ -37,7 +37,7 @@ Windows and Linux (without audio) are supported.
 
 ## 32bit OS
 
-It's possible to build the engine for 32bit systems, however library provided in external/ must be recompiled, since only 64bit versions are provided. 
+It's possible to build the engine for 32bit systems, however library provided in external/ must be recompiled, since only 64bit versions are provided. Also genie's executable is 64bit.
 
 ## If anything goes wrong
 All detected errors are logged in error.log in the root of data.
