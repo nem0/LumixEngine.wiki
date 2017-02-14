@@ -8,7 +8,7 @@
 * Almost everything can be hot-reloaded
 * Almost everything is data-defined
 * Concurrent world editing
-* Multiplatform (Windows, Linux is WIP)
+* Multiplatform (Windows, Linux is runnable, but some features are missing)
 * Plugins
 * Configurable with Lua and simple JSON-like language
 * Immediate mode debug GUI
@@ -64,6 +64,7 @@
 * HDR
 * Godrays
 * Bloom
+* SSAO
 
 ## Particle system
 
@@ -86,3 +87,7 @@
 # Animation
 
 * Skeletal animation
+
+# Ingame GUI
+
+* uses [dear imgui](https://github.com/ocornut/imgui)
