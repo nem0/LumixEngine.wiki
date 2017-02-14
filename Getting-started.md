@@ -14,7 +14,7 @@ Windows and Linux (without audio) are supported.
 * GCC 5 on Linux
 * Git client (not required, but preferred)
 
-## How to compile Lumix Engine on Windows
+## How to compile Lumix Engine on Windows (64bit only)
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
 2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
 3. Execute ```genie_vs15.bat``` (Visual Studio 2015) located in directory ```projects``` in the source code
@@ -25,7 +25,7 @@ Windows and Linux (without audio) are supported.
 
 [Watch it on YouTube](https://www.youtube.com/watch?v=gawUcRZyYtM&feature=youtu.be)
 
-## How to compile Lumix Engine on Linux
+## How to compile Lumix Engine on Linux (64bit)
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
 2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
 3. Execute ```genie_linux_gcc.sh``` located in directory ```projects``` in the source code
@@ -34,6 +34,10 @@ Windows and Linux (without audio) are supported.
 5. run ```make```
 6. executable ```studio``` is created in tmp/gcc5/bin
 6. run ```studio``` in ```bin``` folder in data downloaded in step 2
+
+## 32bit OS
+
+It's possible to build the engine for 32bit systems, however library provided in external/ must be recompiled, since only 64bit versions are provided. 
 
 ## If anything goes wrong
 All detected errors are logged in error.log in the root of data.
