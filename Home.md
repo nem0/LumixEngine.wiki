@@ -34,3 +34,4 @@ Welcome to the Lumix Engine wiki!
 * Demos
     * [Checkers](https://github.com/nem0/LumixEngine/wiki/Demo-checkers)
 * [Knowledge base](https://github.com/nem0/LumixEngine/wiki/Knowledge-base)
+* [CodeScene](https://github.com/nem0/LumixEngine/wiki/CodeScene)
