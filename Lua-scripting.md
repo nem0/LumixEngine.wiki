@@ -172,7 +172,9 @@ end
 * ```string Renderer.getCameraSlot(Camera component)```
 * ```Camera Renderer.getCameraComponent(Entity entity)```
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
+* ```void Renderer.addDebugLine(Vec3 from, Vec3 to, number rgba_color, number life)```
 * ```void Renderer.addDebugCross(Vec3 center, number size, number rgba_color, number life)```
+* ```void Renderer.addDebugSphere(Vec3 center, number size, number rgba_color, number life)```
 * ```Material Renderer.getTerrainMaterial(Terrain component)```
 * ```Texture Renderer.getMaterialTexture(Material material, number texture_index)```
 * ```void Renderer.setRenderableMaterial(Scene scene, Renderable component, number material_index, string path)```
