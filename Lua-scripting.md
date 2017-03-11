@@ -183,26 +183,27 @@ end
 
 ## Animation
 
-* ```void Animation.setControllerIntInput(AnimationScene scene, ComponentHandle cmp, int input_index, int value)```
-* ```void Animation.setControllerBoolInput(AnimationScene scene, ComponentHandle cmp, int input_index, bool value)```
-* ```void Animation.setControllerFloatInput(AnimationScene scene, ComponentHandle cmp, int input_index, float value)```
-* ```int Animation.getControllerInputIndex(AnimationScene scene, ComponentHandle cmp, string name)```
+* ```void Animation.setControllerIntInput(ComponentHandle cmp, int input_index, int value)```
+* ```void Animation.setControllerBoolInput(ComponentHandle cmp, int input_index, bool value)```
+* ```void Animation.setControllerFloatInput(ComponentHandle cmp, int input_index, float value)```
+* ```int Animation.getControllerInputIndex(ComponentHandle cmp, string name)```
 
 ## Navigation
 
 * ```bool Navigation.generateNavmesh()```
-* ```void navigate(Entity entity, Vec3 destination, number speed)```
-* ```void cancelNavigation(Entity entity)```
-* ```void debugDrawCompactHeightfield()```
-* ```void debugDrawNavmesh()```
-* ```void debugDrawHeightfield()```
-* ```void debugDrawPaths()```
-* ```void debugDrawContours()```
-* ```number getPolygonCount()```
-* ```void generateTile(number x, number y, bool keep_data)```
-* ```bool save(string path)```
-* ```bool load(string path)```
-* ```void setGeneratorParams(number cell_size, number cell_height, number agent_radius, number agent_height, number walkable_angle,	number max_climb)```
+* ```void Navigation.navigate(Entity entity, Vec3 destination, number speed)```
+* ```void Navigation.cancelNavigation(Entity entity)```
+* ```void Navigation.debugDrawCompactHeightfield()```
+* ```void Navigation.debugDrawNavmesh()```
+* ```void Navigation.debugDrawHeightfield()```
+* ```void Navigation.debugDrawPaths()```
+* ```void Navigation.debugDrawContours()```
+* ```number Navigation.getPolygonCount()```
+* ```void Navigation.generateTile(number x, number y, bool keep_data)```
+* ```number Navigation.getAgentSpeed(Entity entity)```
+* ```bool Navigation.save(string path)```
+* ```bool Navigation.load(string path)```
+* ```void Navigation.setGeneratorParams(number cell_size, number cell_height, number agent_radius, number agent_height, number walkable_angle,	number max_climb)```
 
 ```lua
 function onPathFinished() ...
