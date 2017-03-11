@@ -181,6 +181,13 @@ end
 * ```Entity Renderer.getGlobalLightEntity(GlobalLight light)```
 * ```void Renderer.emitParticle(Scene scene, ParticleEmitter emitter)```
 
+## Animation
+
+* ```void Animation.setControllerIntInput(AnimationScene scene, ComponentHandle cmp, int input_index, int value)```
+* ```void Animation.setControllerBoolInput(AnimationScene scene, ComponentHandle cmp, int input_index, bool value)```
+* ```void Animation.setControllerFloatInput(AnimationScene scene, ComponentHandle cmp, int input_index, float value)```
+* ```int Animation.getControllerInputIndex(AnimationScene scene, ComponentHandle cmp, string name)```
+
 ## Navigation
 
 * ```bool Navigation.generateNavmesh()```
