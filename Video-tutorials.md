@@ -2,5 +2,6 @@
 * [FPS part 2](https://www.youtube.com/watch?v=bNhGUkwqaMo)
 * [FPS part 3 - Animating enemy](https://www.youtube.com/watch?v=cKtBhmKVGdU)
 * [FPS part 4 - Enemy navigation](https://www.youtube.com/watch?v=WfZEoqzILwE)
-* FPS part 5 - TODO
+* [FPS part 5 - Enemy animation](https://www.youtube.com/watch?v=mqert6W9TdA)
+* FPS part 6 TODO - Shooting
 * [Importing assets](https://www.youtube.com/watch?v=hlFEAu4jt-I&feature=youtu.be)
