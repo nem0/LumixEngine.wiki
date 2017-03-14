@@ -48,6 +48,7 @@ Other than standard lua types there following types:
 * ```Resource Engine.loadResource(Engine engine, string path, string resource_type)```
 * ```void Engine.unloadResource(Engine engine, Resource resource)```
 * ```Entity Engine.createEntity(Universe universe)```
+* ```void Engine.destroyEntity(Universe universe, Entity entity)```
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
 * ```Vec3 Engine.multVecQuat(Vec3 vec, Vec3 axis, number angle)```
