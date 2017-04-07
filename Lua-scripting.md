@@ -67,6 +67,9 @@ Other than standard lua types there following types:
 * ```Table Engine.instantiatePrefab(Engine engine, Universe universe, Vec3 position, PrefabResource prefab)```
 
 * ```Entity Engine.createEntityEx(Engine engine, Universe universe, Table entity_description)```
+* ```void Engine.nextFrame(Engine engine)```
+* ```void Engine.pause(Engine engine, bool pause)```
+* ```void Engine.setTimeMultiplier(Engine engine, number multiplier)```
 
 Usage:
 
