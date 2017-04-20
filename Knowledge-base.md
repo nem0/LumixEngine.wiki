@@ -11,6 +11,7 @@
 * [Dithering](https://github.com/playdeadgames/publications/blob/master/INSIDE/banding_in_games.pdf)
 * [Clouds](https://software.intel.com/en-us/articles/dynamic-volumetric-cloud-rendering-for-games-on-multi-core-platforms)
 * [Fluids, clouds](http://http.developer.nvidia.com/GPUGems/gpugems_ch38.html)
+* [Maximizing Depth Buffer Range and Precision](http://outerra.blogspot.sk/2012/11/maximizing-depth-buffer-range-and.html)
 
 ## Water
 
