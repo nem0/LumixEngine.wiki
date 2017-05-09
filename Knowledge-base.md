@@ -31,6 +31,7 @@
 ## PBR
 
 * [PBR](https://jmonkeyengine.org/301308/physically-based-rendering-part-3/)
+* [IBL - Parallax correction](http://www.makinggames.biz/news/building-your-own-engine-part-2-into-the-guts-of-the-rendering-engine,6313.html)
 
 ## Particles
 
