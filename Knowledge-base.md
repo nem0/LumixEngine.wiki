@@ -2,6 +2,7 @@
 
 ## General
 
+* [Exceptions handling](http://win32easy.blogspot.sk/2011/03/exception-handling-inform-your-users_26.html)
 * [OpenGL vs. DirectX](http://www.slideshare.net/Mark_Kilgard/opengl-32-and-more/26-Direct3D_vs_OpenGL_Coordinate_System)
 * [Various effects in Rise of the Tomb Rider](http://www.geforce.com/whats-new/guides/rise-of-the-tomb-raider-graphics-and-performance-guide)
 * [Various effects in Witcher 3](http://www.geforce.com/whats-new/guides/the-witcher-3-wild-hunt-graphics-performance-and-tweaking-guide)
