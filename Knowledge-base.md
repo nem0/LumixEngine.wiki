@@ -58,6 +58,7 @@
 ## Vegetation
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
+* [Grass - dense coverage](https://t.co/FifDF8StgU)
 
 ## Animation
 
