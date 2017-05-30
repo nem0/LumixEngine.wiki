@@ -247,6 +247,14 @@ local env = LuaScript.getEnvironment(g_scene_lua_script, cmp, 0)
 env.camera_entity = camera
 ```
 
+## App
+
+* ```void App.setUniverse(Universe universe)```
+* ```void App.loadUniverse(string path)```
+* ```void App.frame()```
+* ```void App.exit(int exit_code)```
+* ```bool App.isFinished()```
+
 ## Editor
 
 ### ImGui
