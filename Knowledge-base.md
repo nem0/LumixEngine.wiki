@@ -23,6 +23,7 @@
 * [Water Rendering](http://vodacek.zvb.cz/archiv/230.html)
 * [Water in L4D2](http://advances.realtimerendering.com/s2010/Vlachos-Waterflow(SIGGRAPH%202010%20Advanced%20RealTime%20Rendering%20Course).pdf)
 * [Ripple Shader](http://entitycrisis.blogspot.sk/2011/02/ripple-shader.html)
+* [Water + Foam](http://fire-face.com/personal/index.html)
 
 ## Lighting
 
