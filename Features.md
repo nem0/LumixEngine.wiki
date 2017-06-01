@@ -65,6 +65,7 @@
 * Godrays
 * Bloom
 * SSAO
+* FXAA
 
 ## Particle system
 
