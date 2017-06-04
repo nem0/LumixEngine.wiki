@@ -180,6 +180,7 @@ end
 * ```void Renderer.destroyPipeline(Pipeline pipeline)```
 * ```void Renderer.setPipelineScene(Pipeline pipeline, RenderScene scene)```
 * ```void Renderer.pipelineRender(Pipeline pipeline, number width, number height)```
+* ```Image Renderer.getRenderBuffer(Pipeline pipeline, string framebuffer_name, number renderbuffer_index)```
 * ```string Renderer.getCameraSlot(Camera component)```
 * ```Camera Renderer.getCameraComponent(Entity entity)```
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
