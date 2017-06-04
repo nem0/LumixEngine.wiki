@@ -179,6 +179,7 @@ end
 * ```Pipeline Renderer.createPipeline(Engine engine, string pipeline_path)```
 * ```void Renderer.destroyPipeline(Pipeline pipeline)```
 * ```void Renderer.setPipelineScene(Pipeline pipeline, RenderScene scene)```
+* ```void Renderer.pipelineRender(Pipeline pipeline, number width, number height)```
 * ```string Renderer.getCameraSlot(Camera component)```
 * ```Camera Renderer.getCameraComponent(Entity entity)```
 * ```Renderable Renderer.getRenderableComponent(Entity entity)```
