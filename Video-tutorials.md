@@ -4,5 +4,6 @@
 * [FPS part 4 - Enemy navigation](https://www.youtube.com/watch?v=WfZEoqzILwE)
 * [FPS part 5 - Enemy animation](https://www.youtube.com/watch?v=mqert6W9TdA)
 * [FPS part 6 - Shooting](https://www.youtube.com/watch?v=LCtG3P4yE7w)
-* FPS part 7 TODO - ingame GUI
+* [FPS part 7 - Spawner](https://www.youtube.com/watch?v=cRc2U39P0D8)
+* [FPS part 8 - Despawning](https://www.youtube.com/watch?v=VWhHCBpjNPo)
 * [Importing assets](https://www.youtube.com/watch?v=hlFEAu4jt-I&feature=youtu.be)
