@@ -164,9 +164,18 @@ If two entities with a physical component collide, onContact function is called 
 
 ```lua
 function onContact(entity)
-  API_logError("not implemented - onContact(" .. entity .. ")")
+    Engine.logError("not implemented - onContact(" .. entity .. ")")
 end
 ```
+
+If a physical entity enters a trigger, onTrigger function is called in script on both of them:
+
+```lua
+function onTrigger(other_entity)
+    Engine.logError("not implemented - onTrigger(" .. other_entity .. ")")
+end
+```
+
 
 ## Audio
 
