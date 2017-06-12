@@ -172,7 +172,7 @@ end
 If a physical entity enters a trigger, onTrigger function is called in script on both of them:
 
 ```lua
-function onTrigger(other_entity)
+function onTrigger(other_entity, touch_lost)
     Engine.logError("not implemented - onTrigger(" .. other_entity .. ")")
 end
 ```
