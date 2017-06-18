@@ -64,6 +64,7 @@
 ## Animation
 
 * [Low level animation system](http://bitsquid.blogspot.sk/2011/10/low-level-animation-part-2.html)
+* [Cimple Two-Joint IK](http://theorangeduck.com/page/simple-two-joint)
 
 # Scripting
 
