@@ -211,6 +211,7 @@ end
 * ```void Animation.setControllerBoolInput(ComponentHandle cmp, int input_index, bool value)```
 * ```void Animation.setControllerFloatInput(ComponentHandle cmp, int input_index, float value)```
 * ```int Animation.getControllerInputIndex(ComponentHandle cmp, string name)```
+* ```void Animation.setIK(ComponentHandle cmp, int index, number weight, Vec3 target, string bone0, string bone1, ...)```
 
 ## Navigation
 
