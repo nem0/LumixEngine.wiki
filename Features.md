@@ -30,7 +30,7 @@
 * Data-defined pipeline
 * Editable, hot-reloadable shaders
 * GLSL-like shader syntax
-* Import over [40 model formats](http://www.assimp.org/main_features_formats.html)
+* FBX importer
 * Import 9 texture formats 
 * Hot-reloadable materials
 * Meshes with multiple levels of detail
