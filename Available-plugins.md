@@ -5,6 +5,7 @@
 * [Real-world terrains](https://github.com/nem0/LumixEngine_maps)
 * [HTML/CSS rendering](https://github.com/nem0/lumixengine_html)
 * [C#](https://github.com/nem0/lumixengine_csharp)
+* [Network](https://github.com/nem0/lumixengine_net)
 
 # Ideas
 
