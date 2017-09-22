@@ -1,6 +1,7 @@
 Welcome to the Lumix Engine wiki!
 
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
+* [API](https://github.com/nem0/LumixEngine/wiki/API)
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
 * [Features](https://github.com/nem0/LumixEngine/wiki/Features)
 * [Plugin architecture](https://github.com/nem0/LumixEngine/wiki/Plugin-Architecture)
