@@ -17,6 +17,8 @@ https://mikulasflorek.itch.io/lumix-engine
 * GCC 5 on Linux
 * Git client (not required, but preferred)
 
+![dir structure](https://user-images.githubusercontent.com/153526/30776048-8de98778-a09f-11e7-9b48-f07a868f561f.png)
+
 ## How to compile Lumix Engine on Windows (64bit only)
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
 2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
