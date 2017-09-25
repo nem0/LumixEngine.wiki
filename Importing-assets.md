@@ -2,7 +2,7 @@ LumixEngine uses its own format for models and animations, however artists expor
 
 # Import asset dialog
 
-![import_asset](https://cloud.githubusercontent.com/assets/153526/12404770/d85c4f6a-be3e-11e5-828f-b9c3e8c55099.png)
+![import_asset](https://user-images.githubusercontent.com/153526/30805528-12ca07c6-a1f2-11e7-9641-5a72acaa49d1.png)
 
 We can import an asset using Import asset dialog. This dialog can be displayed by Main Menu -> Tools -> Import asset.
 
@@ -43,17 +43,12 @@ model house with incorrect LODs:
  
 
 
-# Blender export script
-There are [python scripts for blender in data in directory exporters](https://github.com/nem0/lumixengine_data/tree/master/exporters). 
-
 # Step by step model import
 
 1. Click on Main Menu -> Tools -> Import asset
 2. Normals are generated if the objects has none. They are flat if the "Smooth normals" checkbox is not checked, smooth otherwise.
-3. Click on the "..." button next to source
+3. Click on the "Add source". Several fbx files can be loaded and treated like one. This is useful when LODs are in different files
 4. Select a file (e.g. *.obj) and click "Open"
-5. Check "Import materials"
-6. Check "Convert to DDS"
 7. Click on the "..." button next to "Output directory"
 8. Select a directory and click "Select folder"
 9. Click on the "Convert" button
