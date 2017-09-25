@@ -9,7 +9,7 @@ We can import an asset using Import asset dialog. This dialog can be displayed b
 # Supported formats
 Right now only following formats can be imported:
 
-1. [All formats supported by Assimp](http://assimp.sourceforge.net/main_features_formats.html), i.e. Blender 3D, Wavefront OBJ, Collada, 3ds Max 3DS and many more
+1. Only FBX is supported for 3d models
 2. Images: jpeg, dds, tga, png, bmp, psd, gif, hdr, pic, pnm - however not every feature of every format is supported.
 
 # Level of detail
