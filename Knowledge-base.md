@@ -46,6 +46,7 @@
 * [DOF](http://encelo.netsons.org/2008/04/15/depth-of-field-reloaded/)
 * [Film grain](http://devlog-martinsh.blogspot.sk/2013/05/image-imperfections-and-film-grain-post.html)
 * [Tips for SSAO](http://aras-p.info/blog/2009/09/17/strided-blur-and-other-tips-for-ssao/)
+* [Efficient blur](http://rastergrid.com/blog/2010/09/efficient-gaussian-blur-with-linear-sampling/0
 * [Neural network AO](http://theorangeduck.com/page/neural-network-ambient-occlusion)
 
 ## Shadows
