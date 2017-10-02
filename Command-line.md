@@ -27,4 +27,4 @@
   studio.exe -open "universes/player.unv"
   ```
 
-* -no_vsync - disabled vsync
+* -no_vsync - disable vsync
