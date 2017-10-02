@@ -27,4 +27,4 @@
   studio.exe -open "universes/player.unv"
   ```
 
-* -no_fps_limit - do not limit fps to 60, it can still be forcefully limited by graphics driver
+* -no_vsync - disabled vsync
