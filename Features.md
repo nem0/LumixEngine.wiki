@@ -15,6 +15,7 @@
 * Built-in profiler
 * Up to 4 controllers supported
 * Data packaging
+* Fiber-based job system
 
 # Editor
 
