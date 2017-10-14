@@ -20,6 +20,7 @@ Welcome to the Lumix Engine wiki!
 * [Renderer](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Particle system (TODO)](https://github.com/nem0/LumixEngine/wiki/Particle-system)
+* [Input system(TODO)](https://github.com/nem0/LumixEngine/wiki/Input-system)
 * [Animation (TODO)](https://github.com/nem0/LumixEngine/wiki/Animation)
 * [Audio](https://github.com/nem0/LumixEngine/wiki/Audio)
 * [Editor tests](https://github.com/nem0/LumixEngine/wiki/Editor-tests)
