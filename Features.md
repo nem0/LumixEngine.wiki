@@ -76,10 +76,15 @@
 * Echo effect
 * 3D sound
 
+# Network
+
+* [Plugin using enet](https://github.com/nem0/lumixengine_net)
+
 # Scripts
 
 * Lua
 * alternative [C# plugin](https://github.com/nem0/lumixengine_csharp/)
+* alterantive [JavaScript plugin](https://github.com/nem0/LumixEngine_js)
 
 # Navigation
 
