@@ -76,7 +76,10 @@
 * Echo effect
 * 3D sound
 
-# Lua scripts
+# Scripts
+
+* Lua
+* alternative [C# plugin](https://github.com/nem0/lumixengine_csharp/)
 
 # Navigation
 
