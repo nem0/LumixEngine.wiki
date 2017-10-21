@@ -1,4 +1,3 @@
-* The first rule of Code Rules is: You do not talk about Code Rules.
 * Quality is the most important feature.
 * Write for readers - code is read and debugged many more times than it is edited.
 * Consistency - look at the way things are already done - formatting, filenames, structure, ...
