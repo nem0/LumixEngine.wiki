@@ -6,7 +6,7 @@ Windows and Linux (without audio) are supported. Engine binaries can be download
 https://mikulasflorek.itch.io/lumix-engine
 
 ## Alternative - Downloading and running
-1. Download and install x86/x64 version of [Visual C++ Redistributable Packages for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+1. Download and install x86/x64 version of [Visual C++ Redistributable Packages for Visual Studio 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
 2. Download [LumixEngine's data](https://github.com/nem0/lumixengine_data/archive/master.zip) or [checkout it](https://github.com/nem0/lumixengine_data.git) with a git client
 3. Run shortcut LumixStudio.lnk located in the root of data downloaded in step 2
 
