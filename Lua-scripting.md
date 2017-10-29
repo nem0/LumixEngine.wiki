@@ -125,6 +125,7 @@ end
 * ```Engine.INPUT_EVENT_DEVICE_ADDED```
 * ```Engine.INPUT_EVENT_DEVICE_REMOVED```
 * [scancodes](https://github.com/nem0/LumixEngine/blob/19213e32015423176ef3ca130b588db0cbd5744e/src/engine/input_system.cpp#L147) 
+* [keycodes](https://github.com/nem0/LumixEngine/blob/4ae06e12b1ec2903a0dee360785df1772a819d08/src/engine/input_system.cpp#L394)
 
 ### Callback
 
