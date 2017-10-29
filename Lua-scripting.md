@@ -117,39 +117,48 @@ end
 
 ### Constants
 
-* ```Engine.INPUT_TYPE_DOWN```
-* ```Engine.INPUT_TYPE_PRESSED```
-* ```Engine.INPUT_TYPE_MOUSE_X```
-* ```Engine.INPUT_TYPE_MOUSE_Y```
-* ```Engine.INPUT_TYPE_LTHUMB_X```
-* ```Engine.INPUT_TYPE_LTHUMB_Y```
-* ```Engine.INPUT_TYPE_RTHUMB_X```
-* ```Engine.INPUT_TYPE_RTHUMB_Y```
-* ```Engine.INPUT_TYPE_RTRIGGER```
-* ```Engine.INPUT_TYPE_LTRIGGER```
+* ```Engine.INPUT_DEVICE_KEYBOARD```
+* ```Engine.INPUT_DEVICE_MOUSE```
+* ```Engine.INPUT_DEVICE_CONTROLLER```
+* ```Engine.INPUT_EVENT_BUTTON```
+* ```Engine.INPUT_EVENT_AXIS```
+* ```Engine.INPUT_EVENT_DEVICE_ADDED```
+* ```Engine.INPUT_EVENT_DEVICE_REMOVED```
+* [scancodes](https://github.com/nem0/LumixEngine/blob/19213e32015423176ef3ca130b588db0cbd5744e/src/engine/input_system.cpp#L147) 
 
-### Functions
+### Callback
 
-* ```number Engine.getInputActionValue(Engine engine, number action)```
-* ```void Engine.addInputAction(Engine engine, number action, number type, number key)```
-
-#### Usage
+```onInputEvent``` function is called on every input event. 
 
 ```lua
-local LEFT_ACTION = 0
-function init()
-	cmp = Engine.createComponent(g_scene_physics, "physical_controller", this)
-	Engine.addInputAction(g_engine, LEFT_ACTION, Engine.INPUT_TYPE_PRESSED, string.byte("A"), -1)
-end
+-- event = {
+--     device = {
+--         type = ..., -- e.g. Engine.INPUT_DEVICE_KEYBOARD
+--         index = ..., -- number
+--     },
+--     type = ..., -- e.g. Engine.INPUT_EVENT_BUTTON
+--     scancode = ..., -- see the list of scancodes, only valid for keyboard events
+--     key_id = ..., -- id of button/key
+--     x = ..., -- number
+--     y = ..., -- number
+--     x_abs = ..., -- number
+--     y_abs = ... -- number
+-- }
 
-function update(dt)
-	local speed = 1
-	if Engine.getInputActionValue(g_engine, LEFT_ACTION) > 0 then
-		local v = Engine.multVecQuat({-speed, 0, 0}, {0, 1, 0}, yaw)
-		Physics.moveController(g_scene_physics, cmp, v, dt)
+function onInputEvent(event)
+	if event.type == Engine.INPUT_EVENT_BUTTON then
+		if event.device.type == Engine.INPUT_DEVICE_KEYBOARD then
+			if event.scancode == Engine.INPUT_SCANCODE_0 then
+				Engine.logInfo("keyboard button event, scancode 0")
+			end
+		end		
+	elseif event.type == Engine.INPUT_EVENT_AXIS then
+		if event.device.type == Engine.INPUT_DEVICE_MOUSE then
+			yaw = yaw + event.x * -0.005;
+			pitch = pitch + event.y * -0.005;
+		end
 	end
 end
-
 ```
 
 ## Physics
