@@ -35,6 +35,7 @@
 * Import 9 texture formats 
 * Hot-reloadable materials
 * Meshes with multiple levels of detail
+* Transparent objects
 * CDLOD terrain
 * Automatic instancing
 * Height-based fog
