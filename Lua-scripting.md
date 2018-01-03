@@ -164,6 +164,7 @@ end
 
 ## Physics
 
+* ```bool Physics.isControllerCollisionDown(Scene scene, Component cmp)```
 * ```void Physics.moveController(Scene scene, Component cmp, Vec3 velocity, number time_delta)```
 * ```number Physics.getActorSpeed(Scene scene, Component cmp)```
 * ```Component Physics.getActorComponent(Scene scene, Entity entity)```
