@@ -85,7 +85,7 @@
 
 * Lua
 * alternative [C# plugin](https://github.com/nem0/lumixengine_csharp/)
-* alterantive [JavaScript plugin](https://github.com/nem0/LumixEngine_js)
+* alternative [JavaScript plugin](https://github.com/nem0/LumixEngine_js)
 
 # Navigation
 
