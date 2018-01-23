@@ -30,11 +30,11 @@ end
 
 ```
 
-There are two pipelines in the editor - pipelines/main.lua for the edit view and pipelines/game_view.lua for the ingame view.
+There is one pipeline in the editor - pipelines/main.lua for the editor and the ingame views.
 
 ## Commands
 
-Every time renderer wants to render something usinge a pipeline, it calls lua function render
+Every time renderer wants to render something using a pipeline, it calls lua function render
 
 ```lua
 function render(pipeline)
@@ -159,7 +159,7 @@ One *.shd file can result in several binary shaders. A group of binary shaders i
 #endif 
  ```
 
-What is more, each group can consist of several binaries. Each binary is build with different set of preprocesor defines. These defines are combination of all values in ```fs```/```vs```. For example if  ```fs``` contains { "NORMAL_MAPPING", "SPECULAR_TEXTURE" }, four binary files are generated:
+What is more, each group can consist of several binaries. Each binary is build with different set of preprocessor defines. These defines are combination of all values in ```fs```/```vs```. For example if  ```fs``` contains { "NORMAL_MAPPING", "SPECULAR_TEXTURE" }, four binary files are generated:
 
 * with no defines
 * NORMAL_MAPPING defined
