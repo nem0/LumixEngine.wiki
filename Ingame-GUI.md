@@ -6,3 +6,4 @@ Rectangle component is used only to position elements in GUI. Each rectable is d
 `left = parent_left + parent_width * left_relative + left_points`
 
 ![position formula](https://user-images.githubusercontent.com/153526/35359464-7e27c3ce-015a-11e8-82a6-204a275e145a.png)
+[Watch video](https://www.youtube.com/watch?v=duvxPa8OYmg)
