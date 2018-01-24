@@ -3,6 +3,7 @@ Lua script plugin provides an option to script using Lua. It provides a new type
 # Update function
 
 Each script can contain ```function update(dt)``` and this function is called each frame.
+
 [Watch video tutorial](https://www.youtube.com/watch?v=IdTwiKHaitQ)
 
 # API
