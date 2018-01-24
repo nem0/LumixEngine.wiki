@@ -61,6 +61,8 @@ Other than standard lua types there following types:
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Quat rot)```
 * ```Quat Engine.getEntityRotation(Universe univ, Entity entity)```
+* ```Entity Engine.getParent(Universe univ, Entity child)```
+* ```void Engine.setParent(Universe univ, Entity parent, Entity child)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```Component Engine.createComponent(Scene scene, Entity entity, string type)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
@@ -246,34 +248,6 @@ function onPathFinished() ...
 ```
 
 Lua function onPathFinished is called on an entity which finished its path.
-
-## Creating player
-
-```lua
-local player = Engine.createEntityEx(g_engine, g_universe, {
-  lua_script = {}
-})
-
-local camera = Engine.createEntityEx(g_engine, g_universe, {
-   camera = { Slot = "main" },
-   hierarchy = {Parent = player}
-})
-
-local hands = Engine.createEntityEx(g_engine, g_universe, {
-  renderable = { Source = "models/fps_hands/fps arms rig 1 test.msh" },
-  hierarchy = {Parent = player}
-})
-
-Engine.setEntityLocalPosition(g_scene_hierarchy, hands, {0, 1, 0}) 
-Engine.setEntityLocalPosition(g_scene_hierarchy, camera, {0, 1, 0.5}) 
-
-local LUA_SCRIPT = Engine.getComponentType("lua_script")
-local cmp = Engine.getComponent(g_universe, player, LUA_SCRIPT)
-LuaScript.addScript(g_scene_lua_script, cmp)
-LuaScript.setScriptSource(g_scene_lua_script, cmp, 0, "scripts/player.lua")
-local env = LuaScript.getEnvironment(g_scene_lua_script, cmp, 0)
-env.camera_entity = camera
-```
 
 ## App
 
