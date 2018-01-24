@@ -27,7 +27,7 @@ Welcome to the Lumix Engine wiki!
 * [Filesystem (TODO)](https://github.com/nem0/LumixEngine/wiki/Filesystem)
 * [Hot reload](https://github.com/nem0/LumixEngine/wiki/Hot-reload)
 * [Lua scripting](https://github.com/nem0/LumixEngine/wiki/Lua-scripting)
-* [Ingame GUI](https://github.com/nem0/LumixEngine/wiki/Ingame-GUI)
+* [Ingame GUI (TODO)](https://github.com/nem0/LumixEngine/wiki/Ingame-GUI)
 * [Native scripting](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
 * [Render tests](https://github.com/nem0/LumixEngine/wiki/Render-tests)
