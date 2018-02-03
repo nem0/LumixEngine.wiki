@@ -222,11 +222,11 @@ end
 
 ## Animation
 
-* ```void Animation.setControllerIntInput(ComponentHandle cmp, int input_index, int value)```
-* ```void Animation.setControllerBoolInput(ComponentHandle cmp, int input_index, bool value)```
-* ```void Animation.setControllerFloatInput(ComponentHandle cmp, int input_index, float value)```
-* ```int Animation.getControllerInputIndex(ComponentHandle cmp, string name)```
-* ```void Animation.setIK(ComponentHandle cmp, int index, number weight, Vec3 target, string bone0, string bone1, ...)```
+* ```void Animation.setControllerIntInput(Entity e, int input_index, int value)```
+* ```void Animation.setControllerBoolInput(Entity e, int input_index, bool value)```
+* ```void Animation.setControllerFloatInput(Entity e, int input_index, float value)```
+* ```int Animation.getControllerInputIndex(Entity e, string name)```
+* ```void Animation.setIK(Entity e, int index, number weight, Vec3 target, string bone0, string bone1, ...)```
 
 ## Navigation
 
