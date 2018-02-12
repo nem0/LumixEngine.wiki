@@ -101,5 +101,5 @@
 
 # Ingame GUI
 
-* uses [dear imgui](https://github.com/ocornut/imgui)
-* alternatively [Turbo Badger plugin](https://github.com/nem0/lumixengine_turbobadger)
+* Unity-like system
+* Editable in editor
