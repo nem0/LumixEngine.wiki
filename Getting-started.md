@@ -22,7 +22,7 @@ https://mikulasflorek.itch.io/lumix-engine
 ## How to compile Lumix Engine on Windows (64bit only)
 1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
 2. Download [data](https://github.com/nem0/lumixengine_data) using git client or download the data from github using web browser
-3. Execute ```genie_vs17_static.bat``` (Visual Studio 2017) located in directory ```projects``` in the source code
+3. Execute ```genie_static_vs17.bat``` (Visual Studio 2017) located in directory ```projects``` in the source code
   * Many files should be generated in ```projects/tmp/vs2017``` directory, one of them is ```LumixEngine.sln```
 4. Open ```projects/tmp/vs2017/LumixEngine.sln``` in Visual Studio 2017 
 5. Build the solution
