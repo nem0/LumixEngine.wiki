@@ -10,4 +10,5 @@ Pipeline script:
     renderModels(this, occlusion_culling_enabled)
 ```
 
+![material in layer occluder](https://user-images.githubusercontent.com/153526/37346509-cc3305de-26cf-11e8-9268-5ffd0b51800b.png)
 Every object with material in layer `occluder` is rasterized in occlusion buffer
