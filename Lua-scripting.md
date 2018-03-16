@@ -63,6 +63,7 @@ Other than standard lua types there following types:
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
 * ```void Engine.setEntityRotation(Universe univ, Entity entity, Quat rot)```
 * ```Quat Engine.getEntityRotation(Universe univ, Entity entity)```
+* ```Entity Engine.findChildByName(Universe univ, Entity parent, string name)```
 * ```Entity Engine.getParent(Universe univ, Entity child)```
 * ```void Engine.setParent(Universe univ, Entity parent, Entity child)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
