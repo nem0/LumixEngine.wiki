@@ -52,7 +52,7 @@ Other than standard lua types there following types:
 * ```void Engine.unloadResource(Engine engine, Resource resource)```
 * ```Entity Engine.createEntity(Universe universe)```
 * ```void Engine.destroyEntity(Universe universe, Entity entity)```
-* ```Entity Engine.getEntityByName(Universe universe, string name)```
+* ```Entity Engine.findByName(Universe universe, Entity parent, string name)```
 * ```void Engine.loadUniverse(Engine engine, Universe universe, string path, function callback)```
 * ```void Engine.logError(string text)```
 * ```void Engine.logInfo(string text)```
