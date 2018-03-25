@@ -47,4 +47,4 @@ Steps to enable hotreload using Visual Studio:
 4. Make a change in the plugin and recompile it
 5. Lumix Studio automatically reloads the plugin
 
-Note: Sometimes recompilation of the plugin fails because Visual Studio's debugger sometimes locks some files. If this happens detach the debugger first before recompiling the plugin.
+Note: Recompilation of the plugin sometimes fails because Visual Studio's debugger locks some files. If this happens detach the debugger first before recompiling the plugin.
