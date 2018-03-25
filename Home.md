@@ -6,6 +6,7 @@ Welcome to the Lumix Engine wiki!
 * [Features](https://github.com/nem0/LumixEngine/wiki/Features)
 * [Plugin architecture](https://github.com/nem0/LumixEngine/wiki/Plugin-Architecture)
 * [Available plugins](https://github.com/nem0/LumixEngine/wiki/available-plugins)
+* [Plugin hotreload](https://github.com/nem0/LumixEngine/wiki/hotreload-plugins)
 * [Building 3rd party libraries](https://github.com/nem0/LumixEngine/wiki/Building-3rd-party-libraries)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
