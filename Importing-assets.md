@@ -48,7 +48,7 @@ model house with incorrect LODs:
 1. Click on Main Menu -> Tools -> Import asset
 2. Normals are generated if the objects has none. They are flat if the "Smooth normals" checkbox is not checked, smooth otherwise.
 3. Click on the "Add source". Several fbx files can be loaded and treated like one. This is useful when LODs are in different files
-4. Select a file (e.g. *.obj) and click "Open"
+4. Select a file (e.g. *.fbx) and click "Open"
 7. Click on the "..." button next to "Output directory"
 8. Select a directory and click "Select folder"
 9. Click on the "Convert" button
