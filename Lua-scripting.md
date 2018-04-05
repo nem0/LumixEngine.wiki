@@ -174,7 +174,7 @@ end
 * ```Component Physics.getActorComponent(Scene scene, Entity entity)```
 * ```void Physics.putToSleep(Scene scene, Component component)```
 * ```void Physics.applyForceToActor(Scene scene, Component component, Vec3 force)```
-* ```is_hit, hit_entity, hit_position Physics.raycast(Scene scene, Vec3 origin, Vec3 dir)```
+* ```is_hit, hit_entity, hit_position, hit_normal Physics.raycast(Scene scene, Vec3 origin, Vec3 dir)```
 
 If two entities with a physical component collide, onContact function is called in script on both of them:
 
