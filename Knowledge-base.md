@@ -2,6 +2,7 @@
 
 ## General
 
+* [Low-level shader optimizations](http://www.humus.name/Articles/Persson_LowLevelThinking.pdf)
 * [Transparent shadow map](https://turanszkij.wordpress.com/2018/01/18/easy-transparent-shadow-maps/)
 * [Exceptions handling](http://win32easy.blogspot.sk/2011/03/exception-handling-inform-your-users_26.html)
 * [OpenGL vs. DirectX](http://www.slideshare.net/Mark_Kilgard/opengl-32-and-more/26-Direct3D_vs_OpenGL_Coordinate_System)
