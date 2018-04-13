@@ -18,6 +18,7 @@
 * [Deferred+: Next-Gen Culling and Rendering for Dawn Engine](https://eidosmontreal.com/en/news/deferred-next-gen-culling-and-rendering-for-dawn-engine)
 * [Computing Alpha Mipmaps](http://the-witness.net/news/2010/09/computing-alpha-mipmaps/)
 * [Improved Alpha-Tested Magnification for Vector Textures and Special Effects](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf)
+* [Creating Vast Game Worlds](http://www.humus.name/Articles/Persson_CreatingVastGameWorlds.pdf)
 
 ## Water
 
