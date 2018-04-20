@@ -66,6 +66,7 @@ Other than standard lua types there following types:
 * ```Entity Engine.getParent(Universe univ, Entity child)```
 * ```void Engine.setParent(Universe univ, Entity parent, Entity child)```
 * ```void Engine.setEntityLocalRotation(Universe univ, Entity entity, Vec3 axis, number angle)```
+* ```void Engine.setEntityLocalPosition(Universe univ, Entity entity, Vec3 pos)```
 * ```Component Engine.createComponent(Scene scene, Entity entity, string type)```
 * ```void Engine.destroyComponent(Scene scene, string type, Component component)```
 * ```Component Engine.getRenderable(Scene scene, Entity entity)```
