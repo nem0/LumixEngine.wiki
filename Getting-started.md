@@ -1,6 +1,6 @@
 # Users 
 
-Windows and Linux (without audio) are supported. Engine binaries can be downloaded from itch.io of github.
+Windows and Linux (without audio) are supported. Engine binaries can be downloaded from itch.io or github.
 
 ## Itch.io (Windows only)
 https://mikulasflorek.itch.io/lumix-engine
