@@ -20,6 +20,14 @@
 * [Improved Alpha-Tested Magnification for Vector Textures and Special Effects](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf)
 * [Creating Vast Game Worlds](http://www.humus.name/Articles/Persson_CreatingVastGameWorlds.pdf)
 
+## Studies
+
+* [Doom 2016](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)
+* [Metal Gear Solid V](http://www.adriancourreges.com/blog/2017/12/15/mgs-v-graphics-study/)
+* [GTA V](http://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study/)
+* [Supreme Commander](http://www.adriancourreges.com/blog/2015/06/23/supreme-commander-graphics-study/)
+* [Deus Ex Human Revolution](http://www.adriancourreges.com/blog/2015/03/10/deus-ex-human-revolution-graphics-study/)
+
 ## Water
 
 * [Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
