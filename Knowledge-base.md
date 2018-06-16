@@ -20,6 +20,9 @@
 * [Improved Alpha-Tested Magnification for Vector Textures and Special Effects](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf)
 * [Creating Vast Game Worlds](http://www.humus.name/Articles/Persson_CreatingVastGameWorlds.pdf)
 
+## LOD
+* [Octahedral impostors](http://shaderbits.com/blog/octahedral-impostors/)
+
 ## Studies
 
 * [Doom 2016](http://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)
