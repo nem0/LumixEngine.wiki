@@ -99,6 +99,7 @@
 # Performance
 
 * [STL's mutex is slow](https://stoyannk.wordpress.com/2016/04/30/msvc-mutex-is-slower-than-you-might-expect/)
+* [Virtual Memory Tricks](https://www.gamasutra.com/blogs/NiklasGray/20171107/309071/Virtual_Memory_Tricks.php)
 
 # Development
 
