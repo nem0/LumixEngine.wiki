@@ -20,6 +20,8 @@
 * [Computing Alpha Mipmaps](http://the-witness.net/news/2010/09/computing-alpha-mipmaps/)
 * [Improved Alpha-Tested Magnification for Vector Textures and Special Effects](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf)
 * [Creating Vast Game Worlds](http://www.humus.name/Articles/Persson_CreatingVastGameWorlds.pdf)
+* [Optimizing the Graphics
+Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uploads/2016/03/29204330/GDC_2016_Compute.pdf)
 
 ## LOD
 * [Octahedral impostors](http://shaderbits.com/blog/octahedral-impostors/)
