@@ -13,4 +13,4 @@
 * [Clouds](https://github.com/nem0/LumixEngine/issues/1028)
 * [Procedural dungeon creation](https://github.com/nem0/LumixEngine/issues/989)
 * [Native script](https://github.com/nem0/LumixEngine/issues/1003)
-* [Bullet plugin](https://github.com/nem0/LumixEngine/issues/872)
+* [Bullet](https://github.com/nem0/LumixEngine/issues/872) / [Newton](https://github.com/MADEAPPS/newton-dynamics/)
