@@ -14,6 +14,7 @@
 * [Dithering](https://github.com/playdeadgames/publications/blob/master/INSIDE/banding_in_games.pdf)
 * [Clouds](https://software.intel.com/en-us/articles/dynamic-volumetric-cloud-rendering-for-games-on-multi-core-platforms)
 * [Volumetric Clouds](http://bitsquid.blogspot.com/2016/07/volumetric-clouds.html)
+* [Clouds in Frostbite](https://media.contentapi.ea.com/content/dam/eacom/frostbite/files/s2016-pbs-frostbite-sky-clouds-new.pdf)
 * [Fluids, clouds](http://http.developer.nvidia.com/GPUGems/gpugems_ch38.html)
 * [Maximizing Depth Buffer Range and Precision](http://outerra.blogspot.sk/2012/11/maximizing-depth-buffer-range-and.html)
 * [Deferred+: Next-Gen Culling and Rendering for Dawn Engine](https://eidosmontreal.com/en/news/deferred-next-gen-culling-and-rendering-for-dawn-engine)
