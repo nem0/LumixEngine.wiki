@@ -1,6 +1,25 @@
+#Latest version
+
+## Prerequisites
+
+* [Visual Studio 2019](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
+* Git client (not required, but preferred)
+
+## How to compile Lumix Engine on Windows (64bit only)
+1. Download [source code](https://github.com/nem0/LumixEngine) using git client or download the source code from github using web browser
+2. Execute ```create_project.bat``` (Visual Studio 2019) located in directory ```projects``` in the source code
+  * Many files should be generated in ```projects/tmp/vs2019``` directory, one of them is ```LumixEngine.sln```
+4. Open ```projects/tmp/vs2019/LumixEngine.sln``` in Visual Studio 2019 
+5. Build the solution
+6. run the ```studio``` project
+
+#Stable version
+
+[Stable revision](https://github.com/nem0/LumixEngine/tree/f77a0b6a899be4736f0ce26133bbe8061a3828f1) is quite old.
+
 # Users 
 
-Windows and Linux (without audio) are supported. Engine binaries can be downloaded from itch.io or github.
+Windows and Linux (stable version without audio) are supported. Engine binaries can be downloaded from itch.io or github.
 
 ## Itch.io (Windows only)
 https://mikulasflorek.itch.io/lumix-engine
