@@ -20,3 +20,5 @@ Note: the batch script needs git and Visual Studio accessible from command line,
 6. run the ```studio``` project
 
 # Stable version
+
+[Read more](https://github.com/nem0/LumixEngine/wiki/Build-old-stable-version)
