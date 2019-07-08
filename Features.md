@@ -8,9 +8,9 @@
 * Almost everything can be hot-reloaded
 * Almost everything is data-defined
 * Concurrent world editing
-* Multiplatform (Windows, Linux is runnable, but some features are missing)
+* Multiplatform (Windows 7, Windows 10 :trollface:)
 * Plugins
-* Configurable with Lua and simple JSON-like language
+* Configurable with Lua
 * Immediate mode debug GUI
 * Built-in profiler
 * Up to 4 controllers supported
@@ -21,7 +21,6 @@
 
 # Renderer
 
-* D3D11
 * OpenGL
 * Deferred 
 * PBR
@@ -30,13 +29,12 @@
 * Frustum culling
 * Data-defined pipeline
 * Editable, hot-reloadable shaders
-* GLSL-like shader syntax
 * FBX importer
 * Import 9 texture formats 
 * Hot-reloadable materials
 * Meshes with multiple levels of detail
 * Transparent objects
-* CDLOD terrain
+* Terrain
 * Automatic instancing
 * Height-based fog
 * Vertex-colored meshes
