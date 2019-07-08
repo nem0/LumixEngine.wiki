@@ -8,6 +8,7 @@ Note: the batch script needs git and Visual Studio accessible from command line,
 
 ## Prerequisites
 
+* 64bit version only
 * [Visual Studio 2019](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
 * Git client (not required, but preferred)
 
