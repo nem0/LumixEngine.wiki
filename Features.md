@@ -8,7 +8,7 @@
 * Almost everything can be hot-reloaded
 * Almost everything is data-defined
 * Concurrent world editing
-* Multiplatform (Windows 7, Windows 10 :trollface:)
+* Multiplatform (Windows 7, Windows 8.1, Windows 10 :trollface:)
 * Plugins
 * Configurable with Lua
 * Immediate mode debug GUI
