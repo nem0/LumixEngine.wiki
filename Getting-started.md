@@ -6,6 +6,8 @@ Download [this batch file](https://raw.githubusercontent.com/wiki/nem0/LumixEngi
 
 Note: the batch script needs git and Visual Studio accessible from command line, i.e in PATH.
 
+[Video tutorial](https://www.youtube.com/watch?v=EMrFdz_sFaQ)
+
 ## Prerequisites
 
 * 64bit version only
