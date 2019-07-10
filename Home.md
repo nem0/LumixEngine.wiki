@@ -37,4 +37,4 @@ Welcome to the Lumix Engine wiki!
 * [Implementing 3rd party plugins](https://github.com/nem0/LumixEngine/wiki/Implementing-3rd-party-plugins)
 * [Video tutorials](https://github.com/nem0/LumixEngine/wiki/Video-tutorials)
 * [Knowledge base](https://github.com/nem0/LumixEngine/wiki/Knowledge-base)
-* [CodeScene](https://github.com/nem0/LumixEngine/wiki/CodeScene)
+* [List of free assets](https://github.com/nem0/LumixEngine/wiki/List-of-free-assets)
