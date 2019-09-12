@@ -1,4 +1,7 @@
-# Existing
+You can download plugins with https://github.com/nem0/LumixEngine/blob/master/projects/main.bat
+
+
+# Existing (some only work with older versions of engine)
 
 * [JavaScript](https://github.com/nem0/LumixEngine_js)
 * [FBX importer using Autodesk's SDK](https://github.com/nem0/LumixEngine_fbx)
