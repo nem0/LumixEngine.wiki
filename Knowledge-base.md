@@ -84,6 +84,7 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 
 * [Forest lighting study](http://polycount.com/discussion/comment/2258343#Comment_2258343)
 * [Grass - dense coverage](https://t.co/FifDF8StgU)
+* [The Vegetation of Horizon Zero Dawn](https://twvideo01.ubm-us.net/o1/vault/gdc2018/presentations/gilbert_sanders_between_tech_and.pdf)
 
 ## Animation
 
