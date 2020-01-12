@@ -8,6 +8,33 @@ Each script can contain ```function update(dt)``` and this function is called ea
 
 # API
 
+## Universe 
+
+```lua
+Lumix.Universe = {}
+function Lumix.Universe:create()
+function Lumix.Universe:destroy()
+function Lumix.Universe:load(path, callback_fn)
+function Lumix.Universe:createEntity()
+function Lumix.Universe:createEntityEx(desc)
+```
+
+## Entity
+
+```lua
+Lumix.Entity = {}
+function Lumix.Entity:new(_universe, _entity)
+function Lumix.Entity:destroy()
+function Lumix.Entity:createComponent(cmp)
+function Lumix.Entity:getComponent(cmp)
+
+-- properties
+local e = universe:createEntity()
+-- e.universe == universe
+e.position = {1, 2, 3} -- vec3 x, y, z
+e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
+```
+
 ## Properties
 
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
@@ -19,6 +46,7 @@ For example:
 
 ```Lua
 -- property Fog color
+-- "this" is current Entity accessible in from lua
 local e = this.universe:createEntity()
 local c = e:createComponent("environment")
 c.FogColor = {1, 0, 1}
