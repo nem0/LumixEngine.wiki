@@ -21,7 +21,3 @@ Note: the batch script needs git and Visual Studio accessible from command line,
 4. ```start.bat``` should automatically open the solution in Visual Studio
 5. Build the solution
 6. run the ```studio``` project
-
-# Stable version
-
-[Read more](https://github.com/nem0/LumixEngine/wiki/Build-old-stable-version)
