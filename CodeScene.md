@@ -1,1 +1,0 @@
-[![](https://codescene.io/projects/694/status.svg) Get more details at **codescene.io**.](https://codescene.io/projects/694/jobs/latest-successful/results)
