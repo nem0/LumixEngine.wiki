@@ -1,4 +1,4 @@
-# Latest version
+# Latest version - Windows
 
 ## Quickstart
 
@@ -21,3 +21,9 @@ Note: the batch script needs git and Visual Studio accessible from command line,
 4. ```start.bat``` should automatically open the solution in Visual Studio
 5. Build the solution
 6. run the ```studio``` project
+
+# Lates version - Linux
+
+Download [this shell script](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.sh) and run it. It will fetch the repository, create makefile, build it and run the editor.
+
+Note: the shell script needs git and make accessible
