@@ -26,4 +26,6 @@ Note: the batch script needs git and Visual Studio accessible from command line,
 
 Download [this shell script](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.sh) and run it. It will fetch the repository, create makefile, build it and run the editor.
 
-Note: the shell script needs git and make accessible
+Note: the shell script needs git, make and g++5 accessible
+
+[Video tutorial](https://www.youtube.com/watch?v=ic5ejjY6wZs)
