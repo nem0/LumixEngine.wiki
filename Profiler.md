@@ -14,9 +14,7 @@ void Material::apply(Renderer& renderer, PipelineInstance& pipeline) const
 	PROFILE_FUNCTION();
 ```
 
-To start profiling your game it is necessary to check the first checkbox. Once this checkbox is checked the tree view below is filled with data, and a graph is displayed on the bottom of the window. You can navigate in history by clicking on the graph. 
-
-Once the profiler is recording there is a very small overhead for each record. However if there is more than a hundred of hits per row, the overhead can become noticable. 
+Once the profiler is recording there is a very small overhead for each record. 
 
 # Profiling values
 
@@ -33,4 +31,4 @@ Other than tracking time profiler can be used to track integer or string values
 		Profiler::pushString("some msg");
 ```
 
-If the PROFILE_INT is called several times per frame, the resulting value is the sum of all calls. 
+If the Profiler::pushInt is called several times per frame, the resulting value is the sum of all calls. 
