@@ -2,7 +2,7 @@
 
 ## Quickstart
 
-Download [this batch file](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.bat) and run it. It will fetch the repository, create Visual Studio solution and open it. Build the solution and run it.
+Download [this batch file](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.bat) and run it. It will fetch the repository, create Visual Studio solution and open it. After that you can build the solution and run the editor.
 
 Note: the batch script needs git and Visual Studio accessible from command line, i.e in PATH.
 
