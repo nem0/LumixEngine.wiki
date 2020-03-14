@@ -16,7 +16,7 @@ Welcome to the Lumix Engine wiki!
     * [Toolbar](https://github.com/nem0/LumixEngine/wiki/Toolbar)
     * [How to create terrain texture](https://github.com/nem0/LumixEngine/wiki/How-to-create-terrain-texture)
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
-    * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
+    * [Terrain (TODO)](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Occlusion culling](https://github.com/nem0/LumixEngine/wiki/Occlusion-culling)
     * [Particle system (TODO)](https://github.com/nem0/LumixEngine/wiki/Particle-system)
 * [Input system(TODO)](https://github.com/nem0/LumixEngine/wiki/Input-system)
