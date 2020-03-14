@@ -39,8 +39,8 @@ e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
 
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
 
-1. Remove all nonalphabetic characters,
-2. If a character is after nonalphabetic character in the source name, it is uppercase in the Lua name.
+1. convert to lowercase
+2. peplace all nonalphabetic characters with `_`,
 
 For example:
 
@@ -49,7 +49,7 @@ For example:
 -- "this" is current Entity accessible in from lua
 local e = this.universe:createEntity()
 local c = e:createComponent("environment")
-c.FogColor = {1, 0, 1}
+c.foc_color = {1, 0, 1}
 ```
 
 ## Types
