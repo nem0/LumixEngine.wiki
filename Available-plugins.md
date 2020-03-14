@@ -6,7 +6,7 @@ You can download plugins with https://github.com/nem0/LumixEngine/blob/master/pr
 * [DX11](https://github.com/nem0/lumixengine_dx11)
 * [JavaScript](https://github.com/nem0/LumixEngine_js)
 * [FBX importer using Autodesk's SDK](https://github.com/nem0/LumixEngine_fbx)
-* [Real-world terrains](https://github.com/nem0/LumixEngine_maps)
+* [Real-world terrains, roads and buildings](https://github.com/nem0/LumixEngine_maps)
 * [HTML/CSS rendering](https://github.com/nem0/lumixengine_html)
 * [C#](https://github.com/nem0/lumixengine_csharp)
 * [Network](https://github.com/nem0/lumixengine_net)
