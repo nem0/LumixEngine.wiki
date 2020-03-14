@@ -193,7 +193,7 @@ for k = 1, s do
 local e = Lumix.main_universe:createEntity()
 e.position = { i * 3, j * 3, k*  3 }
 local c = e:createComponent("model_instance")
-c.Source = "cube/cube.fbx"
+c.source = "cube/cube.fbx"
 
 end
 end
