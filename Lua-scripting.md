@@ -40,7 +40,7 @@ e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
 
 1. convert to lowercase
-2. peplace all nonalphabetic characters with `_`,
+2. replace all nonalphanumeric characters with `_`,
 
 For example:
 
