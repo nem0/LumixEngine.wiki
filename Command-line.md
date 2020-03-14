@@ -21,10 +21,10 @@
 * -no_sleep_inactive - studio does not run 5 fps when its window does not have focus
 
 
-* -open - open a universe
+* -open - open a universe (the parameters is just name, not path)
 
   ```
-  studio.exe -open "universes/player.unv"
+  studio.exe -open test_universe
   ```
 
 * -no_vsync - disable vsync
