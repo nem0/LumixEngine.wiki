@@ -14,7 +14,6 @@ Welcome to the Lumix Engine wiki!
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
     * [Packing (TODO)](https://github.com/nem0/LumixEngine/wiki/Packing)
     * [Toolbar](https://github.com/nem0/LumixEngine/wiki/Toolbar)
-    * [How to create terrain texture](https://github.com/nem0/LumixEngine/wiki/How-to-create-terrain-texture)
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain (TODO)](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Occlusion culling](https://github.com/nem0/LumixEngine/wiki/Occlusion-culling)
