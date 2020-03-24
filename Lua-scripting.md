@@ -33,6 +33,7 @@ local e = universe:createEntity()
 -- e.universe == universe
 e.position = {1, 2, 3} -- vec3 x, y, z
 e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
+e.scale = 1.0
 ```
 
 ## Properties
