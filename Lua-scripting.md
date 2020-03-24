@@ -50,7 +50,7 @@ For example:
 -- "this" is current Entity accessible in from lua
 local e = this.universe:createEntity()
 local c = e:createComponent("environment")
-c.foc_color = {1, 0, 1}
+c.fog_color = {1, 0, 1}
 ```
 
 ## Types
