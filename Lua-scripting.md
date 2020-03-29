@@ -36,6 +36,23 @@ e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
 e.scale = 1.0
 ```
 
+Components are directly exposed as properties of entity
+
+```lua
+-- e is entity
+e.gui_rect.top_points = 50
+-- is the same as 
+e.getComponent("gui_rect").top_points = 50
+```
+
+A new lua object is created every time component is accessed this way, so cache the component to avoid the performance hit
+
+```lua
+local rect = e.gui_rect
+rect.top_points = 50
+rect.top_relative = 0.5
+```
+
 ## Properties
 
 Every Vec3, color, decimal, integer and boolean property (you can see properties in the property grid in the editor) can be accessed from Lua. However name of a property is transformed in following way:
