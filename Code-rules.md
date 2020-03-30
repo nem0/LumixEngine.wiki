@@ -1,1 +1,1 @@
-Be cheese
+Weeks of coding can save you hours of planning.
