@@ -103,6 +103,7 @@ Other than standard lua types there following types:
 --         type = ..., -- e.g. LumixAPI.INPUT_DEVICE_KEYBOARD
 --         index = ..., -- number
 --     },
+--     down ..., -- boolean, valid only in case of button events
 --     type = ..., -- e.g. LumixAPI.INPUT_EVENT_BUTTON
 --     scancode = ..., -- see the list of scancodes, only valid for keyboard events
 --     key_id = ..., -- id of button/key
