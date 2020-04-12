@@ -17,6 +17,8 @@ function Lumix.Universe:destroy()
 function Lumix.Universe:load(path, callback_fn)
 function Lumix.Universe:createEntity()
 function Lumix.Universe:createEntityEx(desc)
+
+-- `Main` universe can be accessed through `Lumix.main_universe`
 ```
 
 ## Entity
@@ -81,13 +83,13 @@ Other than standard lua types there following types:
 
 ### Constants
 
-* ```Engine.INPUT_DEVICE_KEYBOARD```
-* ```Engine.INPUT_DEVICE_MOUSE```
-* ```Engine.INPUT_DEVICE_CONTROLLER```
-* ```Engine.INPUT_EVENT_BUTTON```
-* ```Engine.INPUT_EVENT_AXIS```
-* ```Engine.INPUT_EVENT_DEVICE_ADDED```
-* ```Engine.INPUT_EVENT_DEVICE_REMOVED```
+* ```LumixAPI.INPUT_DEVICE_KEYBOARD```
+* ```LumixAPI.INPUT_DEVICE_MOUSE```
+* ```LumixAPI.INPUT_DEVICE_CONTROLLER```
+* ```LumixAPI.INPUT_EVENT_BUTTON```
+* ```LumixAPI.INPUT_EVENT_AXIS```
+* ```LumixAPI.INPUT_EVENT_DEVICE_ADDED```
+* ```LumixAPI.INPUT_EVENT_DEVICE_REMOVED```
 * [scancodes](https://github.com/nem0/LumixEngine/blob/19213e32015423176ef3ca130b588db0cbd5744e/src/engine/input_system.cpp#L147) 
 * [keycodes](https://github.com/nem0/LumixEngine/blob/4ae06e12b1ec2903a0dee360785df1772a819d08/src/engine/input_system.cpp#L394)
 
@@ -98,10 +100,10 @@ Other than standard lua types there following types:
 ```lua
 -- event = {
 --     device = {
---         type = ..., -- e.g. Engine.INPUT_DEVICE_KEYBOARD
+--         type = ..., -- e.g. LumixAPI.INPUT_DEVICE_KEYBOARD
 --         index = ..., -- number
 --     },
---     type = ..., -- e.g. Engine.INPUT_EVENT_BUTTON
+--     type = ..., -- e.g. LumixAPI.INPUT_EVENT_BUTTON
 --     scancode = ..., -- see the list of scancodes, only valid for keyboard events
 --     key_id = ..., -- id of button/key
 --     x = ..., -- number
@@ -111,14 +113,14 @@ Other than standard lua types there following types:
 -- }
 
 function onInputEvent(event)
-	if event.type == Engine.INPUT_EVENT_BUTTON then
-		if event.device.type == Engine.INPUT_DEVICE_KEYBOARD then
-			if event.scancode == Engine.INPUT_SCANCODE_0 then
-				Engine.logInfo("keyboard button event, scancode 0")
+	if event.type == LumixAPI.INPUT_EVENT_BUTTON then
+		if event.device.type == LumixAPI.INPUT_DEVICE_KEYBOARD then
+			if event.scancode == LumixAPI.INPUT_SCANCODE_0 then
+				LumixAPI.logInfo("keyboard button event, scancode 0")
 			end
 		end		
-	elseif event.type == Engine.INPUT_EVENT_AXIS then
-		if event.device.type == Engine.INPUT_DEVICE_MOUSE then
+	elseif event.type == LumixAPI.INPUT_EVENT_AXIS then
+		if event.device.type == LumixAPI.INPUT_DEVICE_MOUSE then
 			yaw = yaw + event.x * -0.005;
 			pitch = pitch + event.y * -0.005;
 		end
@@ -178,23 +180,23 @@ checked = true
 function onGUI()
     -- button
     if ImGui.Button("Test") then
-        Engine.logError("Test clicked.")
+        LumixAPI.logError("Test clicked.")
     end
 
     -- drag float
     local changed = false
     changed, x = ImGui.DragFloat("Drag float", x)
     if changed then
-        Engine.logError("X changed, new value = " .. tostring(x))
+        LumixAPI.logError("X changed, new value = " .. tostring(x))
     end
 
     -- checkbox
     changed, checked = ImGui.Checkbox("Checkbox", checked)
     if changed then
         if checked then
-            Engine.logError("Checkbox is checked")
+            LumixAPI.logError("Checkbox is checked")
         else
-            Engine.logError("Checkbox is unchecked")
+            LumixAPI.logError("Checkbox is unchecked")
         end
     end
 end
