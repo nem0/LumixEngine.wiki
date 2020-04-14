@@ -11,8 +11,8 @@ Each script can contain ```function update(dt)``` and this function is called ea
 ## Engine
 
 ```lua
-    function LumixAPI.logError(msg)
-    function LumixAPI.instantiatePrefab(universe, position, prefab)
+function LumixAPI.logError(msg)
+function LumixAPI.instantiatePrefab(universe, position, prefab)
 ```
 
 Example:
