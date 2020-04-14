@@ -8,6 +8,25 @@ Each script can contain ```function update(dt)``` and this function is called ea
 
 # API
 
+## Engine
+
+```lua
+    function LumixAPI.logError(msg)
+    function LumixAPI.instantiatePrefab(universe, position, prefab)
+```
+
+Example:
+
+```lua
+ext_prefab = -1
+Editor.setPropertyType(this, "ext_prefab", Editor.RESOURCE_PROPERTY, "prefab")
+
+function start()
+    local e = LumixAPI.instantiatePrefab(this.universe, {0, 0, 0}, ext_prefab)
+    e.parent = this
+end
+```
+
 ## Universe 
 
 ```lua
