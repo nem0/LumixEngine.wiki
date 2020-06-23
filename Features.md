@@ -4,6 +4,9 @@ Editor
 PBR
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/pbr.gif" /></div>
 
+Spotlights with shadows
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/spotlight.png" /></div>
+
 Transparency
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/transparent.jpg" /></div>
 
