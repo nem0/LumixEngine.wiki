@@ -1,6 +1,6 @@
 Welcome to the Lumix Engine wiki!
 
-[Gitter](https://gitter.im/nem0/LumixEngine) | [Discord](https://discord.gg/RgFybs6)
+[Discord](https://discord.gg/RgFybs6)
 
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
