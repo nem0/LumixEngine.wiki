@@ -18,3 +18,7 @@ Animations
 
 Soft shadows
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/shadows.png" /></div>
+
+
+Foliage
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/foliage.png" /></div>
