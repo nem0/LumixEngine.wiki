@@ -139,7 +139,7 @@ Other than standard lua types there following types:
 -- }
 
 function onInputEvent(event)
- if event.type == LumixAPI.INPUT_EVENT_BUTTON then
+	if event.type == LumixAPI.INPUT_EVENT_BUTTON then
 		if event.device.type == LumixAPI.INPUT_DEVICE_KEYBOARD then
 			if event.key_id == LumixAPI.INPUT_KEYCODE_UP then
 				LumixAPI.logInfo("keyboard button event")
