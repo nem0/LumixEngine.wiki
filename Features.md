@@ -26,3 +26,7 @@ Foliage
 
 Atmosphere
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/atmo.png" /></div>
+
+
+Fog and godrays
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fog_godrays.png" /></div>
