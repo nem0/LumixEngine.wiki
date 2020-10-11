@@ -1,5 +1,6 @@
 * Windows, Linux
 * OpenGL, DX11, DX12
+* [Plugins (e.g. C#)](https://github.com/nem0/LumixEngine/wiki/available-plugins)
 
 Editor
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/editor.jpg" /></div>
