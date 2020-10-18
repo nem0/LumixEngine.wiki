@@ -34,3 +34,7 @@ Atmosphere
 
 Fog and godrays
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fog_godrays.png" /></div>
+
+
+Impostors
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/impostors.gif" /></div>
