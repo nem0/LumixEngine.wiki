@@ -38,3 +38,7 @@ Fog and godrays
 
 Impostors
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/impostors.gif" /></div>
+
+
+LOD with continuous transition
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/lod.gif" /></div>
