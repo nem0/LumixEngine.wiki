@@ -42,3 +42,7 @@ Impostors
 
 LOD with continuous transition
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/lod.gif" /></div>
+
+
+Fur
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fur.png" /></div>
