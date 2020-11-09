@@ -46,3 +46,6 @@ LOD with continuous transition
 
 Fur
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fur.png" /></div>
+
+Shader editor plugin
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/shader_editor.png" /></div>
