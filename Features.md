@@ -23,29 +23,26 @@ Animations
 Soft shadows
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/shadows.png" /></div>
 
-
 Foliage
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/foliage.png" /></div>
-
 
 Atmosphere
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/atmo.png" /></div>
 
-
 Fog and godrays
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fog_godrays.png" /></div>
-
 
 Impostors
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/impostors.gif" /></div>
 
-
 LOD with continuous transition
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/lod.gif" /></div>
-
 
 Fur
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/fur.png" /></div>
 
 Shader editor plugin
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/shader_editor.png" /></div>
+
+Rigid body physics
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/rb.gif" /></div>
