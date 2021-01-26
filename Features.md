@@ -47,5 +47,5 @@ Shader editor plugin
 Rigid body physics
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/rb.gif" /></div>
 
-Vehicle physics
+[Vehicle physics](https://www.youtube.com/watch?v=P22qVVuxr_I&ab_channel=LumixEngine)
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/vehicle.gif" /></div>
