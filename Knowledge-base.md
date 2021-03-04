@@ -37,6 +37,7 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 
 ## Water
 
+* [Fast water simulation for games](https://www.gdcvault.com/play/203/Fast-Water-Simulation-for-Games)
 * [Water shader](http://www.rug.nl/society-business/centre-for-information-technology/research/hpcv/publications/watershader/)
 * [Flow maps](http://graphicsrunner.blogspot.sk/2010/08/water-using-flow-maps.html)
 * [Rendering Water as a Post-process Effect](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642)
