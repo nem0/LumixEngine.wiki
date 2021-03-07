@@ -1,24 +1,6 @@
-1. Download source code of Lumix Engine (e.g. in C:\LumixEngine\)
-2. create a directory for your plugin (e.g. in C:\\**MyPlugin**\)
-3. create genie.lua in your plugin's directory (i.e. C:\\**MyPlugin**\genie.lua)
-4. fill the plugin's genie.lua (i.e. C:\\**MyPlugin**\genie.lua)
-
-    ```lua
-        -- example
-        project "MyPlugin"
-        	libType()
-        	files { 
-        		"src/**.cpp",
-        		"src/**.h",
-        		"genie.lua"
-        	}
-        	includedirs { "../../MyPlugin/src", }
-        	defines { "BUILDING_GAME" }
-        	links { "engine" }
-        	useLua()
-        	includedirs { "../LumixEngine/external/lua/include", "../LumixEngine/external/bgfx/include" }
-        	defaultConfigurations()
-    ```
-5. run genie as usual but add --with-game=*MyPlugin* option (i.e. C:\LumixEngine\projects\genie.exe --with-game=*MyPlugin* vs2015)
-
-[https://github.com/nem0/lumixengine_fbx](https://github.com/nem0/lumixengine_fbx) is an example of such plugin.
+1. Run projects/main.bat
+2. Choose "A. plugins'
+3. Choose "2. Empty plugin template'
+4. Choose "1. Go back'
+5. Choose "2. Create project'
+6. VS solution now contains `myplugin` project you can use as a base for your plugin
