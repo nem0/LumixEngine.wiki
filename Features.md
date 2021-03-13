@@ -49,3 +49,6 @@ Rigid body physics
 
 [Vehicle physics](https://www.youtube.com/watch?v=P22qVVuxr_I&ab_channel=LumixEngine)
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/vehicle.gif" /></div>
+
+Curved decals
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/curve_decal.png" /></div>
