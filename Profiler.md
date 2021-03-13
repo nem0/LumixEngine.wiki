@@ -5,7 +5,7 @@ The profiler reports how much time is spent in different parts of engine. This i
 
 Profiler window
 
-![profiler window screenshot](https://cloud.githubusercontent.com/assets/153526/10145208/0dec006e-6622-11e5-98f4-cab0078b7360.png)
+![profiler window screenshot](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/profiler.png)
 
 
 ```cpp
