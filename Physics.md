@@ -5,6 +5,7 @@ There are following physics component types:
 * Heightfield
 * Character controller
 * Joints
+* Vehicles
 
 Contact
 --------
