@@ -1,4 +1,6 @@
-https://www.youtube.com/watch?v=FQHiYb58IKY
+[Basics](https://www.youtube.com/watch?v=FQHiYb58IKY)
+
+[Checkbox](https://www.youtube.com/watch?v=8x5KKNGbGaY)
 
 Basic building blocks of ingame GUI are rectangle components. Everything in GUI must have this component.
 ![rect component](https://user-images.githubusercontent.com/153526/35358820-3ed982ae-0158-11e8-9ead-c37659676a3f.png)
