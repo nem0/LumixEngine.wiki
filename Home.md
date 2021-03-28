@@ -19,7 +19,7 @@ Welcome to the Lumix Engine wiki!
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain (TODO)](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Occlusion culling](https://github.com/nem0/LumixEngine/wiki/Occlusion-culling)
-    * [Particle system (TODO)](https://github.com/nem0/LumixEngine/wiki/Particle-system)
+    * [Particle system](https://github.com/nem0/LumixEngine/wiki/Particle-system)
 * [Input system(TODO)](https://github.com/nem0/LumixEngine/wiki/Input-system)
 * [Animation (TODO)](https://github.com/nem0/LumixEngine/wiki/Animation)
 * [Audio](https://github.com/nem0/LumixEngine/wiki/Audio)
