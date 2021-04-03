@@ -8,6 +8,9 @@
 5. choose `Tools` -> `Pack data` in editor
 6. choose destination directory
 7. click `Pack`
+
+![Pack](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/export1.png)
+
 8. Your game project is exported in the directory you chose
 
 Note: Universe named `main` is loaded first, so your project must have such universe.
