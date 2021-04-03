@@ -1,4 +1,4 @@
-# Users
+# Nonprogrammers
 
 You can get Lumix Engine from [itch.io](https://mikulasflorek.itch.io/lumix-engine).
 
