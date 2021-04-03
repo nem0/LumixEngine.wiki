@@ -1,5 +1,8 @@
 1. run [projects/main.bat](https://github.com/nem0/LumixEngine/blob/master/projects/main.bat)
 2. choose `Create project with app`
+
+![Create project with app](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/export0.png)
+
 3. build engine in `Release` configuration in Visual Studio
 4. run the editor
 5. choose `Tools` -> `Pack data` in editor
