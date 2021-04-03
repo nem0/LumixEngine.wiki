@@ -1,6 +1,6 @@
 Asset Browser show all assets in the [working directory](http://en.wikipedia.org/wiki/Working_directory) of the editor. Assets include following types:
 * materials (*.mat)
-* models (*.msh)
+* models (*.fbx)
 * shaders (*.shd)
 * textures (file types supported by the engine)
 * lua scripts (*.lua)
