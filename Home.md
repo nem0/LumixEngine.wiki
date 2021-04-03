@@ -16,7 +16,6 @@ Welcome to the Lumix Engine wiki!
     * [Prefabs (TODO)](https://github.com/nem0/LumixEngine/wiki/Prefabs)
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
     * [Packing (TODO)](https://github.com/nem0/LumixEngine/wiki/Packing)
-    * [Toolbar](https://github.com/nem0/LumixEngine/wiki/Toolbar)
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Occlusion culling](https://github.com/nem0/LumixEngine/wiki/Occlusion-culling)
