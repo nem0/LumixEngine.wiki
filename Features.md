@@ -52,3 +52,10 @@ Rigid body physics
 
 Curved decals
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/curve_decal.png" /></div>
+
+
+Particle system
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/particles.gif" /></div>
+
+Particle system editor
+<div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/particles.png" /></div>
