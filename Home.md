@@ -5,6 +5,7 @@ Welcome to the Lumix Engine wiki!
 * [Getting started](https://github.com/nem0/LumixEngine/wiki/Getting-started)
 * [Code rules](https://github.com/nem0/LumixEngine/wiki/Code-rules)
 * [Features](https://github.com/nem0/LumixEngine/wiki/Features)
+* [Case sensitive filesystems](https://github.com/nem0/LumixEngine/wiki/case-sensitive-filesystems)
 * [Available plugins](https://github.com/nem0/LumixEngine/wiki/available-plugins)
 * [Plugin hotreload](https://github.com/nem0/LumixEngine/wiki/Plugin-hotreload)
 * [Basis universal](https://github.com/nem0/LumixEngine/wiki/Basis-universal)
