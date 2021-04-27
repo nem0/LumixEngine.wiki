@@ -1,10 +1,16 @@
 # How to download plugins
 1. run `main.bat` in `projects`
+
 ![main.bat](files/main_bat.png)
+
 2. Choose `A. plugins`
+
 ![main.bat](files/plugins1.png)
+
 3. Choose your plugin
+
 ![main.bat](files/plugins2.png)
+
 4. recreate and rebuild your project
 
 # Up to date
