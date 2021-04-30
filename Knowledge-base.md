@@ -92,6 +92,9 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 * [Low level animation system](http://bitsquid.blogspot.sk/2011/10/low-level-animation-part-2.html)
 * [Simple Two-Joint IK](http://theorangeduck.com/page/simple-two-joint)
 * [IK - FABRIK](http://www.andreasaristidou.com/publications/CUEDF-INFENG,%20TR-632.pdf)
+* [Dual quaternions](https://borodust.org/public/shared/beginner_dual_quats.pdf)
+* [Dual quaternion skinning](https://dev.theomader.com/dual-quaternion-skinning/)
+* [Dual quaternion skinning](http://rodolphe-vaillant.fr/?e=29)
 
 # Scripting
 
