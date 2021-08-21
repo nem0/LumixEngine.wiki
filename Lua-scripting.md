@@ -38,6 +38,7 @@ function Lumix.Universe:destroy()
 function Lumix.Universe:load(path, callback_fn)
 function Lumix.Universe:createEntity()
 function Lumix.Universe:createEntityEx(desc)
+function Lumix.Universe:findEntityByName(parent, name)
 
 -- `Main` universe can be accessed through `Lumix.main_universe`
 ```
@@ -54,6 +55,7 @@ function Lumix.Entity:getComponent(cmp)
 -- properties
 local e = universe:createEntity()
 -- e.universe == universe
+e.name = "new name"
 e.position = {1, 2, 3} -- vec3 x, y, z
 e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
 e.scale = 1.0
