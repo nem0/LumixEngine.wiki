@@ -8,6 +8,7 @@ Welcome to the Lumix Engine wiki!
 * [Case sensitive filesystems](https://github.com/nem0/LumixEngine/wiki/case-sensitive-filesystems)
 * [Available plugins](https://github.com/nem0/LumixEngine/wiki/available-plugins)
 * [Plugin hotreload](https://github.com/nem0/LumixEngine/wiki/Plugin-hotreload)
+* [Game plugin](https://github.com/nem0/LumixEngine/wiki/Game-plugin)
 * [Basis universal](https://github.com/nem0/LumixEngine/wiki/Basis-universal)
 * [Building 3rd party libraries](https://github.com/nem0/LumixEngine/wiki/Building-3rd-party-libraries)
 * [Editor](https://github.com/nem0/LumixEngine/wiki/Editor)
