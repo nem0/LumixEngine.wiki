@@ -20,7 +20,6 @@ Welcome to the Lumix Engine wiki!
     * [How to export game](https://github.com/nem0/LumixEngine/wiki/Exporting-game)
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
     * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
-    * [Occlusion culling](https://github.com/nem0/LumixEngine/wiki/Occlusion-culling)
     * [Particle system](https://github.com/nem0/LumixEngine/wiki/Particle-system)
 * [Input system(TODO)](https://github.com/nem0/LumixEngine/wiki/Input-system)
 * [Animation (TODO)](https://github.com/nem0/LumixEngine/wiki/Animation)
