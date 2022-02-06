@@ -18,6 +18,7 @@
 * [Node-based shader editor](https://github.com/nem0/lumixengine_shader_editor)
 * [Real-world terrains, roads and buildings](https://github.com/nem0/LumixEngine_maps)
 * [Rml UI](https://github.com/nem0/lumixengine_rml)
+* [Visual scripting](https://github.com/nem0/lumixengine_visualscript)
 
 # Deprecated
 * [C#](https://github.com/nem0/lumixengine_csharp)
