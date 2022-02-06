@@ -31,7 +31,6 @@ Welcome to the Lumix Engine wiki!
 * [Native scripting (deprecated)](https://github.com/nem0/LumixEngine/wiki/Native-Scripting)
 * [Navigation](https://github.com/nem0/LumixEngine/wiki/Navigation)
 * [Physics](https://github.com/nem0/LumixEngine/wiki/Physics)
-* [Implementing 3rd party plugins](https://github.com/nem0/LumixEngine/wiki/Implementing-3rd-party-plugins)
 * [Video tutorials](https://github.com/nem0/LumixEngine/wiki/Video-tutorials)
 * [Knowledge base](https://github.com/nem0/LumixEngine/wiki/Knowledge-base)
 * [List of free assets](https://github.com/nem0/LumixEngine/wiki/List-of-free-assets)
