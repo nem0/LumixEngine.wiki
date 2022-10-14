@@ -51,4 +51,4 @@ Steps to enable hotreload using Visual Studio:
 
 Note: Recompilation of the plugin sometimes fails because Visual Studio's debugger locks some files. If this happens detach the debugger first before recompiling the plugin.
 
-When reloading a plugin, its scenes are stopped (```stopGame()``` is called if a game is running). Then the scenes are serialized in binary format and then they are removed and destroyed. After that the plugin's library is unloaded and the new one is loaded. New scenes are created with the new plugin and deserialized. Finally ```startGame()``` is called if the game is running.
+When reloading a plugin, `IScene::beforeReload` is called on scene of the reloaded plugin and then the scene is removed and destroyed. After that the plugin's library is unloaded and the new one is loaded. New scene is created with the new plugin and `IScene::afterReload` is called.
