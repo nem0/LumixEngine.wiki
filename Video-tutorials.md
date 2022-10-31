@@ -1,6 +1,6 @@
 * [Using the engine without the editor](https://www.youtube.com/watch?v=SEBd0fG7RgE)
 * [FPS part 1](https://www.youtube.com/watch?v=OJvDnWh2GmA)
-
+* [Visual shader editor - shield effect](https://www.youtube.com/watch?v=B-flQTi-CeA)
 ----
 Old versions:
 * [FPS part 1](https://www.youtube.com/watch?v=5ljk2myprno)
