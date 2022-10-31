@@ -19,10 +19,10 @@
 * [Real-world terrains, roads and buildings](https://github.com/nem0/LumixEngine_maps)
 * [Rml UI](https://github.com/nem0/lumixengine_rml)
 * [Visual scripting](https://github.com/nem0/lumixengine_visualscript)
+* [JavaScript](https://github.com/nem0/LumixEngine_js)
 
 # Deprecated
 * [C#](https://github.com/nem0/lumixengine_csharp)
-* [JavaScript](https://github.com/nem0/LumixEngine_js)
 * [FBX importer using Autodesk's SDK](https://github.com/nem0/LumixEngine_fbx)
 * [HTML/CSS rendering](https://github.com/nem0/lumixengine_html)
 * [Network](https://github.com/nem0/lumixengine_net)
