@@ -2,6 +2,7 @@
 * [FPS part 1](https://www.youtube.com/watch?v=OJvDnWh2GmA)
 * [Visual shader editor - shield effect](https://www.youtube.com/watch?v=B-flQTi-CeA)
 * [Visual shader editor - dissolve effect](https://www.youtube.com/watch?v=7OcggtIH6sg)
+* [Visual shader editor - portal effect](https://www.youtube.com/watch?v=xXMm2oHM_fo)
 * [Particle editor - fire tutorial](https://www.youtube.com/watch?v=HhRhFW3eot4)
 
 ----
