@@ -22,16 +22,12 @@ Note: plugins in this section are compilable/runnable, but some of them are only
 * [Visual scripting](https://github.com/nem0/lumixengine_visualscript)
 * [JavaScript](https://github.com/nem0/LumixEngine_js)
 * [Procedural geometry](https://github.com/nem0/lumixengine_procedural_geom)
+* [Network](https://github.com/nem0/lumixengine_net)
 
 # Deprecated
+Note: not supported, most likely won't build with latest engine, but can be resurrected 
 * [C#](https://github.com/nem0/lumixengine_csharp)
 * [FBX importer using Autodesk's SDK](https://github.com/nem0/LumixEngine_fbx)
 * [HTML/CSS rendering](https://github.com/nem0/lumixengine_html)
-* [Network](https://github.com/nem0/lumixengine_net)
 * [Turbo Badger](https://github.com/nem0/lumixengine_turbobadger)
 
-# Ideas
-
-* [Procedural dungeon creation](https://github.com/nem0/LumixEngine/issues/989)
-* [Native script](https://github.com/nem0/LumixEngine/issues/1003)
-* [Bullet](https://github.com/nem0/LumixEngine/issues/872) / [Newton](https://github.com/MADEAPPS/newton-dynamics/)
