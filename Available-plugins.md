@@ -13,7 +13,8 @@
 
 4. recreate and rebuild your project
 
-# Up to date (compilable/runnable, but can be in prototype stage)
+# Up to date 
+Note: plugins in this section are compilable/runnable, but some of them are only in prototype stage 
 * [DX11 & DX12](https://github.com/nem0/lumixengine_dx11)
 * [Node-based shader editor](https://github.com/nem0/lumixengine_shader_editor)
 * [Real-world terrains, roads and buildings](https://github.com/nem0/LumixEngine_maps)
