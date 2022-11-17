@@ -20,6 +20,7 @@
 * [Rml UI](https://github.com/nem0/lumixengine_rml)
 * [Visual scripting](https://github.com/nem0/lumixengine_visualscript)
 * [JavaScript](https://github.com/nem0/LumixEngine_js)
+* [Procedural geometry](https://github.com/nem0/lumixengine_procedural_geom)
 
 # Deprecated
 * [C#](https://github.com/nem0/lumixengine_csharp)
