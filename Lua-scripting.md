@@ -32,7 +32,7 @@ for i = 1, s do
         for k = 1, s do
 
             local position = { i * 3, j * 3, k*  3 }
-            LumixAPI.instantiatePrefab(Lumix.main_universe, position, prefab)
+            LumixAPI.instantiatePrefab(Lumix.main_universe, position, ext_prefab)
         end
     end
 end
