@@ -24,8 +24,7 @@ ext_prefab = -1
 Editor.setPropertyType(this, "ext_prefab", Editor.RESOURCE_PROPERTY, "prefab")
 
 function start()
-    local e = LumixAPI.instantiatePrefab(this.universe, {0, 0, 0}, ext_prefab)
-    e.parent = this
+    LumixAPI.instantiatePrefab(Lumix.main_universe, {0, 0, 0}, ext_prefab)
 end
 ```
 
