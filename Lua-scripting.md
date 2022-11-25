@@ -22,9 +22,20 @@ Example:
 ```lua
 ext_prefab = -1
 Editor.setPropertyType(this, "ext_prefab", Editor.RESOURCE_PROPERTY, "prefab")
+-- alternative
+-- local ext_prefab = LumixAPI.loadResource(LumixAPI.engine, "models/cube.fab", "prefab")
 
 function start()
-    LumixAPI.instantiatePrefab(Lumix.main_universe, {0, 0, 0}, ext_prefab)
+local s = 20
+for i = 1, s do
+    for j = 1, s do
+        for k = 1, s do
+
+            local position = { i * 3, j * 3, k*  3 }
+            LumixAPI.instantiatePrefab(Lumix.main_universe, position, prefab)
+        end
+    end
+end
 end
 ```
 
