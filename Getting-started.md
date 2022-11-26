@@ -1,6 +1,6 @@
 # Non-programmers
 
-You can get Lumix Engine from [itch.io](https://mikulasflorek.itch.io/lumix-engine).
+You can get Lumix Engine from [itch.io](https://mikulasflorek.itch.io/lumix-engine) or download standalone zip file from [actions](https://github.com/nem0/LumixEngine/actions/workflows/deploy.yml).
 
 # Programmers - Windows
 
