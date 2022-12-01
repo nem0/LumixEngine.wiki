@@ -24,10 +24,10 @@ Note: plugins in this section are compilable/runnable, but some of them are only
 * [Procedural geometry](https://github.com/nem0/lumixengine_procedural_geom)
 * [Network](https://github.com/nem0/lumixengine_net)
 * [Marketplace](https://github.com/nem0/lumixengine_market)
+* [C#](https://github.com/nem0/lumixengine_csharp)
 
 # Deprecated
 Note: not supported, most likely won't build with latest engine, but can be resurrected 
-* [C#](https://github.com/nem0/lumixengine_csharp)
 * [FBX importer using Autodesk's SDK](https://github.com/nem0/LumixEngine_fbx)
 * [HTML/CSS rendering](https://github.com/nem0/lumixengine_html)
 * [Turbo Badger](https://github.com/nem0/lumixengine_turbobadger)
