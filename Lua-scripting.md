@@ -146,6 +146,7 @@ Other than standard lua types there following types:
 --     type = ..., -- e.g. LumixAPI.INPUT_EVENT_BUTTON
 --     scancode = ..., -- see the list of scancodes, only valid for keyboard events
 --     key_id = ..., -- id of button/key
+--     is_repeat = ..., -- you can receive more than one key down event for each key up, all but the first key down event has this set to true
 --     x = ..., -- number
 --     y = ..., -- number
 --     x_abs = ..., -- number
