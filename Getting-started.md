@@ -8,6 +8,7 @@ You can get Lumix Engine from [itch.io](https://mikulasflorek.itch.io/lumix-engi
 
 * [Visual Studio 2019](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
 * git client
+* MinGW is not supported
 
 Download [bootstrap batch file](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.bat) and run it. It will fetch the repository, create Visual Studio solution and open it. After that you can build the solution and run the editor. If something fails or you do not want to use the batch file, [execute these 4 steps manually](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.bat)
 
