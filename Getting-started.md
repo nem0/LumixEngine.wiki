@@ -6,7 +6,7 @@ You can get Lumix Engine from [itch.io](https://mikulasflorek.itch.io/lumix-engi
 
 ### Prerequisites
 
-* [Visual Studio 2019](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
+* [Visual Studio 2022](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) on Windows
 * git client
 * MinGW is not supported
 
