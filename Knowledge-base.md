@@ -95,6 +95,7 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 * [Dual quaternions](https://borodust.org/public/shared/beginner_dual_quats.pdf)
 * [Dual quaternion skinning](https://dev.theomader.com/dual-quaternion-skinning/)
 * [Dual quaternion skinning](http://rodolphe-vaillant.fr/?e=29)
+* [Animation compression](http://nfrechette.github.io/)
 
 # Scripting
 
