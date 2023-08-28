@@ -16,8 +16,6 @@ Download [bootstrap batch file](https://raw.githubusercontent.com/wiki/nem0/Lumi
 
 # Programmers - Linux
 
-Linux version is [WIP](https://github.com/nem0/LumixEngine/issues/655)
-
 Download [this shell script](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.sh) and run it. It will fetch the repository, create makefile, build it and run the editor.
 
 Note: the shell script needs git, make and g++5 accessible
