@@ -204,6 +204,8 @@ There's a lua debugger in [editor_main.lua](https://github.com/nem0/LumixEngine/
 5. in instance #2, run some script that fail
 6. instance #2 should freeze, and instance #1 should unfreeze with lua callstack visible in debugger UI
 
+[Video of lua debugger](https://www.youtube.com/watch?v=WQ9nBzMoDdU)
+
 ## ImGui
 
 Following `dear imgui` functions are available in lua:
