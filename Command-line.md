@@ -32,3 +32,5 @@
 * -renderdoc - try to load renderdoc dynamic library, add button to tools menu to capture with renderdoc
 
 * -debug_opengl - opengl debug output even in release mode
+
+* -profile_start - profiler is started at studio startup
