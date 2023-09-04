@@ -34,3 +34,5 @@
 * -debug_opengl - opengl debug output even in release mode
 
 * -profile_start - profiler is started at studio startup
+
+* -workers - number of job system's worker threads
