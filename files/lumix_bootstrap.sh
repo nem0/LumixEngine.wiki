@@ -4,7 +4,7 @@ git clone --depth=1 https://github.com/nem0/lumixengine_linux_3rdparty_bin.git
 mkdir -p LumixEngine/external/freetype/lib/linux64_gmake/release
 cp lumixengine_linux_3rdparty_bin/freetype/libfreetype.a LumixEngine/external/freetype/lib/linux64_gmake/release/libfreetype.a
 
-mkdir -p LumixEngine/external/luajit/lib/linux64_gmake/release
+mkdir -p LumixEngine/external/luau/lib/linux64_gmake/release
 cp lumixengine_linux_3rdparty_bin/luau/*.a LumixEngine/external/luau/lib/linux64_gmake/
 
 mkdir -p LumixEngine/external/recast/lib/linux64_gmake/release
