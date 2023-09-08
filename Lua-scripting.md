@@ -2,6 +2,34 @@
 
 Lua script plugin provides an option to script using Lua using [Luau library](https://github.com/Roblox/luau).  It provides a new type of component, which points to a lua script file. This file is executed when a game starts. Each component has lua sandboxed - it means that all variables and function are not accessible from other components unless they are put in the global table `_G` or accessed using `entity.lua_script[idx]`
 
+# Typechecking
+
+1. Download and install [Luau language server(https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.luau-lsp) for VS Code
+2. open `data` folder in VS Code
+3. create VS Code workspace settings (`data/.vscode/settings.json`)
+4. put following json there 
+```js
+{
+    "luau-lsp.types.definitionFiles": ["scripts/lumix.d.lua"],
+    "luau-lsp.types.roblox": false
+}
+```
+5. create `.luaurc` in `data\scripts\` and put following json there
+```js
+{
+	"languageMode": "nonstrict",
+	"lint": { "*": true, "FunctionUnused": false },
+	"lintErrors": true,
+	"globals": ["expect"]
+}
+```
+6. typechecking should now work, you can test with following script:
+```lua
+function onInputEvent(event : InputEvent)
+    return event.some_prop
+end
+```
+
 # Update function
 
 Each script can contain ```function update(dt)``` and this function is called each frame.
