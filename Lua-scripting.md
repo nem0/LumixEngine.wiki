@@ -152,13 +152,6 @@ Other than standard lua types there following types:
 
 ### Constants
 
-* ```LumixAPI.INPUT_DEVICE_KEYBOARD```
-* ```LumixAPI.INPUT_DEVICE_MOUSE```
-* ```LumixAPI.INPUT_DEVICE_CONTROLLER```
-* ```LumixAPI.INPUT_EVENT_BUTTON```
-* ```LumixAPI.INPUT_EVENT_AXIS```
-* ```LumixAPI.INPUT_EVENT_DEVICE_ADDED```
-* ```LumixAPI.INPUT_EVENT_DEVICE_REMOVED```
 * [scancodes](https://github.com/nem0/LumixEngine/blob/19213e32015423176ef3ca130b588db0cbd5744e/src/engine/input_system.cpp#L147) 
 * [keycodes](https://github.com/nem0/LumixEngine/blob/4ae06e12b1ec2903a0dee360785df1772a819d08/src/engine/input_system.cpp#L394)
 
@@ -167,31 +160,15 @@ Other than standard lua types there following types:
 ```onInputEvent``` function is called on every input event. 
 
 ```lua
--- event = {
---     device = {
---         type = ..., -- e.g. LumixAPI.INPUT_DEVICE_KEYBOARD
---         index = ..., -- number
---     },
---     down ..., -- boolean, valid only in case of button events
---     type = ..., -- e.g. LumixAPI.INPUT_EVENT_BUTTON
---     scancode = ..., -- see the list of scancodes, only valid for keyboard events
---     key_id = ..., -- id of button/key
---     is_repeat = ..., -- you can receive more than one key down event for each key up, all but the first key down event has this set to true
---     x = ..., -- number
---     y = ..., -- number
---     x_abs = ..., -- number
---     y_abs = ... -- number
--- }
-
 function onInputEvent(event)
-	if event.type == LumixAPI.INPUT_EVENT_BUTTON then
-		if event.device.type == LumixAPI.INPUT_DEVICE_KEYBOARD then
+	if event.type == "button" then
+		if event.device.type == "keyboard" then
 			if event.key_id == LumixAPI.INPUT_KEYCODE_UP then
 				LumixAPI.logInfo("keyboard button event")
 			end
 		end		
-	elseif event.type == LumixAPI.INPUT_EVENT_AXIS then
-		if event.device.type == LumixAPI.INPUT_DEVICE_MOUSE then
+	elseif event.type == "axis" then
+		if event.device.type == "mouse" then
 			yaw = yaw + event.x * -0.005;
 			pitch = pitch + event.y * -0.005;
 		end
