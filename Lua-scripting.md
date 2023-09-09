@@ -38,6 +38,8 @@ Each script can contain ```function update(dt)``` and this function is called ea
 
 # API
 
+See [API definition](https://github.com/nem0/LumixEngine/blob/master/data/scripts/lumix.d.lua).
+
 ## Engine
 
 ```lua
