@@ -200,40 +200,7 @@ function onPathFinished() ...
 
 Lua function onPathFinished is called on an entity which finished its path.
 
-## Debugger
-
-There's a lua debugger in [editor_main.lua](https://github.com/nem0/LumixEngine/blob/master/data/scripts/editor_main.lua). It's turned off by default, since it causes various annoying delays when enabled. You need to run one instance of Studio as a debugger UI to debug another instance. Lua blocks on error so one instance can not debug itself. 
-
-1. enabled the debugger in [editor_main.lua](https://github.com/nem0/LumixEngine/blob/master/data/scripts/editor_main.lua)
-2. start instance #1 of Studio, this will be our debugger UI
-3. start instance #2 of Studio, we want to debug error in this instance
-4. in console window in instance #1, click on Start debugger. This will freeze instance #1, which is now waiting for connection from instance #2
-5. in instance #2, run some script that fail
-6. instance #2 should freeze, and instance #1 should unfreeze with lua callstack visible in debugger UI
-
-[Video of lua debugger](https://www.youtube.com/watch?v=WQ9nBzMoDdU)
-
 ## ImGui
-
-Following `dear imgui` functions are available in lua:
-
-* `bool, number ImGui.DragFloat(string label, number value)`
-* `bool ImGui.Button(string label)`
-* `bool, bool ImGui.Checkbox(string label, bool checked)`
-* `void ImGui.Text(string text)`
-* `void ImGui.SameLine()`
-* `bool ImGui.BeginPopup(string str_id)`
-* `void ImGui.EndPopup()`
-* `bool ImGui.OpenPopup(string str_id)`
-* `bool ImGui.BeginDock(string str_id)`
-* `void ImGui.EndDock()`
-* `bool ImGui.Begin(string str_id)`
-* `void ImGui.End()`
-* `void ImGui.Image(ImTextureID texture_id, number width, number height)`
-
-In case of imgui function changing one of its pointer parameters, Lua returns two values, one bool (true if the value is changed, false otherwise) and the new value. For example the return value from ```ImGui::Checbox(const char* label, bool* value)``` C function is the first return value from Lua function and the new *value is the second return value from Lua function.
-
-#### Usage
 
 ```lua
 x = 0
