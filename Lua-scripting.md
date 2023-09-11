@@ -30,6 +30,10 @@ function onInputEvent(event : InputEvent)
 end
 ```
 
+# Editor plugins
+
+See [Lua console plugin](https://github.com/nem0/LumixEngine/blob/master/data/editor/scripts/plugins/lua_console.lua) for example how to do plugins for editor in Lua.
+
 # Update function
 
 Each script can contain ```function update(dt)``` and this function is called each frame.
