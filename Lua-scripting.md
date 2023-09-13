@@ -10,7 +10,7 @@ Lua script plugin provides an option to script using Lua using [Luau library](ht
 4. put following json there 
 ```js
 {
-    "luau-lsp.types.definitionFiles": ["scripts/lumix.d.lua"],
+    "luau-lsp.types.definitionFiles": ["scripts/lumix.d.lua", "pipelines/lumix.d.lua"],
     "luau-lsp.types.roblox": false
 }
 ```
