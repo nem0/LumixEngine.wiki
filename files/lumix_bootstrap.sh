@@ -10,8 +10,8 @@ git clone --depth=1 https://github.com/nem0/luau.git LumixEngine/projects/3rdpar
 mkdir -p LumixEngine/external/recast/lib/linux64_gmake/release
 cp lumixengine_linux_3rdparty_bin/recast/librecast.a LumixEngine/external/recast/lib/linux64_gmake/release/librecast.a
 
-mkdir -p LumixEngine/external/physx/lib/linux64_gmake/release
-cp lumixengine_linux_3rdparty_bin/physx/*.a LumixEngine/external/physx/lib/linux64_gmake/release/
+mkdir -p LumixEngine/external/physx/lib/linux
+cp lumixengine_linux_3rdparty_bin/physx/*.a LumixEngine/external/physx/lib/linux
 
 cd LumixEngine
 cd projects
