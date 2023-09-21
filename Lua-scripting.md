@@ -236,16 +236,17 @@ end
 ## Snippets
 
 ```lua
--- create grid of 50x50x50 cubes
-local s = 50
-for i = 1, s do
-for j = 1, s do
-for k = 1, s do
+-- create grid of 7x120x7 cubes with box physics
+for i = 1, 7 do
+for j = 1, 120 do
+for k = 1, 7 do
 
-local e = Lumix.main_universe:createEntity()
-e.position = { i * 3, j * 3, k*  3 }
-local c = e:createComponent("model_instance")
-c.source = "models/shapes/cube.fbx"
+
+Lumix.main_world:createEntityEx {
+position = { i  * 3, j * 3, k * 3 },
+model_instance = { source = "models/shapes/cube.fbx" },
+rigid_actor = { dynamic = 1, box_geometry = { {} } }
+}
 
 end
 end
