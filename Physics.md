@@ -7,6 +7,32 @@ There are following physics component types:
 * Joints
 * Vehicles
 
+Rigid actor
+--------
+Rigid actor is a collection of basic geometries (box, sphere). It can also have a mesh collision.
+
+Steps to import mesh collision shape:
+1. Double click on some model in asset browser
+2. In opened window, there's `Physics` combobox 
+![image](https://github.com/nem0/LumixEngine/assets/153526/03749999-e691-4a80-867b-8339dede6b35)
+3. Set it to convex or triangle mesh. Note: only convex mesh can be dynamic.
+4. Optionally, check `Create prefab with physics` to automatically create a prefab with render model and collision shape. This option exists to save time since the prefab can also be created manually.
+5. Press save button
+6. There should now be a collision mesh in asset browser 
+
+![image](https://github.com/nem0/LumixEngine/assets/153526/9da269a8-83e1-4a26-9f42-ae02d8b8a053)
+
+Steps to create rigid actor with mesh collision:
+1. Create an entity
+2. Add rigid actor component
+3. Point rigid actor's mesh property to your collision mesh 
+
+![image](https://github.com/nem0/LumixEngine/assets/153526/29ddcf07-4146-468e-b10e-c5e41f8b2177)
+
+4. Optionally, you can add box and sphere geometry to any rigid actor
+5. Optionally, set `Dynamic` property to `dynamic` if you want your object to be influenced by forces. Note: only convex meshes can be dynamic!
+6. Optionally, set `Dynamic` property to `kinematic` if you want to move your object programmatically, but you don't want it to be influenced by forces.
+
 Contact
 --------
 
