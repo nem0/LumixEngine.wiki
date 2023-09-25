@@ -73,39 +73,11 @@ end
 end
 ```
 
-## Universe 
-
-```lua
-Lumix.Universe = {}
-function Lumix.Universe:create()
-function Lumix.Universe:destroy()
-function Lumix.Universe:load(path, callback_fn)
-function Lumix.Universe:createEntity()
-function Lumix.Universe:createEntityEx(desc)
-function Lumix.Universe:findEntityByName(parent, name)
-
--- `Main` universe can be accessed through `Lumix.main_universe`
-```
-
 ## Entity
 
-```lua
-Lumix.Entity = {}
-function Lumix.Entity:new(_universe, _entity)
-function Lumix.Entity:destroy()
-function Lumix.Entity:createComponent(cmp)
-function Lumix.Entity:getComponent(cmp)
-
--- properties
-local e = universe:createEntity()
--- e.universe == universe
-e.name = "new name"
-e.position = {1, 2, 3} -- vec3 x, y, z
-e.rotation = {0, 0, 0, 1} -- quaternion x, y, z, w
-e.scale = 1.0
-```
-
 Components are directly exposed as properties of entity
+
+See [player.lua](https://github.com/nem0/LumixEngine/blob/master/data/scripts/player.lua) for real-world example.
 
 ```lua
 -- e is entity
@@ -139,7 +111,7 @@ For example:
 
 ```Lua
 -- property Fog color
--- "this" is current Entity accessible in from lua
+-- "this" is current Entity accessible from lua
 local e = this.universe:createEntity()
 local c = e:createComponent("environment")
 c.fog_color = {1, 0, 1}
@@ -233,6 +205,22 @@ function onGUI()
     end
 end
 ```
+
+## Editor.createEntityEx
+
+`Editor.createEntityEx` is a nice helper function to create entity, attach components and set properties in one call. It also create a record in editor's undo stack, so it can be undone/redone.
+
+```lua
+    Editor.createEntityEx {
+        position = { 3 * i, 0, 0 },
+        model_instance = { Source = "models/shapes/cube.fbx" }
+    }
+```
+
+## World.createEntityEx
+
+`World.createEntityEx` has the same syntax and meaning as `Editor.createEntityEx`, but but it does not create any record in editor's undo stack. It means `World.createEntityEx` should only be called ingame, calling it in editor scripts might result in undefined behaviour. On the other hand `Editor.createEntityEx` should not be called ingame, since `Editor` might be nil if not run from Studio.
+
 ## Snippets
 
 ```lua
