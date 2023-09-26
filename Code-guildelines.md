@@ -1,7 +1,7 @@
 # Keep compile time small at all cost
 
 * Try to limit includes in headers, forward declare as much as you can.
-* Definitely don't use STL.
+* Definitely don't use STL. Slow to compile. Binary incompatibilities (although they are very rare)
 * Don't leak 3rd party includes in headers.
 * Don't spread code in a lot of small files, this hurts compile time. Don't be afraid of long files. Be slightly afraid of long functions, since they are slow to compile in release mode on MSVC.
 
