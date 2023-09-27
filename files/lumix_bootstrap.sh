@@ -15,7 +15,7 @@ cp lumixengine_linux_3rdparty_bin/physx/*.a LumixEngine/external/physx/lib/linux
 
 cd LumixEngine
 cd projects
-./genie --force-build-luau gmake
+./bin/linux/genie --force-build-luau gmake
 cd tmp/gmake
 make -j
 cd ../../../data
