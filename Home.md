@@ -19,6 +19,7 @@ Welcome to the Lumix Engine wiki!
     * [Importing assets](https://github.com/nem0/LumixEngine/wiki/Importing-assets)
     * [How to export game](https://github.com/nem0/LumixEngine/wiki/Exporting-game)
 * [Renderer(TODO)](https://github.com/nem0/LumixEngine/wiki/Renderer)
+    * [Latency](https://github.com/nem0/LumixEngine/wiki/Latency)
     * [Terrain](https://github.com/nem0/LumixEngine/wiki/Terrain)
     * [Particle system](https://github.com/nem0/LumixEngine/wiki/Particle-system)
 * [Input system(TODO)](https://github.com/nem0/LumixEngine/wiki/Input-system)
