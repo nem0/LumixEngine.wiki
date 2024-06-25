@@ -18,7 +18,7 @@ Download [bootstrap batch file](https://raw.githubusercontent.com/wiki/nem0/Lumi
 
 Download [this shell script](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/lumix_bootstrap.sh) and run it. It will fetch the repository, create makefile, build it and run the editor.
 
-* Note: the shell script needs git, make and g++5 accessible
+* Note: the shell script needs git, make and g++ accessible
 * Note: to build using clang, call `./genie --gcc=linux-clang gmake`
 * Note: to build using clang & ninja, call `./genie --gcc=linux-clang ninja`
 
