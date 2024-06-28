@@ -25,6 +25,7 @@ Note: plugins in this section are compilable/runnable, but some of them are only
 * [Network](https://github.com/nem0/lumixengine_net)
 * [Marketplace](https://github.com/nem0/lumixengine_market)
 * [C#](https://github.com/nem0/lumixengine_csharp)
+* [LiveCode](https://github.com/nem0/lumixengine_livecode)
 
 # Deprecated
 Note: not supported, most likely won't build with latest engine, but can be resurrected 
