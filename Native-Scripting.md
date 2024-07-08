@@ -1,4 +1,8 @@
-**This plugin is only for the old version of the engine (with Qt-based editor)**
+**See [LiveCode](https://github.com/nem0/lumixengine_livecode) for easy C++ scripting with latest engine versions.**
+
+---
+
+**Following is only for the old version of the engine (with Qt-based editor)**
 
 The script system is a plugin for LumixEngine and is based on runtime-compiled C++. A Visual Studio solution containing all the scripts is generated and compiled in runtime. Resulting DLL is then loaded. The generated solution can be opened in Visual Studio by clicking on button "Open In VS". Any of the scripts can be opened in VS by doubleclicking on it in the list of scripts.
 
