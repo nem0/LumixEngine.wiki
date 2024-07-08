@@ -5,9 +5,9 @@
 
 3. build engine in `Release` configuration in Visual Studio
 4. run the editor
-5. choose `Tools` -> `Pack data` in editor
+5. choose `Tools` -> `Export game` in editor
 6. choose destination directory
-7. click `Pack`
+7. click `Export`
 
 ![Pack](https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/export1.png)
 
