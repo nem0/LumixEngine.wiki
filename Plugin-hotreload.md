@@ -1,3 +1,5 @@
+**See also [LiveCode](https://github.com/nem0/lumixengine_livecode) plugin.**
+
 [Watch it on YouTube](https://www.youtube.com/watch?v=PuIgEPbwP4Y)
 
 Plugins in form od dynamic libraries can be hot-reloaded from Studio.
