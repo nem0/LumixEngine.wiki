@@ -1,3 +1,5 @@
+**UIDs are work in progress**
+
 Resource UID is 64 bit unique ID assigned to every asset. It can be used as reference to an asset instead of path. This allows users to move an asset without breaking references to it. This includes moving assets between projects or downloading them from the internet.
 
 ## Meta files
