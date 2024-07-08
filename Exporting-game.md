@@ -13,4 +13,3 @@
 
 8. Your game project is exported in the directory you chose
 
-Note: Universe named `main` is loaded first, so your project must have such universe.
