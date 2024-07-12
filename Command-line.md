@@ -21,10 +21,10 @@
 * -no_sleep_inactive - studio does not run 5 fps when its window does not have focus
 
 
-* -open - open a universe (the parameters is just name, not path)
+* -open - open a universe
 
   ```
-  studio.exe -open test_universe
+  studio.exe -open universes/test_universe.unv
   ```
 
 * -renderdoc - try to load renderdoc dynamic library, add button to tools menu to capture with renderdoc
