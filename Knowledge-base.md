@@ -59,6 +59,10 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 * [PBR](https://jmonkeyengine.org/301308/physically-based-rendering-part-3/)
 * [IBL - Parallax correction](http://www.makinggames.biz/news/building-your-own-engine-part-2-into-the-guts-of-the-rendering-engine,6313.html)
 
+## GI
+
+* [SSAO using visibility bitmask](https://cdrinmatane.github.io/posts/ssaovb-code/)
+
 ## Particles
 
 * [Scripting particles - BitSquid](http://www.gdcvault.com/play/1020176/Scripting-Particles-Getting-Native-Speed)
@@ -109,7 +113,7 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 # Performance
 
 * [STL's mutex is slow](https://stoyannk.wordpress.com/2016/04/30/msvc-mutex-is-slower-than-you-might-expect/)
-* [Virtual Memory Tricks](https://www.gamasutra.com/blogs/NiklasGray/20171107/309071/Virtual_Memory_Tricks.php)
+* [Virtual Memory Tricks](https://www.gamedeveloper.com/programming/virtual-memory-tricks)
 * [Spinlock](http://danglingpointers.com/post/spinlock-implementation/)
 * [Warp trace for PC](https://wadeb.com/blog/blog/warp-trace-for-pc/)
 
