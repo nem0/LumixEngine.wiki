@@ -59,3 +59,6 @@ Particle system
 
 Particle system editor
 <div style="text-align:center"><img src="https://raw.githubusercontent.com/wiki/nem0/LumixEngine/files/features/particles.png" /></div>
+
+TDAO (a.k.a. worldAO)
+![image](https://github.com/user-attachments/assets/7ed6e49e-46cf-4d5a-a74f-4e7779cc87ab)
