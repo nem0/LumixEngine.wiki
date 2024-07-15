@@ -12,6 +12,7 @@ Welcome to the Lumix Engine wiki!
 * [Basis universal](https://github.com/nem0/LumixEngine/wiki/Basis-universal)
 * [Building 3rd party libraries](https://github.com/nem0/LumixEngine/wiki/Building-3rd-party-libraries)
 * [Resource UID](https://github.com/nem0/LumixEngine/wiki/Resource-UID)
+* [Signals](https://github.com/nem0/LumixEngine/wiki/Signals)
 * Editor
     * [Asset browser](https://github.com/nem0/LumixEngine/wiki/Asset-browser)
     * [Command line arguments](https://github.com/nem0/LumixEngine/wiki/Command-line)
