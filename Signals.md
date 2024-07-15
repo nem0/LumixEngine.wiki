@@ -23,4 +23,4 @@ Let's assume you want to react to user clicking on a button. There's already an 
 3. create an entity with a gui button
 4. attach a signal component to the button entity
 5. in property grid set signal's event to `GUIModule::buttonClicked` and function to `connectClicked`
-
+6. observe that `GameModule::connectClicked` is called every time users clicks on the button
