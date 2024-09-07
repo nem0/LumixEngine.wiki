@@ -130,4 +130,3 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 
 * [Why C++ can suck](https://www.reddit.com/r/gamedev/comments/4oyklv/best_way_to_learn_c/d4i5zsa)
 * [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
-* [The Game Outcomes project](http://www.gamasutra.com/blogs/PaulTozour/20150126/235024/The_Game_Outcomes_Project_Part_5_What_Great_Teams_Do.php)
