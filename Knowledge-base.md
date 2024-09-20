@@ -2,6 +2,7 @@
 
 ## General
 
+* [Matrix operations in shaders](https://sakibsaikia.github.io/graphics/2017/07/06/Matrix-Operations-In-Shaders.html)
 * [Low-level shader optimizations](http://www.humus.name/Articles/Persson_LowLevelThinking.pdf)
 * [Transparent shadow map](https://turanszkij.wordpress.com/2018/01/18/easy-transparent-shadow-maps/)
 * [Exceptions handling](http://win32easy.blogspot.sk/2011/03/exception-handling-inform-your-users_26.html)
