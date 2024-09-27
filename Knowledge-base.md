@@ -98,6 +98,7 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 
 ## Animation
 
+* [Animation Blend Spaces without Triangulation](https://theorangeduck.com/page/animation-blend-spaces-without-triangulation)
 * [Low level animation system](http://bitsquid.blogspot.sk/2011/10/low-level-animation-part-2.html)
 * [Simple Two-Joint IK](http://theorangeduck.com/page/simple-two-joint)
 * [IK - FABRIK](http://www.andreasaristidou.com/publications/CUEDF-INFENG,%20TR-632.pdf)
