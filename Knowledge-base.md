@@ -130,5 +130,6 @@ Pipeline with Compute](https://frostbite-wp-prd.s3.amazonaws.com/wp-content/uplo
 
 # Misc
 
+* [Long list with various topics](http://tfpsly.free.fr/bookmarks.html)
 * [Why C++ can suck](https://www.reddit.com/r/gamedev/comments/4oyklv/best_way_to_learn_c/d4i5zsa)
 * [How to avoid C/C++ runtime on Windows ](https://hero.handmade.network/forums/code-discussion/t/94)
