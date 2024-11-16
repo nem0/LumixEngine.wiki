@@ -4,7 +4,7 @@ Lua script plugin provides an option to script using Lua using [Luau library](ht
 
 # Typechecking
 
-1. Download and install [Luau language server(https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.luau-lsp) for VS Code
+1. Download and install [Luau language server](https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.luau-lsp) for VS Code
 2. open `data` folder in VS Code
 3. create VS Code workspace settings (`data/.vscode/settings.json`)
 4. put following json there 
